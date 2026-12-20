@@ -1,0 +1,31 @@
+# secrets
+.env
+.env.*
+!.env.example
+.mcp.json
+firmware/src/config/config.h
+
+# python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# node
+node_modules/
+dist/
+
+# platformio
+.pio/
+
+# private captures and audio (never commit)
+captures/
+*.raw
+*.wav
+*.mp3
+
+# os
+.DS_Store
+
+# browser test artifacts
+.playwright-mcp/
+hf_token.txt

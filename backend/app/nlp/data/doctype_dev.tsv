@@ -1,0 +1,43 @@
+label	text
+receipt	BAKERY HOUSE\nCroissant 12.00\nLatte 45.50\nTOTAL 57.50 EGP\nPaid by card
+receipt	PHARMACY PLUS\nVitamin C 85.00\nBandages 30.00\nTotal 115.00\nThanks for visiting
+receipt	Grocery Store\nTomatoes 2kg 24.00\nOnions 1kg 10.00\nSubtotal 34.00\nVAT 4.76
+receipt	محل الأمانة\nسكر ٢ كيلو ٥٠\nزيت ٩٠\nالإجمالي ١٤٠ جنيه
+receipt	فاتورة رقم ٥٥٢\nمياه ١٠\nعصير ٢٥\nالمجموع ٣٥ جنيه\nشكرا
+receipt	Fuel station\nDiesel 40 L 520.00\nTotal 520.00 LE
+receipt	CINEMA\n2 tickets 300.00\nPopcorn 60.00\nTOTAL 360.00
+menu	Breakfast\nEggs any style 45\nFoul medames 30\nFresh orange juice 35
+menu	Cafe Menu\nCappuccino 40\nIced latte 50\nCheesecake 65
+menu	Main courses\nGrilled fish 180\nChicken shawarma 95\nVegetable rice 40
+menu	المنيو\nشاي ١٠\nقهوة تركي ٢٠\nكابتشينو ٣٥
+menu	المشويات\nكفتة ١٥٠ جنيه\nريش ٢٨٠ جنيه\nفراخ مشوية ١٢٠ جنيه
+menu	Desserts\nKunafa 60\nBasbousa 40\nIce cream 35
+menu	أطباق اليوم\nمكرونة بشاميل ٧٠\nمحشي ٦٠\nسلطة خضراء ٢٠
+sign	NO ENTRY\nAuthorized staff only
+sign	Toilets\nLadies on the left
+sign	CAUTION\nLow ceiling
+sign	Please keep quiet\nLibrary area
+sign	ممنوع التصوير
+sign	احترس\nكلب حراسة
+sign	الدور الثاني\nالعيادات الخارجية
+medicine	Amoxicillin 500 mg capsules\nTake 1 capsule three times daily\nComplete the full course
+medicine	Cough syrup\n5 ml every 6 hours\nMay cause drowsiness
+medicine	Vitamin D3 1000 IU\n1 tablet daily with food\nKeep out of reach of children
+medicine	Eye drops\n1 drop in each eye twice a day\nDiscard 4 weeks after opening
+medicine	شراب للكحة\n٥ مل كل ٦ ساعات\nقد يسبب النعاس
+medicine	أقراص فيتامين سي ٥٠٠ ملغ\nقرص يوميا بعد الأكل
+medicine	مرهم للجلد\nيستخدم مرتين يوميا\nللاستعمال الخارجي فقط
+product_label	Chocolate cookies\nNet weight 150 g\nContains milk and wheat\nBest before 12/2026
+product_label	Mineral water\n1.5 L\nNatural spring water
+product_label	Tuna in olive oil\nNet wt 185 g\nProduct of Egypt
+product_label	Apple juice\nNo preservatives\n1 L\nExpiry 15/09/2026
+product_label	جبنة بيضاء\nالوزن الصافي ٥٠٠ جم\nتحفظ مبردة
+product_label	مياه معدنية\n٦٠٠ مل\nطبيعية
+product_label	عسل نحل\nالوزن ٢٥٠ جم\nصالح حتى ٠١/٢٠٢٨
+document	Dear customer,\nWe would like to inform you about changes to our service.\nBest regards,
+document	The experiment was repeated three times\nand the average was recorded.
+document	Once upon a time there was a small village near the sea.
+document	Minutes of the meeting\nThe committee discussed the new budget.
+document	السيد المدير\nتحية طيبة وبعد\nأتقدم إليكم بطلب إجازة
+document	في يوم من الأيام كان هناك ولد صغير يحب القراءة.
+document	ملخص البحث\nتناولت هذه الدراسة أثر التعليم على المجتمع.

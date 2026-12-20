@@ -1,0 +1,1072 @@
+<!doctype html><html><head><meta charset='utf-8'><title>VEO Milestone 2 Report</title><style>
+@page { size: A4; margin: 18mm 16mm; }
+body { font-family: -apple-system, 'Helvetica Neue', 'Geeza Pro', Arial, sans-serif; font-size: 10.5pt;
+       line-height: 1.45; color: #1d2430; }
+h1 { font-size: 20pt; margin: 0 0 4pt; } h2 { font-size: 14pt; margin: 18pt 0 6pt; border-bottom: 1px solid #ccd;
+padding-bottom: 3pt; page-break-after: avoid; } h3 { font-size: 11.5pt; margin: 12pt 0 4pt; page-break-after: avoid; }
+table { border-collapse: collapse; width: 100%; margin: 6pt 0 10pt; font-size: 9pt; page-break-inside: avoid; }
+th, td { border: 1px solid #c9ced8; padding: 3pt 5pt; text-align: left; vertical-align: top; }
+th { background: #eef1f6; } tr:nth-child(even) td { background: #fafbfd; }
+img { max-width: 100%; display: block; margin: 6pt auto; page-break-inside: avoid; }
+code { font-size: 8.8pt; background: #f2f4f7; padding: 0 2pt; border-radius: 2pt; }
+blockquote { border-left: 3px solid #9aa6b8; margin: 6pt 0; padding: 2pt 8pt; color: #3b4556; }
+.ar, td:lang(ar) { direction: rtl; unicode-bidi: plaintext; }
+td { unicode-bidi: plaintext; }
+p, li { unicode-bidi: plaintext; }
+</style></head><body><h1>VEO — Milestone 2: Model Development, Experiments and Analysis</h1>
+<p><strong>Task:</strong> Machine translation, English → Egyptian Arabic (continuing Milestone 1)<br />
+<strong>Team:</strong> Yousuf Idrees (23-101077) · Hany Yasser (23-101107) · Marawan Khaled (23-101296)<br />
+<strong>Code:</strong> <code>Milestone2_Notebook.ipynb</code>. All numbers in this report are produced by that notebook.</p>
+<hr />
+<h2>1. Recap and goal</h2>
+<p><strong>The project.</strong> VEO is a pair of smart glasses for blind and visually impaired Egyptians. It reads English text (signs, menus, medicine labels) and speaks it in <strong>Egyptian Arabic</strong>, the dialect people actually speak. In Milestone 1 we defined the task as <strong>machine translation English → Egyptian Arabic</strong>.</p>
+<p><strong>Data.</strong> We used the <em>IbrahimAmin/arz-en-parallel-corpus</em> (26,851 sentence pairs, MIT licence). After our Milestone 1 cleaning:</p>
+<ul>
+<li><strong>24,714 training pairs</strong> and <strong>1,695 test pairs</strong>;</li>
+<li>removed: 190 length mismatches, 19 rows without Arabic, 3 rows with Arabic inside the English, 2 empty rows, and 129 test sentences that also appeared in training.</li>
+</ul>
+<p><strong>Research questions.</strong></p>
+<ul>
+<li><strong>RQ1:</strong> is a model trained on Egyptian data better than a general English → Arabic model?</li>
+<li><strong>RQ2:</strong> do the models still work on VEO-style text (signs, labels, menus), which differs from the conversational training data?</li>
+</ul>
+<p><strong>Evaluation protocol</strong> (the same for every model and experiment):</p>
+<ul>
+<li><strong>Dev split.</strong> 1,000 dev pairs are taken from the training split. They are sampled only from English sentences that occur <strong>once</strong>. Our first attempt leaked: 86/1,000 dev sentences also appeared in training, because subtitles repeat short lines. We detected and fixed this, and now dev ∩ train = 0 and test ∩ train = 0.</li>
+<li><strong>Final training set:</strong> 23,714 pairs.</li>
+<li><strong>Test set:</strong> the same <strong>1,695 test pairs for every model</strong>. All settings were chosen on <strong>dev</strong>, never on test.</li>
+<li><strong>Near-duplicates:</strong> about 4% of test sentences (4.1%) have a near-identical English sentence in training (character TF-IDF cosine ≥ 0.95). Dev has the same profile (4.6%), which comes from the conversational corpus.</li>
+</ul>
+<h2>2. Evaluation metrics and justification</h2>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>What it measures</th>
+<th>Why we use it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>chrF++</strong> (main)</td>
+<td>Character n-gram (+ word bigram) overlap with the reference, 0–100</td>
+<td>Arabic attaches prefixes and suffixes to words (<em>ماتلمسش</em>, <em>وبيقول</em>). BLEU counts a whole word as wrong when one letter differs; chrF++ gives partial credit, and it correlates better with human judgement for morphologically rich languages (Popović, 2017).</td>
+</tr>
+<tr>
+<td><strong>BLEU</strong></td>
+<td>Word n-gram (1–4) overlap</td>
+<td>The standard MT metric, reported for comparability with the literature.</td>
+</tr>
+<tr>
+<td><strong>Egyptian % / MSA %</strong></td>
+<td>Share of output sentences with at least one typical Egyptian word (<em>مش، ده، عايز، فين…</em>) or Standard-Arabic word (<em>ليس، هذا، يريد، أين…</em>)</td>
+<td>RQ1 is about <strong>dialect</strong>. BLEU/chrF do not show which variety a model writes, so we measure it directly. Human references: 57.5% Egyptian, 4.8% MSA.</td>
+</tr>
+<tr>
+<td><strong>Paired bootstrap</strong></td>
+<td>1,000 resamples of the test set; how often the best model still wins (Koehn, 2004)</td>
+<td>Shows whether differences are statistically reliable.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Both outputs and references pass through the <strong>same Milestone 1 normalisation</strong> before scoring (alef forms unified, final yaa unified, Arabic digits converted, tokenisation), so spelling variants are not counted as errors. Its effect is measured in E3.</li>
+<li>Scores use <strong>sacreBLEU</strong> at corpus level.</li>
+<li>Accuracy/F1 do not apply, because translation is a generation task with many correct answers.</li>
+</ul>
+<h2>3. Models</h2>
+<p>We built <strong>five models</strong>: two baselines, a classical statistical model, two pretrained Transformers, and one Transformer fine-tuned by us.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Model</th>
+<th>Type</th>
+<th>Training</th>
+<th>Key configuration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>M1</strong></td>
+<td>Translation memory</td>
+<td><strong>Baseline</strong>, retrieval</td>
+<td>Our 23,714 pairs</td>
+<td>TF-IDF over <strong>character 2–4-grams</strong> (chosen on dev over word 1–2-grams: chrF++ 28.27 vs 28.05); cosine similarity; returns the Egyptian side of the nearest training sentence</td>
+</tr>
+<tr>
+<td><strong>M2</strong></td>
+<td>IBM Model 1</td>
+<td>Classical statistical MT (Brown et al., 1993)</td>
+<td>EM on our pairs</td>
+<td>10 EM iterations; word-by-word translation keeping the most probable Arabic word; <code>min_prob=0.05</code> (chosen on dev from 0.02/0.05/0.1/0.2)</td>
+</tr>
+<tr>
+<td><strong>M3</strong></td>
+<td>MarianMT <code>opus-mt-en-ar</code></td>
+<td><strong>Advanced</strong>: Transformer encoder–decoder, 76M parameters</td>
+<td>Pretrained (mostly MSA), zero-shot</td>
+<td>Tag <code>&gt;&gt;ara&lt;&lt;</code>, beam 4, max 128 new tokens</td>
+</tr>
+<tr>
+<td><strong>M4</strong></td>
+<td>NLLB-200 distilled</td>
+<td><strong>Advanced</strong>: multilingual Transformer, 615M parameters</td>
+<td>Pretrained, zero-shot</td>
+<td>Target language <code>arz_Arab</code> (Egyptian), beam 4</td>
+</tr>
+<tr>
+<td><strong>M5</strong></td>
+<td>MarianMT <strong>fine-tuned</strong></td>
+<td><strong>Advanced</strong>: transfer learning</td>
+<td><strong>Fine-tuned by us</strong> on our 23,714 Egyptian pairs</td>
+<td>AdamW, lr 5e-5, weight decay 0.01, 5% warm-up and linear decay, batch 32 (2×16 gradient accumulation), 3 epochs (best dev epoch kept), max length 128, gradient clipping 1.0, seed 42, tag <code>&gt;&gt;arz&lt;&lt;</code>, beam 4</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Rationale for each model.</strong></p>
+<ul>
+<li><strong>M1</strong> is the simplest data-driven method and shows how much simply "remembering" the corpus gives.</li>
+<li><strong>M2</strong> is the historical foundation of statistical MT. It learns a bilingual dictionary without supervision but has no word order or context.</li>
+<li><strong>M3</strong> is the <strong>general model of RQ1</strong>.</li>
+<li><strong>M4</strong> tests whether a large multilingual model already knows Egyptian.</li>
+<li><strong>M5</strong> is the same network as M3 plus our Egyptian data, so <strong>M3 vs M5 isolates the effect of Egyptian training (RQ1)</strong>.</li>
+</ul>
+<p><strong>Training detail (M5).</strong> We trained on a laptop GPU (Apple M5, 16 GB).</p>
+<ul>
+<li><strong>Problem:</strong> the first runs ran out of memory. Our measurements showed that the model needed only 0.86 GB, but the GPU's cache grew to 10.5 GB because every batch had a different length.</li>
+<li><strong>Fix:</strong> pad lengths to multiples of 32, clear the cache periodically, and use gradient accumulation (2 × 16). The effective batch is still 32, so the optimisation is unchanged.</li>
+<li><strong>Cost:</strong> each epoch takes about 9–10 minutes.</li>
+</ul>
+<p><img alt="Fig 1" src="m2_outputs/fig1_models.png" /></p>
+<h2>4. Experiments</h2>
+<h3>E1 — Main model comparison</h3>
+<ul>
+<li><strong>Objective:</strong> find the best model.</li>
+<li><strong>Setup:</strong> all models on the same 1,695 test sentences, with settings chosen on dev.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>BLEU</th>
+<th>chrF++</th>
+<th>Egyptian %</th>
+<th>MSA %</th>
+<th>sec / 100 sentences</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1 Translation memory</td>
+<td><strong>19.23</strong></td>
+<td>30.78</td>
+<td>49.6</td>
+<td>4.0</td>
+<td>0.1</td>
+</tr>
+<tr>
+<td>M2 IBM Model 1</td>
+<td>3.04</td>
+<td>24.86</td>
+<td>65.1</td>
+<td>3.1</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>M3 MarianMT (general)</td>
+<td>2.61</td>
+<td>21.39</td>
+<td>0.2</td>
+<td>47.2</td>
+<td>7.9</td>
+</tr>
+<tr>
+<td>M4 NLLB-200 (Egyptian)</td>
+<td>4.12</td>
+<td>24.28</td>
+<td>33.7</td>
+<td>17.1</td>
+<td>50.9</td>
+</tr>
+<tr>
+<td><strong>M5 MarianMT fine-tuned</strong></td>
+<td>14.58</td>
+<td><strong>37.23</strong></td>
+<td>56.4</td>
+<td>5.1</td>
+<td>10.6</td>
+</tr>
+<tr>
+<td><em>(human reference)</em></td>
+<td>–</td>
+<td>–</td>
+<td><em>57.5</em></td>
+<td><em>4.8</em></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Results.</strong></p>
+<ul>
+<li>M5 has the best chrF++ by a wide margin. In the paired bootstrap it beats <strong>every</strong> other model in <strong>100%</strong> of 1,000 resamples.</li>
+<li>The translation memory has the highest <strong>BLEU</strong>. On the roughly 4% of near-duplicate test sentences it returns a perfect human translation, which BLEU (exact 4-gram matches) rewards strongly. On new sentences it returns a translation of a different sentence.</li>
+<li>chrF++ was fixed as the main metric before the experiments, and M1's weakness on new text is confirmed in E5 and E7.</li>
+</ul>
+<h3>E2 — Egyptian or Standard Arabic? (RQ1)</h3>
+<ul>
+<li><strong>Objective:</strong> does Egyptian training, or simply asking for Egyptian, change the variety and the quality?</li>
+<li><strong>Setup:</strong></li>
+<li>NLLB with target <code>arb_Arab</code> (MSA) vs <code>arz_Arab</code> (Egyptian);</li>
+<li>MarianMT base with tag <code>&gt;&gt;ara&lt;&lt;</code> vs <code>&gt;&gt;arz&lt;&lt;</code>, vs fine-tuned.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>System</th>
+<th>BLEU</th>
+<th>chrF++</th>
+<th>Egyptian %</th>
+<th>MSA %</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NLLB → Standard Arabic</td>
+<td>2.78</td>
+<td>21.79</td>
+<td>0.2</td>
+<td>48.3</td>
+</tr>
+<tr>
+<td>NLLB → Egyptian</td>
+<td>4.12</td>
+<td>24.28</td>
+<td>33.7</td>
+<td>17.1</td>
+</tr>
+<tr>
+<td>MarianMT base, <code>&gt;&gt;ara&lt;&lt;</code></td>
+<td>2.61</td>
+<td>21.39</td>
+<td>0.2</td>
+<td>47.2</td>
+</tr>
+<tr>
+<td>MarianMT base, <code>&gt;&gt;arz&lt;&lt;</code></td>
+<td>2.63</td>
+<td>21.31</td>
+<td>0.2</td>
+<td>47.1</td>
+</tr>
+<tr>
+<td><strong>MarianMT fine-tuned on Egyptian</strong></td>
+<td><strong>14.58</strong></td>
+<td><strong>37.23</strong></td>
+<td><strong>56.4</strong></td>
+<td><strong>5.1</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Discussion.</strong></p>
+<ul>
+<li>Marian's Egyptian tag alone changes nothing; the model was trained with almost no Egyptian data.</li>
+<li>NLLB's Egyptian mode moves output towards Egyptian (+2.5 chrF++) but still mixes in MSA.</li>
+<li>Fine-tuning on our data gives <strong>+15.8 chrF++</strong> and a dialect profile almost identical to the human references (Fig 2).</li>
+</ul>
+<p><img alt="Fig 2" src="m2_outputs/fig2_dialect.png" /></p>
+<h3>E3 — Effect of our Milestone 1 preprocessing on evaluation</h3>
+<ul>
+<li><strong>Objective:</strong> is the M1 spelling normalisation needed, and is it fair to all models?</li>
+<li><strong>Setup:</strong> each model's outputs are scored without and with normalisation.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>chrF++ raw</th>
+<th>chrF++ normalised</th>
+<th>Gain</th>
+<th>BLEU raw</th>
+<th>BLEU normalised</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1</td>
+<td>29.53</td>
+<td>30.78</td>
+<td>+1.25</td>
+<td>17.76</td>
+<td>19.23</td>
+</tr>
+<tr>
+<td>M2</td>
+<td>22.17</td>
+<td>24.86</td>
+<td>+2.69</td>
+<td>2.23</td>
+<td>3.04</td>
+</tr>
+<tr>
+<td>M3</td>
+<td>19.33</td>
+<td>21.39</td>
+<td>+2.06</td>
+<td>1.80</td>
+<td>2.61</td>
+</tr>
+<tr>
+<td>M4</td>
+<td>22.17</td>
+<td>24.28</td>
+<td>+2.11</td>
+<td>3.03</td>
+<td>4.12</td>
+</tr>
+<tr>
+<td>M5</td>
+<td>34.71</td>
+<td>37.23</td>
+<td>+2.52</td>
+<td>11.33</td>
+<td>14.58</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Discussion.</strong></p>
+<ul>
+<li>Normalisation removes 1.3–2.7 chrF++ of pure spelling penalties (e.g. <em>انا</em> vs <em>أنا</em>), which matter for Egyptian because it has no fixed spelling.</li>
+<li>The <strong>ranking of the models is identical</strong> with and without it, so the normalisation favours no model.</li>
+<li>M1 gains least because it copies human-written text, whose spelling already matches the references.</li>
+</ul>
+<h3>E4 — Text representation for the retrieval baseline</h3>
+<ul>
+<li><strong>Objective:</strong> which representation finds the most useful similar sentence?</li>
+<li><strong>Setup:</strong> the M1 method with word TF-IDF, character TF-IDF, and <strong>sentence embeddings</strong> from a pretrained Transformer encoder (MiniLM, Reimers &amp; Gurevych, 2019).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Representation</th>
+<th>dev BLEU</th>
+<th>dev chrF++</th>
+<th>test BLEU</th>
+<th>test chrF++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TF-IDF word 1–2-grams</td>
+<td>16.89</td>
+<td>28.05</td>
+<td>18.77</td>
+<td>29.55</td>
+</tr>
+<tr>
+<td>TF-IDF char 2–4-grams</td>
+<td>16.15</td>
+<td>28.27</td>
+<td>19.23</td>
+<td>30.78</td>
+</tr>
+<tr>
+<td>Sentence embeddings (MiniLM)</td>
+<td><strong>20.21</strong></td>
+<td><strong>32.22</strong></td>
+<td><strong>21.83</strong></td>
+<td><strong>33.63</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Discussion.</strong></p>
+<ul>
+<li>Character n-grams beat word n-grams slightly, because they match word variants (<em>walk/walking</em>).</li>
+<li>Semantic embeddings are clearly best (+2.9 chrF++ over character TF-IDF on test), because they match <strong>meaning</strong> (<em>"I'm exhausted"</em> ≈ <em>"I'm very tired"</em>).</li>
+<li>Even so, retrieval stays well below the fine-tuned translator (37.23), because it cannot compose new sentences.</li>
+</ul>
+<h3>E5 — Effect of training data size</h3>
+<ul>
+<li><strong>Objective:</strong> how quality grows with the amount of Egyptian data.</li>
+<li><strong>Setup:</strong></li>
+<li>M1/M2 retrained on 10/25/50/100% of training;</li>
+<li>M5 fine-tuned on 25% and 100% (0% = the base model);</li>
+<li>all scored on the same test set (chrF++).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Train data</th>
+<th>0%</th>
+<th>10%</th>
+<th>25%</th>
+<th>50%</th>
+<th>100%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1 Translation memory</td>
+<td>–</td>
+<td>17.04</td>
+<td>19.79</td>
+<td>23.55</td>
+<td>30.78</td>
+</tr>
+<tr>
+<td>M2 IBM Model 1</td>
+<td>–</td>
+<td>21.25</td>
+<td>23.05</td>
+<td>23.74</td>
+<td>24.86</td>
+</tr>
+<tr>
+<td>M5 MarianMT fine-tuned</td>
+<td>21.39</td>
+<td>–</td>
+<td>32.99</td>
+<td>–</td>
+<td>37.23</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Discussion.</strong></p>
+<ul>
+<li>The translation memory depends heavily on data size: it can only copy what it has seen.</li>
+<li>IBM Model 1 saturates early because its word-by-word model is too simple.</li>
+<li>The fine-tuned Transformer gains most from the first 25%: +11.6 of its total +15.8. Pretraining makes it <strong>data-efficient</strong>, and it still improves with more data.</li>
+</ul>
+<p><img alt="Fig 3" src="m2_outputs/fig3_data_size.png" /></p>
+<h3>E6 — Hyper-parameters: training epochs and beam size (dev set)</h3>
+<p><strong>Training epochs:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Epoch</th>
+<th>Train loss</th>
+<th>dev BLEU</th>
+<th>dev chrF++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>3.42</td>
+<td>12.54</td>
+<td>35.29</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2.59</td>
+<td>14.44</td>
+<td>36.87</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2.32</td>
+<td>14.98</td>
+<td><strong>37.56</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Beam size:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Beam size</th>
+<th>dev BLEU</th>
+<th>dev chrF++</th>
+<th>sec / 100 sentences</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 (greedy)</td>
+<td>14.38</td>
+<td>36.59</td>
+<td>2.0</td>
+</tr>
+<tr>
+<td><strong>4</strong></td>
+<td><strong>14.98</strong></td>
+<td><strong>37.56</strong></td>
+<td>10.1</td>
+</tr>
+<tr>
+<td>8</td>
+<td>14.86</td>
+<td>37.44</td>
+<td>19.5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Discussion.</strong></p>
+<ul>
+<li>Dev chrF++ is still rising at epoch 3, with no overfitting yet, so more epochs would probably help. This is limited by laptop time.</li>
+<li>Beam 4 is best. Beam 8 costs twice the time for no gain.</li>
+<li>Greedy decoding is 5× faster for −1.0 chrF++, an option if VEO needs lower latency.</li>
+</ul>
+<p><img alt="Fig 4" src="m2_outputs/fig4_epochs.png" /></p>
+<h3>E7 — Signs, labels and menus (RQ2: domain shift)</h3>
+<ul>
+<li><strong>Objective:</strong> how do models trained or evaluated on conversation behave on VEO-style short written text?</li>
+<li><strong>Setup:</strong> 40 VEO-style sentences (12 signs, 7 menu items, 7 medicine instructions, 6 labels, 8 notices) with Egyptian references written by the team (<code>veo_signs_test.tsv</code>).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>chrF++ conversation (test)</th>
+<th>chrF++ signs/labels</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1 Translation memory</td>
+<td>30.78</td>
+<td>13.04</td>
+<td>−17.74</td>
+</tr>
+<tr>
+<td>M2 IBM Model 1</td>
+<td>24.86</td>
+<td>19.63</td>
+<td>−5.23</td>
+</tr>
+<tr>
+<td>M3 MarianMT (general)</td>
+<td>21.39</td>
+<td>32.58</td>
+<td>+11.19</td>
+</tr>
+<tr>
+<td>M4 NLLB-200 (Egyptian)</td>
+<td>24.28</td>
+<td>34.59</td>
+<td>+10.31</td>
+</tr>
+<tr>
+<td><strong>M5 MarianMT fine-tuned</strong></td>
+<td>37.23</td>
+<td><strong>43.29</strong></td>
+<td>+6.06</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Discussion.</strong></p>
+<ul>
+<li><strong>The models that rely only on our data collapse.</strong> The translation memory returns unrelated film lines.</li>
+<li><strong>The pretrained Transformers do better on signs than on conversation</strong>, because short formal text is close to their pretraining data, and M5 remains best.</li>
+<li><strong>The remaining M5 errors are safety-relevant:</strong></li>
+<li><em>"Take one tablet twice a day"</em> → <em>خد لوح تاني في اليوم</em> ("take a second sheet a day");</li>
+<li><em>"Shake well"</em> → <em>ارقصي كويس</em> ("dance well");</li>
+<li><em>"Toilets"</em> → <em>الطوابع</em> ("stamps");</li>
+<li>times are cut off (<em>"from 4 to 8 pm"</em> → <em>من الساعة 4:</em>);</li>
+<li>feminine imperatives for signs (<em>ادفعي / شدي</em>).</li>
+<li><strong>Caveat:</strong> with only 40 sentences the result is indicative.</li>
+</ul>
+<p><img alt="Fig 5" src="m2_outputs/fig5_domain.png" /></p>
+<h3>E8 — Fixing repetition loops (motivated by the error analysis, Section 6)</h3>
+<ul>
+<li><strong>Objective:</strong> remove the decoder repetition loops found in the error analysis.</li>
+<li><strong>Setup:</strong> M5 with no constraint, <code>repetition_penalty=1.2</code>, or <code>no_repeat_ngram_size=3</code>; chosen on dev, measured once on test. A loop is an output of ≥ 6 words where one word is more than half of them.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Decoding</th>
+<th>dev chrF++</th>
+<th>dev loops</th>
+<th>test chrF++</th>
+<th>test BLEU</th>
+<th>test loops</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No constraint (E1)</td>
+<td>37.56</td>
+<td>4</td>
+<td>37.23</td>
+<td>14.58</td>
+<td>12</td>
+</tr>
+<tr>
+<td><code>repetition_penalty=1.2</code></td>
+<td>37.59</td>
+<td>2</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td><strong><code>no_repeat_ngram_size=3</code></strong> (chosen)</td>
+<td><strong>37.64</strong></td>
+<td><strong>0</strong></td>
+<td><strong>37.40</strong></td>
+<td>14.50</td>
+<td><strong>0</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Discussion.</strong> Forbidding a repeated 3-token sequence removes <strong>all</strong> loops on dev and test and slightly improves chrF++. It is the decoding setting we recommend for VEO.</p>
+<h2>5. Comparative analysis</h2>
+<table>
+<thead>
+<tr>
+<th>Rank</th>
+<th>Model</th>
+<th>chrF++ (test)</th>
+<th>BLEU (test)</th>
+<th>chrF++ (signs)</th>
+<th>Egyptian %</th>
+<th>MSA %</th>
+<th>Speed (s/100)</th>
+<th>Size</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1</strong></td>
+<td><strong>M5 MarianMT fine-tuned</strong></td>
+<td><strong>37.23</strong></td>
+<td>14.58</td>
+<td><strong>43.29</strong></td>
+<td>56.4</td>
+<td>5.1</td>
+<td>10.6</td>
+<td>76M</td>
+</tr>
+<tr>
+<td>2</td>
+<td>M1 Translation memory</td>
+<td>30.78</td>
+<td><strong>19.23</strong></td>
+<td>13.04</td>
+<td>49.6</td>
+<td>4.0</td>
+<td>0.1</td>
+<td>–</td>
+</tr>
+<tr>
+<td>3</td>
+<td>M2 IBM Model 1</td>
+<td>24.86</td>
+<td>3.04</td>
+<td>19.63</td>
+<td>65.1</td>
+<td>3.1</td>
+<td>0.0</td>
+<td>–</td>
+</tr>
+<tr>
+<td>4</td>
+<td>M4 NLLB-200 (Egyptian)</td>
+<td>24.28</td>
+<td>4.12</td>
+<td>34.59</td>
+<td>33.7</td>
+<td>17.1</td>
+<td>50.9</td>
+<td>615M</td>
+</tr>
+<tr>
+<td>5</td>
+<td>M3 MarianMT (general)</td>
+<td>21.39</td>
+<td>2.61</td>
+<td>32.58</td>
+<td>0.2</td>
+<td>47.2</td>
+<td>7.9</td>
+<td>76M</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Best model: M5, with <code>no_repeat_ngram_size=3</code> (E8).</strong></p>
+<ul>
+<li>It has the best chrF++ on <strong>both</strong> test sets.</li>
+<li>Its lead is statistically reliable (bootstrap 100% vs every model).</li>
+<li>Its dialect profile matches human Egyptian references (56.4% / 5.1% vs 57.5% / 4.8%).</li>
+<li>It is small and fast enough for a laptop.</li>
+</ul>
+<p><strong>Points to note.</strong></p>
+<ul>
+<li><strong>M1 BLEU.</strong> The translation memory's higher BLEU comes from exact copies of near-duplicates. It fails on new text (E5, E7).</li>
+<li><strong>IBM dialect score.</strong> IBM Model 1's high "Egyptian %" shows that dialect markers must be read together with quality. It outputs Egyptian words, but with no grammar.</li>
+<li><strong>NLLB.</strong> It is the strongest zero-shot model on signs, but it is 8× larger, 5× slower than M5, only partly Egyptian, and licensed for non-commercial use.</li>
+</ul>
+<h2>6. Error analysis</h2>
+<p><strong>Method.</strong></p>
+<ul>
+<li><strong>Which cases:</strong> the 25 test sentences with the lowest sentence-level chrF++ from the best model (M5), among sentences with ≥ 4 English words. Very short replies are ambiguous by nature.</li>
+<li><strong>Labelling:</strong> each case was read manually and given a category and a likely cause.</li>
+<li><strong>Full test set:</strong> automatic checks over all 1,695 sentences show how frequent each pattern is overall.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>English</th>
+<th>Expected (reference)</th>
+<th>Actual (M5 output)</th>
+<th>chrF++</th>
+<th>Category</th>
+<th>Likely cause</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Stop being so rude!</td>
+<td>احترم بقى</td>
+<td>لا، لا، لا، لا، لا، لا، لا، لا، لا، لا،  … (loop)</td>
+<td>0.4</td>
+<td>Repetition loop</td>
+<td>Decoder fell into a loop repeating 'لا،' until the length limit; no meaning produced</td>
+</tr>
+<tr>
+<td>2</td>
+<td>You can calm down.</td>
+<td>متتوتريش!</td>
+<td>اهدي.</td>
+<td>1.7</td>
+<td>Valid paraphrase (reference wording differs)</td>
+<td>Output 'اهدي' (calm down) is correct; reference uses a different phrase 'متتوتريش' (don't stress), so chrF++ sees no overlap</td>
+</tr>
+<tr>
+<td>3</td>
+<td>I better get the sack and put it over my shoulders.</td>
+<td>أحسن لي أجيب الشوال وأحطه على كتافي.</td>
+<td>أه، أه، أه، أه، أه، أه، أه، أه، أه، أه،  … (loop)</td>
+<td>1.8</td>
+<td>Repetition loop</td>
+<td>Longer sentence with rare words (sack, shoulders); decoder looped on 'أه،' instead of translating</td>
+</tr>
+<tr>
+<td>4</td>
+<td>I think I'm just blunt.</td>
+<td>يمكن الكلام موصلكيش صح عشان أنا طروبش</td>
+<td>لا، لا، لا، لا، لا، لا، لا، لا، لا، لا،  … (loop)</td>
+<td>2.2</td>
+<td>Repetition loop</td>
+<td>Decoder looped on 'لا،'; 'blunt' is rare and the reference is a long free rendering</td>
+</tr>
+<tr>
+<td>5</td>
+<td>That's so nice of you.</td>
+<td>تسلم إيدك يا أبلة</td>
+<td>حلو أوي.</td>
+<td>3.0</td>
+<td>Idiom / cultural expression</td>
+<td>Politeness formula translated literally ('حلو أوي' = very nice); Egyptian uses the fixed formula 'تسلم إيدك'</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Go and get some rest.</td>
+<td>مانمتش بقالك قد إيه؟</td>
+<td>استريحي شوية.</td>
+<td>3.1</td>
+<td>Misaligned reference (dataset noise)</td>
+<td>Reference ('how long since you slept?') is a different sentence; output 'استريحي شوية' is a correct translation</td>
+</tr>
+<tr>
+<td>7</td>
+<td>It's not my business</td>
+<td>ماليش علاقة بالموضوع</td>
+<td>مش شغلي</td>
+<td>4.1</td>
+<td>Valid paraphrase (reference wording differs)</td>
+<td>Both 'مش شغلي' and 'ماليش علاقة بالموضوع' mean 'not my business'; single-reference metric penalises the synonym</td>
+</tr>
+<tr>
+<td>8</td>
+<td>You're a package deal now. A package like this one here.</td>
+<td>باكدج زي ده.</td>
+<td>أنت بقى بقى بقى بقى بقى بقى بقى بقى بقى  … (loop)</td>
+<td>4.4</td>
+<td>Repetition loop</td>
+<td>Decoder looped on 'بقى'; reference also covers only the second half of the English</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Get a new boyfriend?</td>
+<td>رجل المرحلة؟ رجل المرحلة.</td>
+<td>نجيب حبيب جديد؟</td>
+<td>4.7</td>
+<td>Valid paraphrase (reference wording differs)</td>
+<td>Output is a faithful translation; reference is a creative slang rendering ('رجل المرحلة')</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Raeefa, you're full of surprises.</td>
+<td>عشنا وشوفنا</td>
+<td>رئيفة، إنتي كويسة المفاجآت.</td>
+<td>4.9</td>
+<td>Idiom / cultural expression</td>
+<td>'full of surprises' translated word-for-word into an ungrammatical phrase; reference uses the Egyptian idiom 'عشنا وشوفنا'</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Reda, where are you? Be careful.</td>
+<td>اصبحت ضيف الله وضيف الله لا يضام</td>
+<td>رضا، إنتي فين؟</td>
+<td>4.9</td>
+<td>Misaligned reference (dataset noise)</td>
+<td>Reference is unrelated text; output also drops 'Be careful' and uses feminine 'إنتي' for a male name</td>
+</tr>
+<tr>
+<td>12</td>
+<td>She's up there, and there, and there, and there.</td>
+<td>وبعدين أمي أمي أمي !</td>
+<td>هي فوق هناك و هناك و هناك و هناك</td>
+<td>5.0</td>
+<td>Misaligned reference (dataset noise)</td>
+<td>Reference ('then my mother, my mother') does not match; output is a faithful translation</td>
+</tr>
+<tr>
+<td>13</td>
+<td>When he woke up he said, “Did you get up early?</td>
+<td>اكلنا و بعد كده رحنا وسط البلد.</td>
+<td>ولما صحى قالي: "صحيتي بدري؟"</td>
+<td>5.1</td>
+<td>Misaligned reference (dataset noise)</td>
+<td>Reference ('we ate then went downtown') is another subtitle line; output is correct</td>
+</tr>
+<tr>
+<td>14</td>
+<td>You're cooler than I thought!</td>
+<td>طلعتي جامدة بقى</td>
+<td>إنت أحلى من اللي كنت فاكر!</td>
+<td>5.1</td>
+<td>Valid paraphrase (reference wording differs)</td>
+<td>Output is acceptable ('أحلى' = nicer); reference uses slang 'جامدة' for 'cool'</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Not a big deal.</td>
+<td>إيه المشكلة يعني؟</td>
+<td>مش حاجة مهمة.</td>
+<td>5.3</td>
+<td>Valid paraphrase (reference wording differs)</td>
+<td>Correct translation ('مش حاجة مهمة'); reference is a rhetorical question with the same intent</td>
+</tr>
+<tr>
+<td>16</td>
+<td>The early bird catches the prey.</td>
+<td>وآخر واحد بياخد منابه</td>
+<td>العصفور البكر مسك الفريسة.</td>
+<td>5.3</td>
+<td>Idiom / cultural expression</td>
+<td>Proverb translated literally ('العصفور البكر مسك الفريسة'); reference uses a different Egyptian saying</td>
+</tr>
+<tr>
+<td>17</td>
+<td>but that is just genetics</td>
+<td>لأن دي جينات</td>
+<td>بس ده مجرد علم الوراثة</td>
+<td>5.4</td>
+<td>Formal / MSA-style wording</td>
+<td>Chose the formal term 'مجرد علم الوراثة' (the science of genetics) instead of everyday 'جينات'</td>
+</tr>
+<tr>
+<td>18</td>
+<td>I said, "They should be home."</td>
+<td>أنا قولت زمانهم روحوا زمانهم روحوا</td>
+<td>فقلتلهم: "يبقوا في البيت".</td>
+<td>5.5</td>
+<td>Wrong meaning</td>
+<td>'should be home' (expectation: 'زمانهم روحوا') translated as an order ('يبقوا في البيت'); modal verb ambiguity</td>
+</tr>
+<tr>
+<td>19</td>
+<td>I don't want to use a dating app!</td>
+<td>ايه dating app وبتاع؟</td>
+<td>أنا مش عايزة أستخدم تطبيق المواعيد</td>
+<td>5.6</td>
+<td>Code-switching / English term</td>
+<td>Reference keeps the English 'dating app' (code-switching); model translated it, and wrongly ('تطبيق المواعيد' = appointments app)</td>
+</tr>
+<tr>
+<td>20</td>
+<td>But if you think about it</td>
+<td>لكن أنا وشكري، أظن ممكن يبقى</td>
+<td>بس لو فكرتي في الموضوع</td>
+<td>5.7</td>
+<td>Misaligned reference (dataset noise)</td>
+<td>Sentence fragment; reference continues a different fragment ('me and Shukri…'); output is correct</td>
+</tr>
+<tr>
+<td>21</td>
+<td>It'd be an honor.</td>
+<td>طبعا، ده أنا يشرفني.</td>
+<td>الحمدلله.</td>
+<td>5.7</td>
+<td>Wrong meaning</td>
+<td>'It'd be an honor' became 'الحمدلله' (thank God): the model replaced it with a frequent subtitle formula</td>
+</tr>
+<tr>
+<td>22</td>
+<td>My brother got married two years ago.</td>
+<td>ايه الجمال ده!</td>
+<td>اخويا اتجوز من سنتين.</td>
+<td>5.7</td>
+<td>Misaligned reference (dataset noise)</td>
+<td>Reference ('how beautiful!') is unrelated; output 'اخويا اتجوز من سنتين' is a perfect Egyptian translation</td>
+</tr>
+<tr>
+<td>23</td>
+<td>And what about the EPG?</td>
+<td>وأنا طالب EPG</td>
+<td>و إي بي جي إيه؟</td>
+<td>5.8</td>
+<td>Code-switching / English term</td>
+<td>Acronym 'EPG' transliterated into Arabic letters; Egyptians keep such terms in English letters</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Come on and follow me.</td>
+<td>اتفضلوا!</td>
+<td>تعالي وريني.</td>
+<td>5.8</td>
+<td>Wrong meaning</td>
+<td>'follow me' translated as 'show me' ('وريني')</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Listen, I'm really sorry.</td>
+<td>بصي، أنا آسفة بجد.</td>
+<td>معلش، معلش، معلش.</td>
+<td>5.8</td>
+<td>Wrong meaning</td>
+<td>'I'm really sorry' became 'معلش، معلش، معلش' (never mind ×3) and 'Listen' was dropped</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Fig 6" src="m2_outputs/fig6_errors.png" /></p>
+<p><strong>Automatic signals over the full test set (M5):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Signal</th>
+<th>Sentences</th>
+<th>% of test</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Output contains MSA words while the reference is Egyptian</td>
+<td>60</td>
+<td>3.5</td>
+</tr>
+<tr>
+<td>Reference keeps English words (code-switching) that the output lost</td>
+<td>32</td>
+<td>1.9</td>
+</tr>
+<tr>
+<td>Output &lt; 50% of reference length (omission)</td>
+<td>47</td>
+<td>2.8</td>
+</tr>
+<tr>
+<td>Output &gt; 200% of reference length</td>
+<td>23</td>
+<td>1.4</td>
+</tr>
+<tr>
+<td>Repetition loops</td>
+<td>12</td>
+<td>0.7</td>
+</tr>
+<tr>
+<td>Number in reference missing from output</td>
+<td>4</td>
+<td>0.2</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Patterns and causes.</strong></p>
+<ol>
+<li><strong>Reference problems (11/25):</strong>
+   - <strong>6 misaligned references.</strong> The "translation" is a neighbouring subtitle line.
+   - <strong>5 valid paraphrases.</strong> The output is correct but worded differently from the single reference.
+   - <strong>Cause:</strong> automatic subtitle alignment, which our length-based M1 cleaning cannot detect, combined with single-reference metrics. <strong>Absolute scores therefore underestimate quality.</strong></li>
+<li><strong>Repetition loops (4/25; 0.7% of test).</strong> The most damaging error, since the user hears nothing useful. It was fixed in E8 (12 → 0).</li>
+<li><strong>Wrong meaning (4/25).</strong>
+   - Ambiguous modals (<em>should</em> = expectation vs obligation).
+   - Polite formulas replaced by frequent subtitle phrases (<em>"It'd be an honor"</em> → <em>الحمدلله</em>).
+   - Confused verbs.</li>
+<li><strong>Idioms and cultural expressions (3/25).</strong> Proverbs and formulas are translated literally, although Egyptian has its own fixed expressions (<em>تسلم إيدك، عشنا وشوفنا</em>).</li>
+<li><strong>Code-switching (2/25; 1.9% of test).</strong> Egyptians keep English terms (<em>dating app</em>, <em>EPG</em>); the model translates or transliterates them.</li>
+<li><strong>Formal (MSA) wording (1/25; 3.5% of test).</strong> Fine-tuning did not remove every Standard-Arabic habit.</li>
+<li><strong>Pattern across categories: gender.</strong> English <em>you</em> has no gender. In 7/25 outputs the model chose feminine forms, once for a male name (<em>رضا، إنتي فين؟</em>), and also for signs (<em>ادفعي</em>).</li>
+</ol>
+<p><strong>Suggested improvements.</strong></p>
+<ol>
+<li>Filter misaligned pairs with cross-lingual similarity (e.g. LaBSE) before training and testing.</li>
+<li>Use multiple references or a small human evaluation.</li>
+<li>Use <code>no_repeat_ngram_size=3</code> (done in E8).</li>
+<li>Train for more epochs (dev was still improving).</li>
+<li>Copy Latin-script terms and all numbers and times unchanged.</li>
+<li>Use masculine/neutral imperatives for signs.</li>
+<li>Add a small amount of sign, label and medicine data.</li>
+<li><strong>For VEO:</strong> always also read the original text for medicine, numbers and times. The translation is not reliable enough for safety-critical content.</li>
+</ol>
+<h2>7. Conclusions</h2>
+<ul>
+<li><strong>RQ1: yes.</strong> Training on Egyptian data clearly beats a general model. The same MarianMT network improves from 21.39 to 37.23 chrF++ and switches from MSA to Egyptian. Prompting a general model for Egyptian is not enough: Marian's tag has no effect and NLLB is only partly Egyptian.</li>
+<li><strong>RQ2: partly.</strong> On signs and labels the fine-tuned model is still the best (43.29), and retrieval collapses. But the remaining errors on medicine, numbers and times are safety-critical, so VEO must pair translation with reading the original text.</li>
+<li><strong>Limitations:</strong></li>
+<li>one reference per sentence, with misaligned references in the test set;</li>
+<li>the signs set is small (40) and its references were written by the team;</li>
+<li>the dialect markers are a word-list heuristic;</li>
+<li>only 3 epochs, limited by laptop time;</li>
+<li>NLLB is licensed for non-commercial use only.</li>
+<li><strong>Next steps (Milestone 3):</strong>
+  1. clean the misaligned pairs;
+  2. train longer with some sign-domain data;
+  3. protect numbers and English terms;
+  4. run a small human evaluation with native Egyptian speakers.</li>
+</ul>
+<h2>8. Team contributions</h2>
+<table>
+<thead>
+<tr>
+<th>Member</th>
+<th>Contribution (Milestone 2)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Yousuf Idrees</strong> (23-101077)</td>
+<td>Baselines: M1 translation memory and M2 IBM Model 1 (implementation and dev tuning). Experiments E3 (preprocessing) and E5 (data size). Comparison table and figures</td>
+</tr>
+<tr>
+<td><strong>Hany Yasser</strong> (23-101107)</td>
+<td>Transformer models: M3 MarianMT, M4 NLLB-200 and M5 fine-tuning (training loop, GPU-memory fix). Experiments E1 (model comparison), E2 (RQ1 dialect), E6 (epochs/beam). Best-model justification</td>
+</tr>
+<tr>
+<td><strong>Marawan Khaled</strong> (23-101296)</td>
+<td>Evaluation design: metrics, dev/test split, leakage check, bootstrap test. Experiments E4 (representation), E7 (signs set, RQ2) and E8 (repetition fix). Error analysis (25 cases)</td>
+</tr>
+</tbody>
+</table>
+<h2>9. References</h2>
+<ol>
+<li>IbrahimAmin. <em>Egyptian Arabic – English Parallel Corpus</em> (MIT). huggingface.co/datasets/IbrahimAmin/arz-en-parallel-corpus</li>
+<li>Hamed, I. et al. (2022). <em>ArzEn-ST: A Three-way Speech Translation Corpus for Code-Switched Egyptian Arabic–English.</em> WANLP 2022.</li>
+<li>Al-Sabbagh, R. (2024). <em>ArzEn-MultiGenre: An aligned parallel dataset of Egyptian Arabic song lyrics, novels, and subtitles, with English translations.</em> Data in Brief.</li>
+<li>Tiedemann, J. &amp; Thottingal, S. (2020). <em>OPUS-MT — Building open translation services for the World.</em> EAMT 2020.</li>
+<li>Junczys-Dowmunt, M. et al. (2018). <em>Marian: Fast Neural Machine Translation in C++.</em> ACL 2018 (demo).</li>
+<li>NLLB Team (2022). <em>No Language Left Behind: Scaling Human-Centered Machine Translation.</em> arXiv:2207.04672.</li>
+<li>Brown, P. et al. (1993). <em>The Mathematics of Statistical Machine Translation: Parameter Estimation.</em> Computational Linguistics 19(2).</li>
+<li>Papineni, K. et al. (2002). <em>BLEU: a Method for Automatic Evaluation of Machine Translation.</em> ACL 2002.</li>
+<li>Popović, M. (2017). <em>chrF++: words helping character n-grams.</em> WMT 2017.</li>
+<li>Post, M. (2018). <em>A Call for Clarity in Reporting BLEU Scores.</em> WMT 2018.</li>
+<li>Koehn, P. (2004). <em>Statistical Significance Tests for Machine Translation Evaluation.</em> EMNLP 2004.</li>
+<li>Reimers, N. &amp; Gurevych, I. (2019). <em>Sentence-BERT.</em> EMNLP 2019.</li>
+<li>Wolf, T. et al. (2020). <em>Transformers: State-of-the-Art Natural Language Processing.</em> EMNLP 2020 (demo).</li>
+</ol></body></html>

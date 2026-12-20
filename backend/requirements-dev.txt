@@ -1,0 +1,6 @@
+# Dev/eval only (not needed to run VEO).
+-r requirements.txt
+# scripts/eval_tts.py: speech -> text check. Whisper "small" downloads once (~500 MB).
+faster-whisper==1.2.1
+# scripts/make_cord_data.py: reads only the text column of CORD-v2 parquet files remotely.
+pyarrow==26.0.1

@@ -1,0 +1,127 @@
+/* Logical properties (inline-start/end) so the layout mirrors correctly in RTL. */
+:root {
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --text: #1c2330;
+  --muted: #5b6575;
+  --border: #dde2ea;
+  --accent: #1f6feb;
+  --ok: #1a7f37;
+  --warn: #9a6700;
+  --bad: #c62828;
+  font-family: system-ui, -apple-system, 'Segoe UI', 'Noto Sans Arabic', Tahoma, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.5;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1419;
+    --card: #171d24;
+    --text: #e6edf3;
+    --muted: #9aa6b2;
+    --border: #2d3640;
+    --accent: #4c8dff;
+    --ok: #3fb950;
+    --warn: #d29922;
+    --bad: #ff6b6b;
+  }
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1 { margin: 0; font-size: 1.6rem; }
+h2 { margin-block: 0 0.75rem; font-size: 1.1rem; }
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  max-width: 900px;
+  margin-inline: auto;
+}
+.subtitle { margin: 0; color: var(--muted); font-size: 0.9rem; }
+.container { max-width: 900px; margin-inline: auto; padding: 0 1rem 3rem; display: grid; gap: 1rem; }
+
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1rem; }
+.row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-block: 0.5rem; }
+
+button, .button {
+  font: inherit;
+  padding: 0.5rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+}
+button.secondary { background: transparent; color: var(--accent); }
+button:disabled, .button.disabled { opacity: 0.45; cursor: not-allowed; }
+select, input.question {
+  font: inherit;
+  padding: 0.45rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+}
+input.question { flex: 1 1 16rem; min-width: 0; }
+
+.status-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.pill { padding: 0.25rem 0.7rem; border-radius: 999px; font-size: 0.85rem; border: 1px solid var(--border); }
+.pill-online { color: var(--ok); border-color: var(--ok); }
+.pill-offline { color: var(--bad); border-color: var(--bad); }
+.pill-checking { color: var(--muted); }
+
+.note { color: var(--muted); font-size: 0.85rem; margin-block: 0.25rem; }
+.hint { color: var(--muted); font-size: 0.85rem; margin: 0; }
+.loading { color: var(--accent); margin: 0; }
+.warn { color: var(--warn); margin-block: 0.25rem; }
+.error-text { color: var(--bad); }
+
+.error-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--bad);
+  color: var(--bad);
+  background: var(--card);
+}
+
+.ocr-layout { display: flex; flex-wrap: wrap; gap: 1rem; }
+.ocr-layout figure { margin: 0; }
+.frame-preview { width: 320px; max-width: 100%; image-rendering: pixelated; border: 1px solid var(--border); }
+figcaption { color: var(--muted); font-size: 0.8rem; }
+.ocr-result { flex: 1 1 14rem; min-width: 0; }
+.ocr-text, .answer {
+  white-space: pre-wrap;
+  font-family: inherit;
+  font-size: 1.05rem;
+  margin: 0;
+  padding: 0.75rem;
+  border-radius: 8px;
+  background: var(--bg);
+  text-align: start;
+}
+
+.badge { display: inline-block; margin: 0 0 0.5rem; font-size: 0.85rem; color: var(--muted); }
+.badge-ok { color: var(--ok); }
+.badge-no_text, .badge-low_quality { color: var(--warn); }
+
+.video { width: 320px; max-width: 100%; border-radius: 8px; border: 1px solid var(--border); }
+
+/* NLP panel */
+h3 { margin: 0.75rem 0 0.25rem; font-size: 0.95rem; }
+.chip { display: inline-block; padding: 0.15rem 0.6rem; border-radius: 999px; background: var(--bg); border: 1px solid var(--border); font-size: 0.85rem; }
+.entities { margin: 0; padding-inline-start: 1.2rem; }
+.entities li { margin-block: 0.15rem; }
+.ent-type { color: var(--muted); font-size: 0.85rem; }
+.ok-text { color: var(--ok); }
+.ok-text p, .warn p { margin-block: 0.25rem; }
+.message { margin: 0; border-color: var(--accent); }

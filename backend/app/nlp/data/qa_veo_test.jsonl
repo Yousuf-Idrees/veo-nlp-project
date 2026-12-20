@@ -1,0 +1,20 @@
+{"context": "ORANGE JUICE\n100% Natural - No Sugar Added\nVolume: 1 L\nExpiry: 20/01/2027", "question": "When does it expire?", "answers": ["20/01/2027"]}
+{"context": "ORANGE JUICE\n100% Natural - No Sugar Added\nVolume: 1 L\nExpiry: 20/01/2027", "question": "What is the volume?", "answers": ["1 L"]}
+{"context": "Chapter 3: The River\nThe morning was quiet when Sara reached\nthe old bridge. She counted 12 boats on\nthe water and wrote the date in her notebook:\n14 March 2024. Nobody else was there.", "question": "How many boats did Sara count?", "answers": ["12", "12 boats"]}
+{"context": "Chapter 3: The River\nThe morning was quiet when Sara reached\nthe old bridge. She counted 12 boats on\nthe water and wrote the date in her notebook:\n14 March 2024. Nobody else was there.", "question": "What date did she write?", "answers": ["14 March 2024"]}
+{"context": "Chapter 3: The River\nThe morning was quiet when Sara reached\nthe old bridge. She counted 12 boats on\nthe water and wrote the date in her notebook:\n14 March 2024. Nobody else was there.", "question": "Where did Sara go?", "answers": ["the old bridge", "old bridge"]}
+{"context": "Platform 4\nTrain to Alexandria\nDeparts 10:45", "question": "What time does the train leave?", "answers": ["10:45"]}
+{"context": "Platform 4\nTrain to Alexandria\nDeparts 10:45", "question": "Where is the train going?", "answers": ["Alexandria"]}
+{"context": "Ibuprofen 200 mg\nTake 1 tablet every 8 hours\nDo not exceed 6 tablets in 24 hours", "question": "How often should I take a tablet?", "answers": ["every 8 hours", "8 hours"]}
+{"context": "Ibuprofen 200 mg\nTake 1 tablet every 8 hours\nDo not exceed 6 tablets in 24 hours", "question": "What is the maximum number of tablets in a day?", "answers": ["6", "6 tablets"]}
+{"context": "Library closes at 9:30 pm\nNo food or drinks", "question": "When does the library close?", "answers": ["9:30 pm"]}
+{"context": "مخرج الطوارئ\nممنوع الوقوف أمام الباب", "question": "ما الممنوع هنا؟", "answers": ["الوقوف أمام الباب", "الوقوف"]}
+{"context": "عصير مانجو\nطبيعي ١٠٠٪\nالحجم: ٢٥٠ مل", "question": "ما حجم العصير؟", "answers": ["٢٥٠ مل", "٢٥٠"]}
+{"context": "الفصل الأول: البداية\nخرج أحمد من البيت في الصباح الباكر\nومشى إلى المدرسة مع صديقه علي.\nكان عدد الطلاب في الفصل ثلاثين طالبا.", "question": "مع من مشى أحمد إلى المدرسة؟", "answers": ["صديقه علي", "علي"]}
+{"context": "الفصل الأول: البداية\nخرج أحمد من البيت في الصباح الباكر\nومشى إلى المدرسة مع صديقه علي.\nكان عدد الطلاب في الفصل ثلاثين طالبا.", "question": "كم عدد الطلاب في الفصل؟", "answers": ["ثلاثين طالبا", "ثلاثين"]}
+{"context": "الفصل الأول: البداية\nخرج أحمد من البيت في الصباح الباكر\nومشى إلى المدرسة مع صديقه علي.\nكان عدد الطلاب في الفصل ثلاثين طالبا.", "question": "متى خرج أحمد من البيت؟", "answers": ["في الصباح الباكر", "الصباح الباكر"]}
+{"context": "صالح حتى ٢٠/٠٣/٢٠٢٧\nالكمية ١ لتر\nحليب طازج", "question": "متى تنتهي صلاحية الحليب؟", "answers": ["٢٠/٠٣/٢٠٢٧"]}
+{"context": "EMERGENCY EXIT\nKeep this door clear\nat all times", "question": "What is the price of this door?", "answers": []}
+{"context": "Platform 4\nTrain to Alexandria\nDeparts 10:45", "question": "How much is a ticket?", "answers": []}
+{"context": "ORANGE JUICE\n100% Natural - No Sugar Added\nVolume: 1 L\nExpiry: 20/01/2027", "question": "Who is the manufacturer?", "answers": []}
+{"context": "مخرج الطوارئ\nممنوع الوقوف أمام الباب", "question": "كم سعر التذكرة؟", "answers": []}

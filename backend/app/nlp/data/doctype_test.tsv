@@ -1,0 +1,43 @@
+label	text
+receipt	SUPERMARKET EXPRESS\nBananas 1.2kg 21.60\nDetergent 89.00\nTOTAL 110.60\nCASH 120.00\nCHANGE 9.40
+receipt	Taxi receipt\nTrip 18 km\nFare 145.00 EGP\nThank you for riding
+receipt	PARKING TICKET\nIn 10:05 Out 13:40\nAmount 30.00
+receipt	مخبز النور\nعيش بلدي ٥\nكرواسون ٢٠\nالإجمالي ٢٥ جنيه
+receipt	إيصال استلام نقدية\nالمبلغ ٥٠٠ جنيه\nالتوقيع
+receipt	Hotel invoice\nRoom 2 nights 3200.00\nService 320.00\nGrand total 3520.00
+receipt	صيدلية الشفاء\nبنادول ٣٥\nقطن ١٥\nالمجموع ٥٠
+menu	JUICE BAR\nStrawberry 30\nGuava 25\nAvocado 45
+menu	Pizza\nMargherita 120\nPepperoni 150\nFour cheese 160
+menu	SEAFOOD\nShrimp 250\nCalamari 180\nGrilled sea bass 220
+menu	عصائر طازجة\nقصب ١٠\nبرتقال ٢٠\nجوافة ٢٥
+menu	الفطار\nبيض بالبسطرمة ٤٥\nجبنة رومي ٣٠\nعيش ٥
+menu	Kids meals\nMini burger 60\nNuggets 55\nApple juice 20
+menu	ساندوتشات\nكبدة ٢٥\nسجق ٣٠\nبطاطس ١٥
+sign	Do not feed the animals
+sign	Out of order
+sign	Emergency assembly area
+sign	Hand wash station\nPlease wash your hands
+sign	ممنوع الاقتراب
+sign	المخرج من هنا
+sign	ممنوع ركن السيارات\nسيتم سحب السيارة
+medicine	Antacid tablets\nChew 2 tablets after meals\nMax 8 tablets per day
+medicine	Allergy relief 10 mg\nOne tablet once a day\nMay cause dizziness
+medicine	Insulin pen\nInject as directed by your doctor\nStore in refrigerator
+medicine	Throat lozenges\nDissolve 1 lozenge slowly every 3 hours
+medicine	دواء للصداع\nقرص عند اللزوم\nلا يزيد عن ٣ أقراص يوميا
+medicine	محلول معالجة الجفاف\nكيس في كوب ماء\nللأطفال والكبار
+medicine	نقط للأذن\n٣ نقاط مرتين يوميا\nيحفظ بعيدا عن الأطفال
+product_label	Greek yogurt\nHigh protein\nNet weight 170 g\nUse within 3 days of opening
+product_label	Sunflower oil\n1.8 L\nCholesterol free
+product_label	Corn flakes\nFortified with iron\n375 g
+product_label	Laundry detergent\n3 kg\nKeep away from eyes
+product_label	سمن نباتي\n٢ كيلو\nصنع في مصر
+product_label	مكرونة اسباجيتي\nالوزن ٤٠٠ جم\nمن القمح الصلب
+product_label	صلصة طماطم\nبدون ألوان صناعية\n٣٦٠ جم
+document	Thank you for your letter of 5 May.\nI am happy to confirm your booking.
+document	The river flows north for more than six thousand kilometres.
+document	Chapter 7\nThe storm\nThe wind grew stronger as night fell.
+document	Terms and conditions\nBy using this service you agree to the following rules.
+document	عزيزي محمد\nأرجو أن تكون بخير\nمع خالص التحيات
+document	يعتبر نهر النيل من أطول الأنهار في العالم.
+document	الباب الثالث\nقواعد اللغة العربية\nالجملة الاسمية تتكون من مبتدأ وخبر.

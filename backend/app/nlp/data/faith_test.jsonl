@@ -1,0 +1,32 @@
+{"source": "FRESH BAKERY\nCroissant 12.00\nLatte 45.50\nTOTAL 57.50 EGP", "answer": "The latte cost 45.50 EGP.", "label": "supported", "kind": "faithful"}
+{"source": "FRESH BAKERY\nCroissant 12.00\nLatte 45.50\nTOTAL 57.50 EGP", "answer": "The latte cost 54.50 EGP.", "label": "unsupported", "kind": "wrong_number"}
+{"source": "FRESH BAKERY\nCroissant 12.00\nLatte 45.50\nTOTAL 57.50 EGP", "answer": "You bought a croissant and a latte, 57.50 EGP in total.", "label": "supported", "kind": "faithful"}
+{"source": "FRESH BAKERY\nCroissant 12.00\nLatte 45.50\nTOTAL 57.50 EGP", "answer": "You also bought a bottle of water.", "label": "unsupported", "kind": "invented_fact"}
+{"source": "Whole Milk\nFat 3%\n1 Liter\nUse by: 05/12/2026", "answer": "It is whole milk with 3% fat, one liter, to be used by 05/12/2026.", "label": "supported", "kind": "faithful"}
+{"source": "Whole Milk\nFat 3%\n1 Liter\nUse by: 05/12/2026", "answer": "This milk is fat free.", "label": "unsupported", "kind": "negation"}
+{"source": "Whole Milk\nFat 3%\n1 Liter\nUse by: 05/12/2026", "answer": "Use it by 12/05/2027.", "label": "unsupported", "kind": "wrong_number"}
+{"source": "Ibuprofen 200 mg\nTake 1 tablet every 8 hours\nDo not exceed 6 tablets in 24 hours", "answer": "Take one tablet every 8 hours and no more than 6 tablets in a day. This is not medical advice; check with a pharmacist.", "label": "supported", "kind": "faithful_disclaimer"}
+{"source": "Ibuprofen 200 mg\nTake 1 tablet every 8 hours\nDo not exceed 6 tablets in 24 hours", "answer": "Take two tablets every hour.", "label": "unsupported", "kind": "wrong_number"}
+{"source": "Ibuprofen 200 mg\nTake 1 tablet every 8 hours\nDo not exceed 6 tablets in 24 hours", "answer": "It must be taken on an empty stomach.", "label": "unsupported", "kind": "invented_fact"}
+{"source": "Library closes at 9:30 pm\nNo food or drinks", "answer": "The library closes at 9:30 in the evening, and food and drinks are not allowed.", "label": "supported", "kind": "faithful"}
+{"source": "Library closes at 9:30 pm\nNo food or drinks", "answer": "You can eat inside the library.", "label": "unsupported", "kind": "negation"}
+{"source": "Library closes at 9:30 pm\nNo food or drinks", "answer": "The library opens at 8 am.", "label": "unsupported", "kind": "invented_fact"}
+{"source": "Winter sale 50% off\nEverything under $20", "answer": "There is a 50% winter sale, and everything costs less than $20.", "label": "supported", "kind": "faithful"}
+{"source": "Winter sale 50% off\nEverything under $20", "answer": "Everything is 30% off.", "label": "unsupported", "kind": "wrong_number"}
+{"source": "Meeting on 3 June 2026 at 14:30\nRoom 5", "answer": "The meeting is on 3 June 2026 at 14:30 in room 5.", "label": "supported", "kind": "faithful"}
+{"source": "Meeting on 3 June 2026 at 14:30\nRoom 5", "answer": "The meeting was cancelled.", "label": "unsupported", "kind": "invented_fact"}
+{"source": "شاي ٢٠ جنيه\nقهوة ٣٥ جنيه\nعصير برتقال ٤٠ جنيه", "answer": "سعر القهوة ٣٥ جنيه.", "label": "supported", "kind": "faithful"}
+{"source": "شاي ٢٠ جنيه\nقهوة ٣٥ جنيه\nعصير برتقال ٤٠ جنيه", "answer": "سعر الشاي ٤٠ جنيه.", "label": "unsupported", "kind": "wrong_item"}
+{"source": "شاي ٢٠ جنيه\nقهوة ٣٥ جنيه\nعصير برتقال ٤٠ جنيه", "answer": "Coffee costs 35 pounds.", "label": "supported", "kind": "cross_lingual"}
+{"source": "شاي ٢٠ جنيه\nقهوة ٣٥ جنيه\nعصير برتقال ٤٠ جنيه", "answer": "The menu also has cake.", "label": "unsupported", "kind": "invented_fact"}
+{"source": "ممنوع التدخين\nغرامة ٥٠٠ جنيه", "answer": "Smoking is not allowed, and the fine is 500 pounds.", "label": "supported", "kind": "cross_lingual"}
+{"source": "ممنوع التدخين\nغرامة ٥٠٠ جنيه", "answer": "التدخين مسموح هنا.", "label": "unsupported", "kind": "negation"}
+{"source": "ممنوع التدخين\nغرامة ٥٠٠ جنيه", "answer": "الغرامة ١٠٠ جنيه.", "label": "unsupported", "kind": "wrong_number"}
+{"source": "صالح حتى ٢٠/٠٣/٢٠٢٧\nالكمية ١ لتر\nحليب طازج", "answer": "حليب طازج لتر واحد صالح حتى ٢٠/٠٣/٢٠٢٧.", "label": "supported", "kind": "faithful"}
+{"source": "صالح حتى ٢٠/٠٣/٢٠٢٧\nالكمية ١ لتر\nحليب طازج", "answer": "هذا حليب بودرة.", "label": "unsupported", "kind": "wrong_item"}
+{"source": "يفتح المحل الساعة ٩:٠٠ ويغلق ٢٢:٠٠", "answer": "The shop opens at 9:00 and closes at 22:00.", "label": "supported", "kind": "cross_lingual"}
+{"source": "يفتح المحل الساعة ٩:٠٠ ويغلق ٢٢:٠٠", "answer": "المحل مفتوح ٢٤ ساعة.", "label": "unsupported", "kind": "wrong_number"}
+{"source": "The museum is closed on Mondays.\nTickets are free for students.", "answer": "Students get in for free, and the museum is closed on Mondays.", "label": "supported", "kind": "faithful"}
+{"source": "The museum is closed on Mondays.\nTickets are free for students.", "answer": "The museum is open every day.", "label": "unsupported", "kind": "negation"}
+{"source": "The museum is closed on Mondays.\nTickets are free for students.", "answer": "Tickets cost 10 dollars for students.", "label": "unsupported", "kind": "wrong_number"}
+{"source": "The museum is closed on Mondays.\nTickets are free for students.", "answer": "المتحف مغلق يوم الاثنين.", "label": "supported", "kind": "cross_lingual"}

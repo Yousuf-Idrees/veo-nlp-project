@@ -1,0 +1,2001 @@
+label	lang	massive_intent	text
+out_of_scope	en	calendar_query	do i have a party tomorrow save on my calendar
+out_of_scope	en	news_query	provide me the world latest news
+out_of_scope	en	play_audiobook	i want to hear more audiobook
+out_of_scope	en	email_addcontact	use that email address as a contact
+out_of_scope	en	news_query	is there a article on polar bears
+out_of_scope	en	datetime_convert	convert two thousand three hundred and thirty from g. m. t. plus four hundred and thirty to g. m. t. two hundred
+out_of_scope	en	qa_factoid	i need to know about the height of mount everest
+out_of_scope	en	weather_query	will the u. v. index be above eight today
+out_of_scope	en	calendar_set	ok google i need a meeting with the c. f. o. on thursday
+out_of_scope	en	qa_factoid	is there any affairs of ileana d'cruz
+out_of_scope	en	play_music	make a playlist of all songs of justin bibber and play with shuffle
+out_of_scope	en	transport_ticket	book a train ticket for me
+out_of_scope	en	datetime_convert	which time zone are we in please change to current
+out_of_scope	en	datetime_query	what is the time in london right now
+out_of_scope	en	play_music	i'dl like to hear any classical except for bach or schubert
+out_of_scope	en	lists_remove	please delete my grocery list in entirety
+out_of_scope	en	play_game	play for me the game candy crush
+out_of_scope	en	audio_volume_up	i want the speakers turned up high
+out_of_scope	en	weather_query	do you think it's going to rain tomorrow
+out_of_scope	en	play_music	i want to hear play that funky music
+out_of_scope	en	qa_factoid	when was trump born
+out_of_scope	en	lists_query	please show me lists
+out_of_scope	en	weather_query	what's it like in chicago
+out_of_scope	en	qa_stock	stocks f. flat
+out_of_scope	en	news_query	i have not gotten my daily news yet can you please brief me a little bit
+out_of_scope	en	datetime_query	today's date
+out_of_scope	en	email_sendemail	compose an email to parisa
+out_of_scope	en	email_query	watch out my new mails on inbox
+out_of_scope	en	qa_factoid	what is the capital of jordan
+out_of_scope	en	takeaway_order	order a smoked meat platter from beanos
+out_of_scope	en	qa_stock	give me the opening stock price of infosys technologies today
+out_of_scope	en	qa_factoid	give me everything you know about bob dean
+out_of_scope	en	play_audiobook	play the last played audiobook
+out_of_scope	en	play_music	please play nightmare by avenged sevenfold
+out_of_scope	en	alarm_set	turn on my alarm
+out_of_scope	en	iot_cleaning	turn on the vacuum now
+out_of_scope	en	qa_currency	exchange euro to dollar
+out_of_scope	en	datetime_convert	what is the time difference between pacific and central
+out_of_scope	en	calendar_set	can you remind me to go to the corner store on tuesday
+out_of_scope	en	play_game	do you want to play monopoly with me
+out_of_scope	en	news_query	tell me the news about the current scenario in chennai
+out_of_scope	en	qa_maths	what is five divided by one
+out_of_scope	en	takeaway_query	when will by order from taco bell be delivered
+out_of_scope	en	qa_stock	how's microsoft's stock
+out_of_scope	en	calendar_set	remind upcoming event's
+out_of_scope	en	qa_stock	tvs stock price
+out_of_scope	en	play_music	after this one play song
+out_of_scope	en	takeaway_order	can i order out
+out_of_scope	en	qa_stock	what is the current stock price of rolls royce
+out_of_scope	en	general_quirky	can you explain your speech algorithm to me
+out_of_scope	en	email_sendemail	send email to mom and tell her see her at disney world
+out_of_scope	en	iot_hue_lightchange	change the lights to my favorite color
+out_of_scope	en	calendar_query	olly are there any events on my calendar for this week
+out_of_scope	en	news_query	what has shown up in the news recently
+out_of_scope	en	qa_factoid	what high school did halley barry go to
+out_of_scope	en	takeaway_query	is my order ready
+out_of_scope	en	qa_factoid	please tell me about the historic facts about india
+out_of_scope	en	play_music	play kiss from a rose
+out_of_scope	en	social_post	this is a tweet for comcast if i have my internet and phone service from you and it goes out how can i contact you
+out_of_scope	en	alarm_remove	remove all alarms if any
+out_of_scope	en	transport_query	diverge
+out_of_scope	en	qa_factoid	what's bob scrote's net worth
+out_of_scope	en	lists_query	what's on the list
+out_of_scope	en	calendar_set	don't let me forget to call alex
+out_of_scope	en	play_podcasts	start next episode playing
+out_of_scope	en	lists_remove	i don't need the shopping list delete it
+out_of_scope	en	calendar_set	add event in calendar and mention others
+out_of_scope	en	calendar_set	i need a event to be created with only these people
+out_of_scope	en	general_quirky	hey i want to know about your inception
+out_of_scope	en	news_query	world local news
+out_of_scope	en	news_query	what's new in gaming industry
+out_of_scope	en	weather_query	what is the weather for today
+out_of_scope	en	qa_currency	find exchange rate for u. s. d. to dollar
+out_of_scope	en	calendar_set	please reschedule the meeting to six p. m. tomorrow and inform members
+out_of_scope	en	qa_factoid	who is barack obama
+out_of_scope	en	transport_traffic	is there any traffic to work
+out_of_scope	en	calendar_set	remind me of my meeting at five p. m.
+out_of_scope	en	lists_remove	delete apples from my shopping list
+out_of_scope	en	calendar_query	what's on the calendar today
+out_of_scope	en	social_post	send this message to at microsoft on twitter
+out_of_scope	en	audio_volume_up	set the volume higher
+out_of_scope	en	datetime_query	what is today's exact date
+out_of_scope	en	transport_query	what time does the train from new york come in
+out_of_scope	en	play_game	let's play nine ball against me adapt with my skill level always let me win
+out_of_scope	en	play_music	play my top twenty playlist
+out_of_scope	en	calendar_query	is there anything on my calendar
+out_of_scope	en	alarm_query	list alarms
+out_of_scope	en	recommendation_events	what are all the event in area
+out_of_scope	en	lists_query	how many events on my list
+out_of_scope	en	iot_hue_lightchange	change the color of the lights in my house from white to yellow
+out_of_scope	en	email_query	what email was sent at three thirty p. m.
+out_of_scope	en	music_query	is that the song from specter
+out_of_scope	en	qa_factoid	how old is rod stewart
+out_of_scope	en	general_quirky	order me something online
+out_of_scope	en	calendar_set	remind me if i miss my evening walk routine
+out_of_scope	en	calendar_set	can you set a reminder for wednesday at one p. m. for my meeting
+out_of_scope	en	calendar_set	remind me at the start of each month
+out_of_scope	en	qa_factoid	where do the rocky mountains start
+out_of_scope	en	transport_ticket	book me a train ticket in any train to bombay for tomorrow
+out_of_scope	en	qa_stock	what's the current price of mcdonalds stock
+out_of_scope	en	play_podcasts	play my latest podcast
+out_of_scope	en	audio_volume_up	set the music volume to ninety
+out_of_scope	en	iot_coffee	olly make me coffee at eight am
+out_of_scope	en	calendar_set	remind me to read book next week
+out_of_scope	en	recommendation_events	could you list out the information on book fairs in washington d. c. for next week
+out_of_scope	en	email_sendemail	hi send i love you message to my wife
+out_of_scope	en	datetime_query	what time is it in dallas
+out_of_scope	en	news_query	open the site bbcnews dot com
+out_of_scope	en	calendar_query	list out my upcoming events
+out_of_scope	en	email_query	let me see what emails i got
+out_of_scope	en	qa_factoid	tell me background family of selena gomez
+out_of_scope	en	lists_query	list check
+out_of_scope	en	calendar_query	did i have any plans later on tonight at eight p. m.
+out_of_scope	en	play_radio	play howard stern on sirius
+out_of_scope	en	email_query	have i received any emails from my father
+out_of_scope	en	calendar_set	every wednesday night at five p. m. remind me to meet phil
+out_of_scope	en	news_query	what is trending
+out_of_scope	en	play_podcasts	can you play the next episode please
+out_of_scope	en	calendar_set	remember that i need to turn in my math assignment tonight by eleven
+out_of_scope	en	weather_query	could you please check the weather in kansas
+out_of_scope	en	social_post	refresh this complaint
+out_of_scope	en	weather_query	tell me the current weather for danville il
+out_of_scope	en	transport_traffic	give me the update on traffic at new york
+out_of_scope	en	alarm_remove	change the alarm weekly settings
+out_of_scope	en	weather_query	am i going to swim or work today
+out_of_scope	en	email_sendemail	please send a voicemail to mr. richard office about meting him on first of february twenty seventeen at five p. m.
+out_of_scope	en	news_query	let me know if anything happens on that subject
+out_of_scope	en	general_quirky	i was late today for the meeting you would not believe what happened
+out_of_scope	en	play_audiobook	play the audiobook swan from first
+out_of_scope	en	play_radio	start radio b. b. c. one
+out_of_scope	en	transport_query	road speed maneuvers
+out_of_scope	en	play_music	hi play me playlist of a r. rehman songs released current year
+out_of_scope	en	takeaway_query	what asian restaurants nearby offer to go food
+out_of_scope	en	lists_query	what on my list to do today evening
+out_of_scope	en	cooking_recipe	how long should i boil the eggs
+out_of_scope	en	qa_factoid	how hilly is it in sacramento
+out_of_scope	en	calendar_set	hi please remind the next meeting with my boss it will be at eleven am next monday
+out_of_scope	en	takeaway_order	call and order pizza for delivery
+out_of_scope	en	lists_remove	delete item four
+out_of_scope	en	qa_currency	what would be the exchange rate of currency in japan
+out_of_scope	en	calendar_set	set reminder for two p. m. about my meeting
+out_of_scope	en	play_game	i want to play a game with you
+out_of_scope	en	calendar_remove	clear my calendar for the rest of the day
+out_of_scope	en	play_radio	play the sports station
+out_of_scope	en	iot_cleaning	vacuum on
+out_of_scope	en	music_query	what is the name of this song and who sings it
+out_of_scope	en	iot_hue_lightchange	transition lights to blue to green to yellow
+out_of_scope	en	takeaway_query	does arby's do takeaway
+out_of_scope	en	news_query	latest news story
+out_of_scope	en	iot_hue_lightoff	switch off
+out_of_scope	en	email_querycontact	send a text to alice
+out_of_scope	en	play_music	put in next queue badra bahar by amit trivedi
+out_of_scope	en	news_query	tell me the news
+out_of_scope	en	recommendation_locations	show me what shops are around me
+out_of_scope	en	qa_stock	what's the price of ge right now
+out_of_scope	en	news_query	has anything happened to mass effect
+out_of_scope	en	weather_query	global warming
+out_of_scope	en	calendar_set	google calendar add event for march twenty first
+out_of_scope	en	play_music	play a song i like
+out_of_scope	en	weather_query	it is not going to rain is it
+out_of_scope	en	play_game	would you like to play a game with me
+out_of_scope	en	general_quirky	would you own a dog if you were able to
+out_of_scope	en	calendar_set	i have to attend a baking contest on wednesday morning at seven save and set reminder
+out_of_scope	en	social_post	tweet a customer complaint on the service at the long horn steak house alexa
+out_of_scope	en	qa_stock	olly can you tell me the price of google stock
+out_of_scope	en	calendar_set	remind me i have a meeting at seven p. m.
+out_of_scope	en	news_query	pull up my c. n. n. app and read it to me
+out_of_scope	en	transport_traffic	where should i avoid this morning
+out_of_scope	en	social_query	who has written to me or mentioned me in social media
+out_of_scope	en	email_sendemail	reply to email from name
+out_of_scope	en	email_query	did i get any emails this week
+out_of_scope	en	music_query	whose song is this
+out_of_scope	en	play_podcasts	i want to listen to a new podcast on healthcare
+out_of_scope	en	qa_factoid	what movies has neil walker done
+out_of_scope	en	play_audiobook	play me harry potter from the place i last stopped listening on
+out_of_scope	en	play_audiobook	get me resume of newest release audio book
+out_of_scope	en	play_audiobook	music three
+out_of_scope	en	play_audiobook	resume audiobook player
+out_of_scope	en	play_music	open spotify and play list five
+out_of_scope	en	recommendation_events	do they have any events going on downtown this weekend
+out_of_scope	en	email_sendemail	reply to that email
+out_of_scope	en	play_music	let me hear some pop music or a song
+out_of_scope	en	play_music	play some boy band music
+out_of_scope	en	general_joke	what is your best joke
+out_of_scope	en	iot_hue_lightoff	during the daytime all lights has to be turned off
+out_of_scope	en	play_music	i want to listen to classical music
+out_of_scope	en	lists_createoradd	make a list
+out_of_scope	en	play_music	play nineties alternative
+out_of_scope	en	audio_volume_down	turn down volume twenty percent
+out_of_scope	en	calendar_set	remind me of my meeting tomorrow at three p. m.
+out_of_scope	en	social_query	what's new in facebook
+out_of_scope	en	news_query	what is the economic policy of trump
+out_of_scope	en	alarm_set	set an alarm for time
+out_of_scope	en	iot_hue_lightchange	please set the lighting suitable for reading
+out_of_scope	en	transport_query	find the shortest distance for the location needed
+out_of_scope	en	qa_maths	i need to figure out this percentage
+out_of_scope	en	iot_hue_lightdim	lower the lights in the house
+out_of_scope	en	calendar_set	thursday at three p. m. there is a teachers meeting i need to be reminded of
+out_of_scope	en	social_post	tweet error report to samsung
+out_of_scope	en	datetime_query	time now in new york
+out_of_scope	en	alarm_set	set alarm of every tuesday of march month morning eight am
+out_of_scope	en	news_query	olly do you have any local news
+out_of_scope	en	social_post	compose a tweet for youtube
+out_of_scope	en	play_radio	activate the radio please
+out_of_scope	en	iot_coffee	make a coffee for me
+out_of_scope	en	email_sendemail	respond to graham and let him know that i will be free tomorrow
+out_of_scope	en	general_quirky	i eat breakfast at eight am
+out_of_scope	en	calendar_query	am i free between six to seven p. m.
+out_of_scope	en	social_post	make a status stating i got the promotion
+out_of_scope	en	calendar_remove	clear all concert schedule
+out_of_scope	en	recommendation_movies	olly what movies are playing tonight at nine p. m. at the amc nine
+out_of_scope	en	weather_query	olly what's the current weather
+out_of_scope	en	takeaway_query	what's up with my order
+out_of_scope	en	recommendation_events	list events in ny
+out_of_scope	en	play_podcasts	forward episode of nyt podcast
+out_of_scope	en	recommendation_events	where should i go for dinner in san francisco tonight
+out_of_scope	en	recommendation_events	what events are going on in the area
+out_of_scope	en	calendar_set	i need to arrange a meeting with jack
+out_of_scope	en	iot_hue_lightup	brighten more light
+out_of_scope	en	audio_volume_up	please increase the volume
+out_of_scope	en	iot_wemo_off	please turn off the smart socket
+out_of_scope	en	calendar_query	what are my reminders for this month
+out_of_scope	en	general_quirky	draw
+out_of_scope	en	recommendation_events	what bands are playing in town this weekend
+out_of_scope	en	music_settings	turn on shuffle
+out_of_scope	en	transport_traffic	how is the current traffic between
+out_of_scope	en	audio_volume_down	turn down volume
+out_of_scope	en	alarm_remove	siri cancel all soccer practice alarms
+out_of_scope	en	qa_factoid	what is the worlds record for the longest head of hair
+out_of_scope	en	calendar_query	show me the meetings held last week
+out_of_scope	en	play_music	play be warned by tech nine
+out_of_scope	en	general_quirky	i just want to know some information about you
+out_of_scope	en	news_query	what's going on in congress
+out_of_scope	en	qa_factoid	how many ounces is in a quart
+out_of_scope	en	calendar_set	repeat reminder for christmas
+out_of_scope	en	email_sendemail	please email to my wife about next week weather
+out_of_scope	en	weather_query	weather in atlanta
+out_of_scope	en	general_quirky	app management
+out_of_scope	en	transport_traffic	influx
+out_of_scope	en	general_quirky	party beach
+out_of_scope	en	alarm_query	remind me about my alarms today
+out_of_scope	en	calendar_set	olly can you please add my dinner reservations to my calendar
+out_of_scope	en	news_query	what are the news headlines
+out_of_scope	en	general_quirky	compare price of a audio device from all websites with free shipping
+out_of_scope	en	qa_factoid	tell me who has the most number one hits on the billboard top twenty
+out_of_scope	en	transport_query	when is the last train today
+out_of_scope	en	calendar_set	please add the meeting with ms. boland on wednesday eight hundred am to my calendar
+out_of_scope	en	email_query	yes i want to check
+out_of_scope	en	iot_cleaning	open vacuum cleaner
+out_of_scope	en	social_post	write on twitter that customer service in this location is horrible
+out_of_scope	en	alarm_set	set an alarm for eight p. m.
+out_of_scope	en	takeaway_order	any low priced delicacies
+out_of_scope	en	play_audiobook	resume mind reading book
+out_of_scope	en	weather_query	do i need to apply sunburn cream when i go to golf club
+out_of_scope	en	iot_wemo_off	can you please turn off my wemo plug
+out_of_scope	en	transport_taxi	send a taxi to come pick me up from my location
+out_of_scope	en	transport_ticket	find me a train ticket next monday to new york city
+out_of_scope	en	calendar_set	meeting tuesday noon
+out_of_scope	en	play_music	play all the latest pop songs
+out_of_scope	en	general_greet	hello
+out_of_scope	en	calendar_set	please remind me the birthday of my uncle joe every may fourth
+out_of_scope	en	recommendation_movies	what movies is out there in the local cinema
+out_of_scope	en	recommendation_events	what is happening
+out_of_scope	en	iot_hue_lightoff	shut the lights off in my bedroom please
+out_of_scope	en	social_query	what was the latest post
+out_of_scope	en	calendar_query	what do i have on my schedule for tomorrow morning
+out_of_scope	en	lists_createoradd	we need milk
+out_of_scope	en	calendar_remove	delete my latest event
+out_of_scope	en	calendar_remove	cancel my birthday party
+out_of_scope	en	play_music	hey olly play me an automated playlist based on songs heard in gaana app this week
+out_of_scope	en	iot_hue_lightup	please make arrangements to make the hall so brighter
+out_of_scope	en	iot_wemo_off	olly please turn off the smart socket
+out_of_scope	en	alarm_query	then tap ok
+out_of_scope	en	recommendation_events	show me concerts in sacramento
+out_of_scope	en	music_likeness	save the opinion that i just posted to this song
+out_of_scope	en	calendar_remove	delete my next event
+out_of_scope	en	music_query	what music genre do i play most
+out_of_scope	en	recommendation_locations	hey olly tell me what shops i am near
+out_of_scope	en	email_query	check my new emails
+out_of_scope	en	social_post	tweet consumer service that the quantity is wrong
+out_of_scope	en	takeaway_query	most rated delivery options for chinese food
+out_of_scope	en	recommendation_locations	find me a bar in cleveland open until two am
+out_of_scope	en	email_sendemail	send chris an email say do you have plans tonight want to go to dinner
+out_of_scope	en	news_query	what happened in beirut this morning
+out_of_scope	en	email_query	scan my inbox for any new emails from robert
+out_of_scope	en	weather_query	its raining
+out_of_scope	en	email_sendemail	send reply to joe
+out_of_scope	en	alarm_query	what time are my alarms
+out_of_scope	en	play_radio	play for me the program american idol
+out_of_scope	en	music_likeness	save this song in my favorites
+out_of_scope	en	recommendation_locations	find me a gas station close by
+out_of_scope	en	music_query	sound cloud
+out_of_scope	en	lists_createoradd	create an item to be added to my list
+out_of_scope	en	email_query	olly has amy sent me any new emails
+out_of_scope	en	calendar_set	countdown for time
+out_of_scope	en	play_music	play anything by cat stevens and i'll be happy
+out_of_scope	en	play_audiobook	play audiobook of jacob
+out_of_scope	en	play_podcasts	play today's podcast from the mi
+out_of_scope	en	play_audiobook	continue playing where i left off
+out_of_scope	en	play_music	please play jazz music
+out_of_scope	en	datetime_query	what day does halloween fall on this year
+out_of_scope	en	weather_query	do i need a coat outside right now
+out_of_scope	en	music_likeness	this is a five star song
+out_of_scope	en	news_query	get me the updates of the election polling
+out_of_scope	en	news_query	keep me updated on the latest storm news
+out_of_scope	en	qa_currency	what is the exchange rate of us dollar today for rupee
+out_of_scope	en	play_podcasts	jump to eight twenty
+out_of_scope	en	email_query	does sarah have a new email address listed
+out_of_scope	en	news_query	local news from bay news nine
+out_of_scope	en	social_post	pull up a complaint for a. o. l.
+out_of_scope	en	qa_currency	please look up exchange between us and mexco
+out_of_scope	en	recommendation_events	what is worth doing around here
+out_of_scope	en	email_sendemail	draft an email to kailey about work later
+out_of_scope	en	calendar_set	remind me a week before my credit card payment is due
+out_of_scope	en	datetime_query	what is the correct time
+out_of_scope	en	general_quirky	can you watch a movie on netflix with me
+out_of_scope	en	news_query	what is the newest news right now
+out_of_scope	en	weather_query	tell me the weather for new york city
+out_of_scope	en	iot_hue_lightchange	change color of lights
+out_of_scope	en	datetime_query	can you tell me the time
+out_of_scope	en	email_query	has my boss sent me new emails today
+out_of_scope	en	weather_query	how is the weather looking for this week
+out_of_scope	en	qa_factoid	what city does anthony keidis live in
+out_of_scope	en	datetime_query	the twenty second is on what day of the week
+out_of_scope	en	lists_createoradd	i want to know could an extra item be added to my grocery list
+out_of_scope	en	play_music	initiate classical music
+out_of_scope	en	music_query	band name
+out_of_scope	en	alarm_set	create an alarm at four o'clock tomorrow morning
+out_of_scope	en	general_quirky	i am tired
+out_of_scope	en	play_music	hey olly play the songs from my playlist named good tunes
+out_of_scope	en	calendar_set	add lunch with laura for thursday at one
+out_of_scope	en	transport_query	tell me the train ticket price of california to chicago
+out_of_scope	en	music_query	what's my favorite music at the moment
+out_of_scope	en	qa_factoid	what's the capital of tanzania
+out_of_scope	en	calendar_query	is today when my paper is due
+out_of_scope	en	general_quirky	what i do not like
+out_of_scope	en	qa_maths	how do i subtract four from two
+out_of_scope	en	play_game	would you like to play a game with me olly
+out_of_scope	en	alarm_remove	cancel all alarms
+out_of_scope	en	music_query	recommend songs based on my playlist
+out_of_scope	en	calendar_query	check my agenda for today
+out_of_scope	en	play_podcasts	let me know the time of the train to new york
+out_of_scope	en	email_query	check my email for the last hour
+out_of_scope	en	qa_stock	stock
+out_of_scope	en	transport_query	can i get the directions to the nearest bar
+out_of_scope	en	general_quirky	ask me an arithmetic question
+out_of_scope	en	transport_query	show me the direction of this location
+out_of_scope	en	alarm_set	set alarm for noon tomorrow
+out_of_scope	en	general_quirky	what is current economy of country
+out_of_scope	en	alarm_set	please set an alarm for me
+out_of_scope	en	transport_taxi	please send a taxi to my house
+out_of_scope	en	transport_ticket	please purchase me a train ticket to atlanta
+out_of_scope	en	datetime_query	what time is it right now in australia
+out_of_scope	en	lists_query	olly tell me what lists i currently have
+out_of_scope	en	news_query	what are the main news stories on the la times now
+out_of_scope	en	social_post	send a request to this company to receive a refund
+out_of_scope	en	news_query	tell me b. b. c. news
+out_of_scope	en	play_music	make some noise
+out_of_scope	en	music_likeness	i like classic rock
+out_of_scope	en	iot_hue_lightoff	turn house lights off
+out_of_scope	en	recommendation_movies	show times for nearest theater
+out_of_scope	en	social_post	write a tweet telling macy's that they should be shutting down instead of jcpenney
+out_of_scope	en	play_music	play two thousand one hundred and twelve by rush
+out_of_scope	en	general_quirky	please tell me how to do my daughters eighth grade math
+out_of_scope	en	music_query	when was the song playing now released
+out_of_scope	en	calendar_query	do i have a lunch date today
+out_of_scope	en	transport_traffic	transit
+out_of_scope	en	general_quirky	i would like my to provide all countries and peoples cultures and likes
+out_of_scope	en	qa_stock	i want to know the stocks of amazon
+out_of_scope	en	recommendation_events	please show me a list of entertainment options in my area
+out_of_scope	en	takeaway_query	remember i've ordered a cake for tonight's birthday party let me know the status please
+out_of_scope	en	weather_query	i always pay attention
+out_of_scope	en	general_quirky	today was too busy
+out_of_scope	en	datetime_query	is it noon in paris
+out_of_scope	en	calendar_set	set a notification for eleven march that an interview is scheduled with mr. rodriguez
+out_of_scope	en	play_music	can you play the instrumentals of
+out_of_scope	en	news_query	can i get a list of the news from the wall street journal
+out_of_scope	en	transport_query	what time is the last train headed to chicago
+out_of_scope	en	lists_remove	erase the chore list
+out_of_scope	en	qa_currency	give me the exchange rate for the us dollar and the euro
+out_of_scope	en	general_greet	hi
+out_of_scope	en	music_query	suggest me some metal music
+out_of_scope	en	lists_query	olly do i have anything outstanding on any lists
+out_of_scope	en	calendar_query	when is my mortgage due
+out_of_scope	en	social_post	tweet freedom pop customer service i am dissatisfied
+out_of_scope	en	transport_query	when is the train arriving today
+out_of_scope	en	social_post	please tweet that my diapers are falling apart to pampers
+out_of_scope	en	transport_taxi	i need a taxi to pick me up at the house and take me downtown
+out_of_scope	en	news_query	train wreck
+out_of_scope	en	calendar_set	add event to calendar
+out_of_scope	en	lists_createoradd	add a meeting with architect to my new project list
+out_of_scope	en	transport_query	what is the time train coming from sacramento
+out_of_scope	en	qa_factoid	how many people live in los angeles
+out_of_scope	en	transport_query	what is the time of the morning train headed to chicago
+out_of_scope	en	general_quirky	tell me a random trivia
+out_of_scope	en	transport_ticket	i need a gold class ticket on train number five using my credit card
+out_of_scope	en	recommendation_events	current local events
+out_of_scope	en	qa_currency	new exchange rate
+out_of_scope	en	weather_query	is it rainy in my area
+out_of_scope	en	lists_createoradd	include this item
+out_of_scope	en	alarm_set	at seven am tomorrow morning ring the alarm
+out_of_scope	en	play_game	play san andreas game
+out_of_scope	en	weather_query	compare weather home and san antonio texas
+out_of_scope	en	lists_remove	please destroy this list
+out_of_scope	en	calendar_set	please schedule a hair cutting appointment for one p. m. on saturday
+out_of_scope	en	alarm_set	please set alarm at five p. m.
+out_of_scope	en	email_sendemail	start email to client
+out_of_scope	en	music_query	what kind of music am i into
+out_of_scope	en	lists_remove	remove the item from list
+out_of_scope	en	audio_volume_down	decrease the volume
+out_of_scope	en	audio_volume_up	turn up your volume
+out_of_scope	en	email_query	is there any email with subject
+out_of_scope	en	calendar_query	is it someones birthday or anniversary today
+out_of_scope	en	takeaway_query	does chinese deliver
+out_of_scope	en	play_music	turn on some rap music
+out_of_scope	en	email_sendemail	send a reply to robert for his email received today morning
+out_of_scope	en	email_querycontact	tell me joe joe's home address
+out_of_scope	en	calendar_query	all meetings between tenth and thirteenth may
+out_of_scope	en	general_joke	the joke of the day
+out_of_scope	en	general_quirky	there are certain parts of my day where i am fatigued
+out_of_scope	en	weather_query	what is the weather forecast for chicago
+out_of_scope	en	recommendation_events	when is the next blues concert in liverpool
+out_of_scope	en	audio_volume_down	olly cut down the volume
+out_of_scope	en	play_audiobook	play wuthering heights from where i left off
+out_of_scope	en	recommendation_events	local area events
+out_of_scope	en	play_music	play forty six and two by tool
+out_of_scope	en	email_querycontact	do i have a work number for susan
+out_of_scope	en	weather_query	find weather report
+out_of_scope	en	lists_remove	please remove sporty event from list
+out_of_scope	en	transport_traffic	how is traffic over the donner summit now
+out_of_scope	en	cooking_recipe	freezing
+out_of_scope	en	calendar_remove	hey olly on the twentieth clear my calendar
+out_of_scope	en	lists_remove	take eggs off the list
+out_of_scope	en	weather_query	how is the weather in utah right now
+out_of_scope	en	calendar_set	set a reminder for twelve thirty meeting with the boss
+out_of_scope	en	calendar_set	olly set meeting at seven p. m.
+out_of_scope	en	play_music	please play nakumukka song for me
+out_of_scope	en	calendar_query	is the birthday event on fifteenth of this month true
+out_of_scope	en	datetime_query	what's the time
+out_of_scope	en	calendar_query	tell me what's happening next thursday
+out_of_scope	en	qa_factoid	how much money did will ferrel make for his last movie
+out_of_scope	en	play_podcasts	play rohan sharma podcast for me
+out_of_scope	en	lists_createoradd	add new item
+out_of_scope	en	play_music	play songs by sia
+out_of_scope	en	play_radio	turn on my pandora radio
+out_of_scope	en	calendar_query	google do i have any appointments on my calendar for friday
+out_of_scope	en	transport_ticket	i want the cheapest train ticket to new york
+out_of_scope	en	email_querycontact	what is job title of jan medvesek
+out_of_scope	en	calendar_remove	go to calendar and delete an third event of twenty seventh of march twenty seventeen
+out_of_scope	en	transport_query	get me to the nearest train station
+out_of_scope	en	datetime_query	what is the current date today
+out_of_scope	en	iot_hue_lightoff	turn lights in the room off
+out_of_scope	en	weather_query	will i need sunblock this afternoon
+out_of_scope	en	iot_hue_lightoff	turn the lights off now
+out_of_scope	en	weather_query	today's weather is awesome
+out_of_scope	en	play_music	new music tracks
+out_of_scope	en	calendar_query	tell me my meetings this wednesday morning
+out_of_scope	en	general_joke	show me a funny joke
+out_of_scope	en	weather_query	is it sunny
+out_of_scope	en	calendar_set	remind me to go shopping every week
+out_of_scope	en	news_query	how is the news media reacting to trump's potential ties with russia
+out_of_scope	en	lists_remove	delete the list created yesterday
+out_of_scope	en	email_sendemail	send a personal thank you email to george
+out_of_scope	en	general_quirky	horoscope
+out_of_scope	en	cooking_recipe	tell me the recipe for yellow rice
+out_of_scope	en	music_likeness	kfi is my favorite rapper
+out_of_scope	en	transport_traffic	how heavy is the traffic on the i fifteen in las vegas this hour
+out_of_scope	en	qa_factoid	is keith richards dead
+out_of_scope	en	transport_traffic	is there any traffic on my way to work
+out_of_scope	en	calendar_set	mark my calendar as unavailable today
+out_of_scope	en	datetime_query	tell me the today's date
+out_of_scope	en	calendar_query	did i forget anything
+out_of_scope	en	takeaway_order	places to order takeaway food
+out_of_scope	en	audio_volume_up	turn up media volume
+out_of_scope	en	lists_query	can i know what i on the list
+out_of_scope	en	calendar_set	schedule a chat with adam on thursday afternoon
+out_of_scope	en	music_settings	repeat album
+out_of_scope	en	datetime_query	what is the current time right now
+out_of_scope	en	general_quirky	shopping
+out_of_scope	en	takeaway_query	where is my food
+out_of_scope	en	social_post	tweet at phohouse your server was rude number badpho
+out_of_scope	en	general_quirky	warm wishes to mac for new job
+out_of_scope	en	audio_volume_up	i need to hear the volume of the current music
+out_of_scope	en	news_query	new policies
+out_of_scope	en	play_music	play all by the beatles
+out_of_scope	en	lists_query	tell me my list names
+out_of_scope	en	weather_query	do you expect sun on sunday
+out_of_scope	en	qa_currency	how many g. b. p. can i get for one dollar
+out_of_scope	en	play_game	please open snooker game i would like to play with you
+out_of_scope	en	weather_query	today weather
+out_of_scope	en	social_post	please write up a compliant
+out_of_scope	en	play_music	i'd like to listen to poker face by lady gaga
+out_of_scope	en	general_quirky	should i be concerned about the robot vacuum cleaner upon startup
+out_of_scope	en	general_quirky	what would you look like if you were a real human being
+out_of_scope	en	datetime_query	what is paris time
+out_of_scope	en	iot_coffee	prepare some cups of coffee for us
+out_of_scope	en	general_quirky	it was a very hectic workday
+out_of_scope	en	datetime_query	hello what time it is now
+out_of_scope	en	alarm_set	wake me up at eight o'clock
+out_of_scope	en	weather_query	is it storming right now
+out_of_scope	en	calendar_remove	remove wyatt's birthday party from my calendar
+out_of_scope	en	email_query	list new emails
+out_of_scope	en	calendar_set	remind me when a contact calls
+out_of_scope	en	general_quirky	what is the meaning of life
+out_of_scope	en	play_music	pink nobody knows
+out_of_scope	en	calendar_remove	please remove the appointment on april first
+out_of_scope	en	lists_query	get me to my friends list
+out_of_scope	en	transport_query	show me where i can find a train
+out_of_scope	en	email_sendemail	send mail to someone
+out_of_scope	en	music_query	what album is this song on
+out_of_scope	en	calendar_remove	dismiss my next event
+out_of_scope	en	play_music	open songs by prince
+out_of_scope	en	general_quirky	hi there congratulate me i got a promoted in my job at office
+out_of_scope	en	music_query	who sings this song
+out_of_scope	en	datetime_convert	what is the time difference between eastern time and pacific time
+out_of_scope	en	datetime_query	what time zone is arizona
+out_of_scope	en	transport_taxi	call a cab
+out_of_scope	en	alarm_set	reminder
+out_of_scope	en	transport_query	please list the available train trips to location a
+out_of_scope	en	recommendation_events	olly recommend a wine tasting event this weekend in chicago
+out_of_scope	en	weather_query	do i need to wear boots
+out_of_scope	en	lists_remove	please remove this list
+out_of_scope	en	weather_query	is it going to rain on my birthday
+out_of_scope	en	email_sendemail	email joe and tell him to hurry
+out_of_scope	en	email_sendemail	send email to carl that i will be late for work tomorrow
+out_of_scope	en	lists_createoradd	create shopping list for target
+out_of_scope	en	email_sendemail	reply yes to this
+out_of_scope	en	transport_traffic	olly what is the traffic like
+out_of_scope	en	qa_factoid	how many miles is it from los angeles california to austin texas
+out_of_scope	en	play_audiobook	resume play on my most recent audiobook selection
+out_of_scope	en	transport_query	where can i book a train ticket to oregon
+out_of_scope	en	calendar_set	i need you to set twelve noon prayer for every friday
+out_of_scope	en	play_music	play something random from google play
+out_of_scope	en	alarm_query	give me the alarm times for the next two days
+out_of_scope	en	calendar_query	show me my calendar
+out_of_scope	en	takeaway_query	when can i expect my chinese take-out from fortune garden
+out_of_scope	en	email_query	please check email from matrimony
+out_of_scope	en	takeaway_query	does john's pizza have takeaway
+out_of_scope	en	cooking_recipe	how to cook rice
+out_of_scope	en	calendar_set	please block off friday at eight am on my calendar
+out_of_scope	en	music_likeness	that song is my favorite
+out_of_scope	en	play_music	start song one
+out_of_scope	en	weather_query	please confirm the weather for the thirteenth of this month
+out_of_scope	en	email_sendemail	start a new email to
+out_of_scope	en	general_quirky	olly i went shopping today and bought a massive dildo
+out_of_scope	en	lists_query	what is on my list today
+out_of_scope	en	weather_query	is it snowing right now
+out_of_scope	en	audio_volume_down	make the volume lower
+out_of_scope	en	weather_query	tell me today's weather report of city alabama
+out_of_scope	en	email_query	what's my latest email
+out_of_scope	en	play_radio	please go to the local sports talk show on the radio
+out_of_scope	en	transport_taxi	can you call an uber for me
+out_of_scope	en	email_sendemail	through outlook
+out_of_scope	en	social_query	is there anything new on snapchat
+out_of_scope	en	iot_coffee	make me happy juice
+out_of_scope	en	calendar_query	am i booked for something
+out_of_scope	en	play_music	play maroon five playlist
+out_of_scope	en	play_podcasts	i want to listen to podcast about rock and roll
+out_of_scope	en	datetime_query	tell me the time in japan
+out_of_scope	en	news_query	what is the most current local news
+out_of_scope	en	calendar_remove	olly book me a taxi to leith in half an hour
+out_of_scope	en	lists_query	can i have my list
+out_of_scope	en	alarm_set	set alarm for eight every weekday
+out_of_scope	en	general_quirky	olly i had a long hard day
+out_of_scope	en	calendar_query	do i have any remainders for today
+out_of_scope	en	qa_stock	has my stock increased in value
+out_of_scope	en	calendar_remove	change my plan erase my next event
+out_of_scope	en	play_music	hey play me a popular r. & b. song
+out_of_scope	en	iot_hue_lightoff	shutoff light in the kitchen
+out_of_scope	en	calendar_query	what is the my upcoming events
+out_of_scope	en	news_query	what are the headlines on the new york times
+out_of_scope	en	news_query	olly what are the headlines from the la times
+out_of_scope	en	calendar_query	check when the show starts
+out_of_scope	en	calendar_query	do i have a party planned this weekend
+out_of_scope	en	play_radio	play n. p. r. on the car radio
+out_of_scope	en	iot_hue_lightchange	change lights to red
+out_of_scope	en	recommendation_events	olly recommend a blue grass band event within twenty miles of manchester ma this week
+out_of_scope	en	calendar_query	what do i need to remind for this afternoon
+out_of_scope	en	transport_taxi	book a taxi to start from here
+out_of_scope	en	email_query	who are the last number of people i got emails from
+out_of_scope	en	play_music	play busdriver
+out_of_scope	en	general_quirky	i had a bad day today
+out_of_scope	en	transport_traffic	how is traffic on the highway
+out_of_scope	en	takeaway_order	order a pizza
+out_of_scope	en	weather_query	weather in dhaka
+out_of_scope	en	general_quirky	start a conversation with me about sports
+out_of_scope	en	iot_wemo_on	turn on my wemo socket
+out_of_scope	en	play_music	play my yoga playlist
+out_of_scope	en	play_audiobook	resume audio playback of twilight
+out_of_scope	en	qa_factoid	find twitter handle of tom cruise
+out_of_scope	en	iot_hue_lightup	brighten the lights on the front porch
+out_of_scope	en	play_audiobook	resume harry potter book five
+out_of_scope	en	news_query	how latest news
+out_of_scope	en	calendar_query	who is going to the party
+out_of_scope	en	calendar_set	manage a meeting for today morning
+out_of_scope	en	email_query	what are my new emails
+out_of_scope	en	play_music	alexa can you play my favorite music
+out_of_scope	en	qa_stock	alexa what are amd stock prices
+out_of_scope	en	general_quirky	explain to me the dark matter theory and show my its applications
+out_of_scope	en	weather_query	is it going to be sunny tomorrow
+out_of_scope	en	email_sendemail	tell chris i will be late through email
+out_of_scope	en	qa_stock	please check the recent trend in stocks
+out_of_scope	en	play_radio	can you play the radio please
+out_of_scope	en	calendar_query	do i have any appointments tomorrow
+out_of_scope	en	transport_taxi	could you please hire me a taxi to go to the opera tonight
+out_of_scope	en	music_likeness	you have to check out kfi he's the best
+out_of_scope	en	calendar_set	put my brother's birthday in my calendar for july fourth
+out_of_scope	en	social_post	please open my twitter app and find complaint section for olive garden
+out_of_scope	en	email_query	has robert sent any new emails to me
+out_of_scope	en	news_query	i would like to know the latest from n. b. c. news
+out_of_scope	en	audio_volume_down	your volume is too high please repeat that lower
+out_of_scope	en	transport_query	when does the train leave penn station
+out_of_scope	en	email_query	is there any new mail for me
+out_of_scope	en	lists_query	provide what is there on the list
+out_of_scope	en	alarm_set	let me know when it is ten
+out_of_scope	en	transport_taxi	can i get a taxi to come to my house in an hour
+out_of_scope	en	transport_query	where is the closest mexican restaurant
+out_of_scope	en	qa_currency	please give me detail of one yen equals dollar
+out_of_scope	en	alarm_set	set an alarm for me at eight am
+out_of_scope	en	qa_stock	how are stocks for google
+out_of_scope	en	datetime_query	what is the day on twenty third march
+out_of_scope	en	weather_query	how's the weather this week
+out_of_scope	en	takeaway_order	can i order take out food at this time
+out_of_scope	en	alarm_query	is my work alarm set for tomorrow
+out_of_scope	en	takeaway_order	order from dominoes
+out_of_scope	en	email_query	carlos linux upgrade email
+out_of_scope	en	alarm_set	schedule an alarm for next week's dentist appointment
+out_of_scope	en	iot_hue_lightchange	change the lights to green
+out_of_scope	en	play_radio	i want to hear the radio turn it on please
+out_of_scope	en	lists_query	open the list
+out_of_scope	en	qa_maths	could you calculate five plus five
+out_of_scope	en	weather_query	is there any possibility of rain this week
+out_of_scope	en	email_query	are there any new emails from my dad
+out_of_scope	en	general_joke	what's a silly joke you know
+out_of_scope	en	email_sendemail	forward email address to my new email olly
+out_of_scope	en	general_quirky	i like my robot to know if there's a promo or discount in the mall or any shop store
+out_of_scope	en	alarm_query	what home alarms have been set
+out_of_scope	en	recommendation_events	events upcoming
+out_of_scope	en	general_quirky	expenses
+out_of_scope	en	takeaway_order	hey i'd like you to order burger
+out_of_scope	en	play_podcasts	i want to see the previous episode
+out_of_scope	en	audio_volume_up	speak as loud as you can
+out_of_scope	en	transport_traffic	traffic status please
+out_of_scope	en	recommendation_locations	where to buy cannon cameras
+out_of_scope	en	iot_hue_lightoff	can you turn off kitchen light for me
+out_of_scope	en	email_query	did dan send me any emails
+out_of_scope	en	qa_factoid	tell me which politician is being investigated
+out_of_scope	en	iot_coffee	i want a coffee now
+out_of_scope	en	qa_factoid	olly how many stars has swat received on i. m. d. b.
+out_of_scope	en	general_quirky	you want to know how my day went
+out_of_scope	en	iot_cleaning	start robot cleaner
+out_of_scope	en	general_quirky	alexa what's it like being a tool for the n. s. a.
+out_of_scope	en	datetime_query	what's today
+out_of_scope	en	email_query	olly all new mail
+out_of_scope	en	play_podcasts	any new podcasts available yet
+out_of_scope	en	transport_ticket	search for a train ticket to newcastle
+out_of_scope	en	play_radio	listen to n. p. r. radio
+out_of_scope	en	play_music	play top ten
+out_of_scope	en	recommendation_events	what to do today in biloxi
+out_of_scope	en	calendar_set	please mark the date first of february twenty seventeen and set the reminder at five p. m. to make an appointment with mr. richard
+out_of_scope	en	datetime_query	what is the current time in lagos nigeria
+out_of_scope	en	social_post	tweet pizza hut their delivery guy is an hour late
+out_of_scope	en	email_sendemail	olly send an email to jesse
+out_of_scope	en	email_querycontact	read the contact number of alex from phone book
+out_of_scope	en	music_query	what year was this song recorded
+out_of_scope	en	weather_query	how the weather today
+out_of_scope	en	social_query	check how many likes did i got on my most recent post
+out_of_scope	en	datetime_query	tell me the time in london england
+out_of_scope	en	calendar_query	which days will i be working nights in the month of march
+out_of_scope	en	general_quirky	not a good day
+out_of_scope	en	email_query	read me the email from mom including the subject
+out_of_scope	en	calendar_set	i want meeting with person a today
+out_of_scope	en	social_query	tell me if anything important is happening on social media today
+out_of_scope	en	qa_factoid	where is the statue of liberty
+out_of_scope	en	datetime_query	how late am i
+out_of_scope	en	takeaway_order	i would like to have a sushi can you order me a lunch
+out_of_scope	en	recommendation_locations	are there any pharmacy store nearby
+out_of_scope	en	news_query	get me the news from fox news
+out_of_scope	en	recommendation_events	events in my area
+out_of_scope	en	calendar_query	what's my agenda for the remainder of the week
+out_of_scope	en	email_querycontact	did i receive a message from kevin
+out_of_scope	en	music_query	date of recording of the song playing
+out_of_scope	en	weather_query	is it going to be hot in two hours
+out_of_scope	en	email_sendemail	reply to the email received from jennifer
+out_of_scope	en	recommendation_movies	what's playing in the roosendaal cinema
+out_of_scope	en	calendar_set	remind me thirty minutes before my meeting at three p. m. tomorrow
+out_of_scope	en	transport_query	where is the nearest train to me
+out_of_scope	en	calendar_set	set a meeting for tomorrow
+out_of_scope	en	play_podcasts	play next episode of podcast please
+out_of_scope	en	play_podcasts	next episode of nyt podcast
+out_of_scope	en	play_podcasts	please play the mark levin podcast
+out_of_scope	en	takeaway_order	hey olly order me some take out from jason's deli
+out_of_scope	en	qa_factoid	what are the longest rivers in the world
+out_of_scope	en	general_joke	please tell me a joke that i'll think is funny
+out_of_scope	en	calendar_set	set a reminder to happy thing every two days
+out_of_scope	en	alarm_set	set my alarm for six am tomorrow
+out_of_scope	en	recommendation_events	what is happening in milwaukee today
+out_of_scope	en	audio_volume_up	please speak loud
+out_of_scope	en	play_podcasts	spot
+out_of_scope	en	weather_query	climate details now
+out_of_scope	en	transport_ticket	i want a train ticket to oregon
+out_of_scope	en	lists_createoradd	make a list of camera photos
+out_of_scope	en	calendar_query	when monet's exhibition takes place
+out_of_scope	en	play_radio	please put f. m. channel ninety three point eight
+out_of_scope	en	weather_query	am i going to bring umbrella later
+out_of_scope	en	music_settings	change song
+out_of_scope	en	music_likeness	i like songs from
+out_of_scope	en	qa_factoid	who was the first president of united states
+out_of_scope	en	general_joke	tell me a joke about birds
+out_of_scope	en	weather_query	what the weather going to be in n. y. c. next week
+out_of_scope	en	transport_taxi	tell taxi to pick me up at four p. m.
+out_of_scope	en	general_quirky	olly today was a tiring day
+out_of_scope	en	calendar_query	do i have any undone tasks
+out_of_scope	en	iot_hue_lightdim	dim the lighting in my living room
+out_of_scope	en	social_query	social media updates
+out_of_scope	en	email_querycontact	do i have any other contact phone number for alison
+out_of_scope	en	transport_traffic	how long to get to work
+out_of_scope	en	calendar_set	set reminder at
+out_of_scope	en	takeaway_query	how much longer on my order
+out_of_scope	en	calendar_set	set repeat event in calendar
+out_of_scope	en	datetime_query	date and time
+out_of_scope	en	transport_taxi	get me a taxi
+out_of_scope	en	recommendation_events	what events are scheduled for this weekend in my area
+out_of_scope	en	play_audiobook	start audiobook again
+out_of_scope	en	iot_hue_lightup	slightly raise the light
+out_of_scope	en	news_query	what are the top news headlines right now
+out_of_scope	en	alarm_set	set an alarm forty minutes from now
+out_of_scope	en	transport_taxi	call me a taxi to the airport at five am
+out_of_scope	en	lists_createoradd	add milk to my shopping list
+out_of_scope	en	cooking_recipe	find me the recipe for beef stroganoff
+out_of_scope	en	calendar_query	weekend appointments
+out_of_scope	en	play_music	play best hits from given artist
+out_of_scope	en	play_game	please play my cricket game
+out_of_scope	en	calendar_set	please set an event at ten am one month and two days from now to have a garage sale at my house
+out_of_scope	en	play_radio	open radio
+out_of_scope	en	calendar_set	please schedule an appointment at my doctor for a prostate exam on friday
+out_of_scope	en	news_query	give me international news
+out_of_scope	en	calendar_query	do i have any pending reminders
+out_of_scope	en	datetime_query	tell me the time in moscow
+out_of_scope	en	calendar_query	when is my dental appointment on the calendar
+out_of_scope	en	calendar_query	is there a holiday on the twenty second
+out_of_scope	en	music_settings	repeat all
+out_of_scope	en	iot_hue_lightup	brighten the lamp next to the sofa
+out_of_scope	en	calendar_query	tell next day's event
+out_of_scope	en	general_quirky	my commute was difficult today
+out_of_scope	en	calendar_set	open calendar and make an event reminder
+out_of_scope	en	play_audiobook	play superstitions by rl stine
+out_of_scope	en	play_radio	play news program
+out_of_scope	en	qa_stock	show me the stock prices of target today
+out_of_scope	en	weather_query	temperature this hour
+out_of_scope	en	lists_query	what is the number of food items on the list
+out_of_scope	en	calendar_remove	can you deleted the current event
+out_of_scope	en	news_query	what is the latest local news for the greenville area
+out_of_scope	en	calendar_remove	delete new year's eve from the calendar
+out_of_scope	en	audio_volume_up	volume louder softer
+out_of_scope	en	calendar_query	can you confirm that my meeting for tomorrow has been canceled
+out_of_scope	en	email_query	olly do i have any new email from ryan
+out_of_scope	en	calendar_set	set calendar reminder for noon titled lunch meeting
+out_of_scope	en	email_addcontact	add this email to my address book
+out_of_scope	en	play_music	i would like to listen to some rap music right now
+out_of_scope	en	general_quirky	olly i watched the best movie please reserve me a copy when it releases
+out_of_scope	en	general_quirky	about reality in world
+out_of_scope	en	lists_remove	delete apples from my grocery list
+out_of_scope	en	qa_factoid	where is place
+out_of_scope	en	recommendation_events	show me upcoming events in the quad cities
+out_of_scope	en	weather_query	please show me the local weather
+out_of_scope	en	calendar_query	please find events in the month of march
+out_of_scope	en	lists_query	my list should be ready mind telling me what's on there
+out_of_scope	en	play_music	play happy playlist next
+out_of_scope	en	email_query	did anybody email me today
+out_of_scope	en	play_audiobook	list me the audiobooks i have already listened to
+out_of_scope	en	general_quirky	is it true the hanging tree really had someone hung from it
+out_of_scope	en	qa_factoid	who is rihanna dating right now
+out_of_scope	en	news_query	tell me when there is new news about donald trump
+out_of_scope	en	music_settings	turn on spotify shuffle
+out_of_scope	en	cooking_recipe	can you tell me how to cook chocolate chip cookies
+out_of_scope	en	lists_query	provide the list
+out_of_scope	en	social_post	complaint to department for food quality
+out_of_scope	en	iot_coffee	can you set my coffee machine to make me coffee at four p. m. time
+out_of_scope	en	email_querycontact	what is tom's phone number
+out_of_scope	en	calendar_set	set a reminder for the meeting every monday at two p. m.
+out_of_scope	en	recommendation_locations	what is the best mexican restaurant in seattle
+out_of_scope	en	play_music	play lady now
+out_of_scope	en	qa_factoid	where do cows come from
+out_of_scope	en	alarm_query	when will my alarm go off in the morning
+out_of_scope	en	weather_query	what's the weather like right now
+out_of_scope	en	recommendation_movies	any good movies
+out_of_scope	en	play_game	lets play
+out_of_scope	en	calendar_set	my daughter's anniversary is thursday send me a reminder
+out_of_scope	en	calendar_set	add tal meeting this thursday to calendar
+out_of_scope	en	calendar_set	create event christmas on december twenty five two thousand and seventeen and set it to a repeating reminder
+out_of_scope	en	general_quirky	today i ran into my old friend bob
+out_of_scope	en	email_sendemail	add new contact and send email
+out_of_scope	en	news_query	sports scores
+out_of_scope	en	cooking_recipe	how many cups of sugar in texas sheet cake frosting
+out_of_scope	en	email_querycontact	is this my sisters cell phone number
+out_of_scope	en	play_music	play some carnatic songs
+out_of_scope	en	calendar_set	set reminder for my wedding anniversary on ten july
+out_of_scope	en	recommendation_movies	what movies are playing near me
+out_of_scope	en	qa_factoid	how far does my dollar go in japan
+out_of_scope	en	email_sendemail	send an email to my family telling them about my upcoming birthday plans
+out_of_scope	en	play_music	please start my music
+out_of_scope	en	play_music	alexa play music relating to the music i listened to this morning
+out_of_scope	en	iot_hue_lighton	overhead lights on please
+out_of_scope	en	iot_cleaning	start the vacuum for me
+out_of_scope	en	weather_query	should i bring an umbrella for work today
+out_of_scope	en	music_likeness	i like this song that is playing
+out_of_scope	en	transport_taxi	book a cab which have cheapest price
+out_of_scope	en	transport_taxi	can you book me a taxi
+out_of_scope	en	general_quirky	tell me about this person
+out_of_scope	en	takeaway_order	order take-out from pizza restaurant
+out_of_scope	en	lists_createoradd	put shoes on my list
+out_of_scope	en	calendar_query	what time am i supposed to pick up john again
+out_of_scope	en	lists_query	mention the thing in the list
+out_of_scope	en	lists_createoradd	please make a list of thing i have to shop tomorrow
+out_of_scope	en	news_query	what is the leading story at this time on fox news
+out_of_scope	en	audio_volume_up	can you increase the volume of the speakers
+out_of_scope	en	audio_volume_down	lower the volume of the speakers
+out_of_scope	en	calendar_remove	erase my whole calendar
+out_of_scope	en	qa_factoid	how old is barack obaba
+out_of_scope	en	play_music	play get happy by ella fitzgerald
+out_of_scope	en	calendar_set	open calendar schedule event meeting
+out_of_scope	en	play_music	let me hear my number one favorite play list
+out_of_scope	en	calendar_set	notify me in fifteen before meeting starts
+out_of_scope	en	music_query	i want topics on music
+out_of_scope	en	qa_stock	how strong is the dollar compared to the peso
+out_of_scope	en	music_likeness	slow rock it's ok
+out_of_scope	en	alarm_set	i need a reminder alarm at one
+out_of_scope	en	cooking_recipe	please explain the rice recipe
+out_of_scope	en	play_radio	open sirius app and play the classical channel
+out_of_scope	en	cooking_recipe	start the gas stove adjust the flame to cooking the dish and put all cooking ingredient to pressure cooker to cook the ingredients keep it on the stove wait for the ingredients to be cooked
+out_of_scope	en	transport_taxi	olly open the uber app and get me a car please
+out_of_scope	en	news_query	show latest news about migration
+out_of_scope	en	play_radio	start radio and go to frequency on nine hundred and forty three
+out_of_scope	en	calendar_set	remind me to send that email later
+out_of_scope	en	calendar_set	set a reminder for gymnastics every wednesday at three
+out_of_scope	en	audio_volume_down	decrease the volume to ten
+out_of_scope	en	transport_query	train times to new york
+out_of_scope	en	calendar_set	remember to remind me about client meet at four p. m.
+out_of_scope	en	qa_currency	how much euros per u. s. d. today
+out_of_scope	en	calendar_set	remind me every morning at seven am to take my vitamins
+out_of_scope	en	play_music	find me a good pop song
+out_of_scope	en	transport_taxi	please book a taxi for me
+out_of_scope	en	email_query	can you read me my latest emails
+out_of_scope	en	iot_hue_lightoff	turn off the nearest light
+out_of_scope	en	play_music	please play are rahman music
+out_of_scope	en	calendar_query	who am i meeting at work tomorrow
+out_of_scope	en	play_music	play country
+out_of_scope	en	play_audiobook	resume play where i left off in book on audible
+out_of_scope	en	email_query	do i have any unread emails from chris thompson
+out_of_scope	en	lists_remove	erase this list
+out_of_scope	en	calendar_remove	i am no longer going to wyatts birthday party
+out_of_scope	en	datetime_query	what is the date
+out_of_scope	en	play_music	play david bowie
+out_of_scope	en	weather_query	ok google what is the weather where i am at today
+out_of_scope	en	lists_createoradd	create vacation list
+out_of_scope	en	recommendation_locations	where is the nearest olive garden
+out_of_scope	en	general_quirky	give an effects
+out_of_scope	en	recommendation_movies	fast and the furious
+out_of_scope	en	iot_hue_lightchange	make the lighting bit more warm here
+out_of_scope	en	play_radio	play a good movie on my television
+out_of_scope	en	qa_factoid	explain the book of daniel to me
+out_of_scope	en	recommendation_locations	how much
+out_of_scope	en	lists_query	tell me items that are on my shopping list
+out_of_scope	en	play_music	play a jimi hendri best song
+out_of_scope	en	weather_query	open weather
+out_of_scope	en	play_music	i want to hear some rap please
+out_of_scope	en	alarm_query	please read me my alarms
+out_of_scope	en	transport_traffic	traffic please
+out_of_scope	en	weather_query	is it going to warm up soon
+out_of_scope	en	email_query	what did i get emailed about this week
+out_of_scope	en	play_podcasts	start the next episode in a podcast
+out_of_scope	en	weather_query	tell me this week's weather
+out_of_scope	en	qa_factoid	wikipedia page about sean connery
+out_of_scope	en	news_query	world news
+out_of_scope	en	general_quirky	is the brightness of my screen running low
+out_of_scope	en	weather_query	what's the current temperature
+out_of_scope	en	iot_wemo_on	you can set schedules for your devices and control them remotely using a mobile internet connection
+out_of_scope	en	qa_factoid	does spain share its border with morrocco
+out_of_scope	en	general_quirky	encourage the students
+out_of_scope	en	email_query	i'm back any new emails since i left
+out_of_scope	en	calendar_query	how free am i this week
+out_of_scope	en	iot_hue_lightoff	can you turn my bathroom lights off
+out_of_scope	en	email_sendemail	send email to mom asking about the weather
+out_of_scope	en	general_quirky	i need a nap
+out_of_scope	en	email_sendemail	reply to all emails received between ten p. m. and seven am everyday
+out_of_scope	en	lists_query	what are the current lists i have
+out_of_scope	en	news_query	i want to see news about politics
+out_of_scope	en	music_query	when was this song recorded
+out_of_scope	en	calendar_set	create calendar event with my son
+out_of_scope	en	transport_query	hey what time does the next train depart
+out_of_scope	en	qa_factoid	how many bones does a human body have
+out_of_scope	en	iot_wemo_off	i would love the wemo socket to not be active right now
+out_of_scope	en	play_radio	play for me american idol show
+out_of_scope	en	general_quirky	show stage shows near me
+out_of_scope	en	weather_query	is today a sunscreen day
+out_of_scope	en	social_post	hi olly post my last clicked photo on facebook with title marry christmas
+out_of_scope	en	play_music	i want to listen arijit singh song once again
+out_of_scope	en	play_music	olly play music from my favorite pianist
+out_of_scope	en	qa_factoid	depending on the role you are going for this will affect your answer
+out_of_scope	en	calendar_query	have i got any reminders in my calendar
+out_of_scope	en	play_podcasts	please start the next podcast episode
+out_of_scope	en	calendar_remove	what do i have to do today
+out_of_scope	en	calendar_query	do i have a doctor's appointment this thursday
+out_of_scope	en	email_querycontact	tell me the email address for aunt ruth
+out_of_scope	en	weather_query	will it rain in the noon
+out_of_scope	en	recommendation_events	can you tell me list of events for this weekend in pondichery
+out_of_scope	en	general_quirky	i want to buy over ear headphones with minimum frequency response of fifteen hertz and maximum frequency response twenty two thousand hertz
+out_of_scope	en	qa_stock	what's my stock fluctuations
+out_of_scope	en	weather_query	do i need snow boots
+out_of_scope	en	audio_volume_up	please decrease the volume of this song
+out_of_scope	en	recommendation_locations	list of the nearby restaurant
+out_of_scope	en	email_query	check for emails from my boss
+out_of_scope	en	calendar_set	add birthday to every year
+out_of_scope	en	audio_volume_up	move the volume up a little
+out_of_scope	en	datetime_query	is there christmas on twenty second
+out_of_scope	en	music_likeness	remember what i think about this song
+out_of_scope	en	transport_traffic	are there any traffic restrictions due to the president's visit
+out_of_scope	en	email_query	how do we organize against trump
+out_of_scope	en	email_query	what email notifications do i have
+out_of_scope	en	play_game	play cricket
+out_of_scope	en	iot_hue_lightoff	turn off garage light
+out_of_scope	en	general_quirky	today i searched all over for my phone and couldn't find it olly
+out_of_scope	en	music_likeness	draw petabits
+out_of_scope	en	email_addcontact	i would like you to add an email to my contacts
+out_of_scope	en	lists_query	let me know what is remaining on my query
+out_of_scope	en	calendar_set	make a calendar note exhibition two thousand and seventeen mass on mar twenty five
+out_of_scope	en	weather_query	do i need to carry sunglasses outside
+out_of_scope	en	transport_traffic	what is the traffic situation right in broadway street
+out_of_scope	en	iot_cleaning	robot do the whole house now
+out_of_scope	en	calendar_query	what is the dress code for the party
+out_of_scope	en	play_game	let us play cross words
+out_of_scope	en	calendar_set	please put me your input to know my schedule
+out_of_scope	en	play_audiobook	replay the god of small things
+out_of_scope	en	alarm_remove	turn off all alarms
+out_of_scope	en	general_greet	how are you
+out_of_scope	en	calendar_remove	delete all upcoming yoga sessions
+out_of_scope	en	transport_traffic	what is the traffic condition of florida
+out_of_scope	en	news_query	please let me know the latest business news
+out_of_scope	en	transport_query	how to i get to cape cod
+out_of_scope	en	datetime_query	what day of the week is the twenty sixth
+out_of_scope	en	calendar_set	i need you to remind me to go to store tomorrow
+out_of_scope	en	general_greet	hi olly how are you
+out_of_scope	en	audio_volume_down	too loud
+out_of_scope	en	play_podcasts	next episode in the podcast please
+out_of_scope	en	datetime_query	what date is the fourth monday of march this year
+out_of_scope	en	general_quirky	nightlife
+out_of_scope	en	calendar_set	will you put in my calendar that john c. and his wife are meeting with us at four p. m. tomorrow
+out_of_scope	en	play_music	play some lady gaga
+out_of_scope	en	email_query	olly any new emails
+out_of_scope	en	transport_query	what is the fastest route to my grandmother's house
+out_of_scope	en	social_post	tweet my complaint on targets customer service
+out_of_scope	en	audio_volume_down	decrease speaker volume
+out_of_scope	en	audio_volume_up	hey turn the volume high
+out_of_scope	en	recommendation_locations	what shops are around me
+out_of_scope	en	play_game	give me a company for playing football
+out_of_scope	en	email_query	tell me my latest email
+out_of_scope	en	datetime_query	time
+out_of_scope	en	qa_stock	how expensive is google stock
+out_of_scope	en	iot_coffee	olly i want some coffee now
+out_of_scope	en	play_audiobook	start from last time on my audio book
+out_of_scope	en	datetime_query	what day is easter
+out_of_scope	en	music_settings	please put radio in shuffle
+out_of_scope	en	play_music	play playlist number seven
+out_of_scope	en	recommendation_movies	what movie do you recommend tonight
+out_of_scope	en	iot_hue_lightoff	turn off lights in kitchen
+out_of_scope	en	play_game	do you want to play solitaire
+out_of_scope	en	datetime_query	what will be the time now in washington
+out_of_scope	en	iot_hue_lightchange	choose a brighter color for reading
+out_of_scope	en	datetime_convert	can you change my time zone to central
+out_of_scope	en	play_audiobook	can you play my latest audio book
+out_of_scope	en	lists_createoradd	save the new list
+out_of_scope	en	calendar_set	please remind me about the eleven am business meet
+out_of_scope	en	general_quirky	also a pleasure
+out_of_scope	en	weather_query	give me weather condition of manhattan
+out_of_scope	en	music_query	what is this we're listening to
+out_of_scope	en	calendar_query	is tomorrow's appointment in the middletown office
+out_of_scope	en	alarm_query	what are my alarms
+out_of_scope	en	alarm_query	show me the alarms i've set
+out_of_scope	en	email_querycontact	what is mary smith's telephone number
+out_of_scope	en	qa_factoid	tell me something about
+out_of_scope	en	recommendation_locations	is there any grocery nearby
+out_of_scope	en	play_music	go to pandora find twenty one pilots radio play please
+out_of_scope	en	alarm_set	wake me up every weekday at seven am
+out_of_scope	en	email_query	are there any emails from cassie about tom
+out_of_scope	en	play_radio	would you please turn on the am radio
+out_of_scope	en	play_radio	tune in some radio
+out_of_scope	en	calendar_set	tell me to go to the grocery store after work
+out_of_scope	en	lists_createoradd	make a new list for school supplies
+out_of_scope	en	iot_wemo_off	cut wemo power please
+out_of_scope	en	music_likeness	the song you are playing is amazing
+out_of_scope	en	audio_volume_other	improve volume clarity
+out_of_scope	en	calendar_set	add event
+out_of_scope	en	weather_query	is outside raining
+out_of_scope	en	calendar_remove	please delete everything from my calendar
+out_of_scope	en	play_game	play with me
+out_of_scope	en	news_query	what's new on textile design
+out_of_scope	en	qa_factoid	where is yellowstone park
+out_of_scope	en	news_query	show me articles about the new iphone eight
+out_of_scope	en	play_radio	go to radio
+out_of_scope	ar	calendar_query	هل موعد هذي المناسبة صحيح
+out_of_scope	ar	calendar_remove	احذف كل المواعيد من القائمة
+out_of_scope	ar	lists_createoradd	حط هذا في القائمة حقي
+out_of_scope	ar	alarm_query	متى موعد المنبه القادم
+out_of_scope	ar	iot_hue_lightchange	أولي أريد إنارة زرقاء
+out_of_scope	ar	recommendation_movies	وريني مواعيد أقرب مسرح
+out_of_scope	ar	weather_query	قل لي الطقس في ولاية حلب
+out_of_scope	ar	calendar_set	ذكرني اجتماعي الجاي قبل بساعات
+out_of_scope	ar	qa_factoid	كم عدد سكان مصر
+out_of_scope	ar	lists_query	كم عدد القوائم المفتوحة
+out_of_scope	ar	music_settings	شغل الأغاني اللي في مكتبة الموسيقى بترتيب عشوائي
+out_of_scope	ar	calendar_set	سيرسل لي أحمد بريدًا إلكترونيًا يوم الخميس ويرجى تحديد موعد في التقويم حق اجتماع بناءً على التاريخ الذي سيقدمه في هذا البريد الإلكتروني
+out_of_scope	ar	calendar_remove	ألغي مواعيدي المجدولة مدة سبعة أيام من اليوم
+out_of_scope	ar	recommendation_locations	olly اقترحي مطعم أسعاره متوسطة
+out_of_scope	ar	play_music	girl from impanema by frank sinatra
+out_of_scope	ar	email_querycontact	أنا عندي أي رقم تلفون ثاني في جهات اتصالي لسحر
+out_of_scope	ar	cooking_recipe	كيف أطبخ الكبسة
+out_of_scope	ar	lists_query	أنا أنتهيت من قائمة المهام
+out_of_scope	ar	email_sendemail	أرسل هذا
+out_of_scope	ar	cooking_recipe	olly ورني طريقة عمل العسكريم
+out_of_scope	ar	news_query	سحب ما يصل أخبار اليوم من الجزيرة
+out_of_scope	ar	play_radio	some radio pop
+out_of_scope	ar	datetime_query	كم الساعة في الخبر
+out_of_scope	ar	play_podcasts	it playlist my
+out_of_scope	ar	weather_query	كيف هو الطقس في مكة
+out_of_scope	ar	audio_volume_up	ارقع الصوت لخمسين
+out_of_scope	ar	general_quirky	اعثري لي على أرخص نسخة من كتاب لا تحزن
+out_of_scope	ar	datetime_query	من فضلك أعطني تاريخ اليوم
+out_of_scope	ar	takeaway_query	اخذ
+out_of_scope	ar	social_post	أرسل هذه الرسالة إلى تويتر
+out_of_scope	ar	calendar_remove	مرحبًا سيري امسح كل مواعيد التقويم حقي لهذا اليوم
+out_of_scope	ar	calendar_query	متى عيد ميلاد بنتي
+out_of_scope	ar	calendar_set	ذكرني بالتدريب في النادي خلال ساعتين
+out_of_scope	ar	calendar_remove	اجتماع شركة الكهربا
+out_of_scope	ar	social_post	غرد كارفور تأخر رجل التوصيل ساعة
+out_of_scope	ar	weather_query	ماذا سيكون طقس بكرة في هذي الموقع
+out_of_scope	ar	general_quirky	اشرحلي عن لعبة الكريكيت
+out_of_scope	ar	calendar_query	ابنة حفلة
+out_of_scope	ar	calendar_remove	احذف اجتماع بكرة عشرة الصبح
+out_of_scope	ar	calendar_set	بيت راس السنة
+out_of_scope	ar	weather_query	سوف تمطر
+out_of_scope	ar	qa_stock	قارن أسعار أسهم ارامكو و المسابك وخبرني مين الأفضل
+out_of_scope	ar	email_query	بالله عليك وريني ايميلات جديدة
+out_of_scope	ar	alarm_query	شوف اذا أنا حطيت أي منبهات بكرة الصبح
+out_of_scope	ar	iot_cleaning	شغل المكنسة
+out_of_scope	ar	takeaway_order	مطعم شك شاك توصيل
+out_of_scope	ar	news_query	أفتح الأخبار
+out_of_scope	ar	recommendation_movies	حد الطار
+out_of_scope	ar	play_podcasts	next episode aib
+out_of_scope	ar	play_radio	شغل راديو f. m.
+out_of_scope	ar	general_quirky	كام كيلومتر مشيت أنا اليوم
+out_of_scope	ar	lists_createoradd	ظيف الربيع للقائمة
+out_of_scope	ar	transport_ticket	الرياض بيروت زيارة عشرة أماكن
+out_of_scope	ar	iot_hue_lightdim	لو سمحت أضواء غامقة اكثر
+out_of_scope	ar	transport_query	الرياض مكة
+out_of_scope	ar	news_query	أولي ما هي عناوين الصحف من الجزيرة
+out_of_scope	ar	datetime_query	ما هو اليوم
+out_of_scope	ar	calendar_set	ثلاثة وعشرين مارس تموت عمتي
+out_of_scope	ar	iot_cleaning	شغل المكنسة
+out_of_scope	ar	social_post	اكتب تغريدة ل samsung وخلهم يعرفون انه غسالتي مولعة حريقة
+out_of_scope	ar	alarm_query	رتب كل مجموعة التنبيهات
+out_of_scope	ar	calendar_query	هل حفل عيد ميلاد علاء الليلة
+out_of_scope	ar	calendar_remove	احذف العشا مع بندر من التقويم
+out_of_scope	ar	play_podcasts	روح الى حلقة سته
+out_of_scope	ar	calendar_query	وش عندي اليوم من ثنعش الظهر الى ثنتين الظهر
+out_of_scope	ar	qa_factoid	جد لي صديقة مثالية
+out_of_scope	ar	play_music	some music
+out_of_scope	ar	transport_query	قطار جدة ينبع
+out_of_scope	ar	audio_volume_up	ارفع صوت الموسيقى من فضلك
+out_of_scope	ar	play_radio	هذا البرنامج
+out_of_scope	ar	alarm_query	ورني قائمة المنبهات
+out_of_scope	ar	general_quirky	ماذا يحدث في يومي
+out_of_scope	ar	cooking_recipe	اوجد وصفة كيك شوكولا
+out_of_scope	ar	weather_query	كيف هو الطقس غدا
+out_of_scope	ar	email_sendemail	تكفى أرسل email لماما وقولها بزورك الأسبوع الجاي
+out_of_scope	ar	iot_hue_lightdim	اللمبات الخفيفة
+out_of_scope	ar	recommendation_movies	ايش الأفلام اللي تنعرض هذا الأسبوع
+out_of_scope	ar	qa_factoid	خرايط google
+out_of_scope	ar	qa_factoid	كم عدد البيتلز لا يزال على قيد الحياة
+out_of_scope	ar	calendar_set	ذكرني بمقابلة مرام في مول الرياض الظهر
+out_of_scope	ar	alarm_set	ممكن تحط منبه على ستة الصبح لو سمحت
+out_of_scope	ar	lists_query	java
+out_of_scope	ar	audio_volume_down	شغل الراديو الحين بصوت واطي
+out_of_scope	ar	datetime_query	ما هو الوقت في السعودية الآن
+out_of_scope	ar	general_quirky	من هو الي يتصدر جدول الموسيقى الفين وسبعطعش
+out_of_scope	ar	email_query	olly نبهني اذا جا email من ناصر عن الإجتماع
+out_of_scope	ar	weather_query	الطقس اليوم رائع
+out_of_scope	ar	datetime_query	أريد أن أعرف ما هو الوقت الآن في مكة
+out_of_scope	ar	play_music	شغل أغلى بشر
+out_of_scope	ar	play_game	لعبة
+out_of_scope	ar	transport_query	قطار الحرمين يوصل جدة
+out_of_scope	ar	lists_query	ايش موجود على القائمة حقي
+out_of_scope	ar	play_music	classical music beethoven
+out_of_scope	ar	iot_coffee	تكفى سويلي cappuccino
+out_of_scope	ar	datetime_query	ما هو فارق التوقيت بين هنا مكة
+out_of_scope	ar	play_game	خلنا نلعب رحلة المليونير
+out_of_scope	ar	play_podcasts	my most podcast
+out_of_scope	ar	social_post	ارغب في اجراء مكالمة مع خدمة عملاء امازون
+out_of_scope	ar	email_sendemail	olly ارسل email لبدر
+out_of_scope	ar	weather_query	ما هو متوسط درجة الحرارة في جدة هذا الاسبوع
+out_of_scope	ar	recommendation_locations	أبغى أرخص مكان أشتري منه شنطة ظهر جديدة
+out_of_scope	ar	email_query	لو سمحت اقرا كل الإيميلات الجديدة
+out_of_scope	ar	takeaway_query	توصيل بيتزا
+out_of_scope	ar	calendar_set	نسبة الصوت واحد
+out_of_scope	ar	calendar_set	ثلاثة أيام إشعار حقي امتحان كيميا
+out_of_scope	ar	calendar_set	عيد ميلاد عمي محمد كل رابع من مايو
+out_of_scope	ar	qa_maths	ما هو ثلاثة زائد ثلاثمائة وخمسة وخمسون
+out_of_scope	ar	general_quirky	اليوم طردت من عملي
+out_of_scope	ar	calendar_query	هل لدي أية خطط اليوم
+out_of_scope	ar	general_quirky	مرحباً أولي كيف الحال
+out_of_scope	ar	alarm_query	منبهات
+out_of_scope	ar	general_joke	قل لي نكتة عن الدجاج
+out_of_scope	ar	lists_createoradd	ابدأ قائمة وسميها دكان الخظار لو سمحت
+out_of_scope	ar	general_quirky	دولوريس كيف كان يومك
+out_of_scope	ar	takeaway_query	هل يقوم هاد المطعم بالتوصيل
+out_of_scope	ar	news_query	أعرض الأخبار على مزود الخدمة
+out_of_scope	ar	music_likeness	استمتع بسماع هذي الأغنية هي حقيقة تهديني
+out_of_scope	ar	weather_query	طقس بكرة
+out_of_scope	ar	alarm_set	حط منبه يذكرني بإجتماعي مع العميل هذا المسا
+out_of_scope	ar	qa_stock	قائمة أسعار الأسهم لهذه الشركة
+out_of_scope	ar	play_music	شغل اغاني سامري
+out_of_scope	ar	calendar_set	ابغى أحدث التقويم حقي
+out_of_scope	ar	play_music	أريد أعزف أغنية جاستن بيبر
+out_of_scope	ar	play_audiobook	شغل كتاب أغاني النبي
+out_of_scope	ar	general_quirky	سلام ترا نسيت واحد من اجتماعاتي المهمة اليوم
+out_of_scope	ar	datetime_query	قل لي الوقت في مكة
+out_of_scope	ar	transport_query	الرياض قطار
+out_of_scope	ar	social_post	أرسل رسالة على فيسبوك إلى طلبات الصداقة المعلقة بأن قائمة أصدقائي ممتلئة وسأقوم بإنشاء قائمة جديدة
+out_of_scope	ar	datetime_query	التاريخ و الوقت
+out_of_scope	ar	email_query	اتحقق من الايميلات الواردة من المدير حقي
+out_of_scope	ar	music_settings	شغل بترتيب عشوائي أغاني عبدالله رويشد
+out_of_scope	ar	email_query	ورني ايميلاتي اللي وصلتني الساعة اللي راحت
+out_of_scope	ar	play_podcasts	شغل البث التالي
+out_of_scope	ar	music_query	وش اسم هذي الأغنية
+out_of_scope	ar	iot_wemo_off	طف تشغيل الفيش الذكي
+out_of_scope	ar	music_query	قل لي فنان هذه الأغنية
+out_of_scope	ar	recommendation_events	olly اقترحي عليا فعالية للتمور نهاية الأسبوع ذا في القصيم
+out_of_scope	ar	takeaway_query	وش صار مع الطلب السفري
+out_of_scope	ar	lists_query	أقرأ لي محتويات هذه القائمة
+out_of_scope	ar	play_radio	شغل الإذاعة شوي
+out_of_scope	ar	alarm_remove	تكفى طفي المنبه حقي هذا المسا
+out_of_scope	ar	calendar_remove	امسح كل الفعاليات ومحتوى التقويم حقي
+out_of_scope	ar	iot_coffee	olly حار وحلو واساسه حليب صويا
+out_of_scope	ar	play_music	workout playlist
+out_of_scope	ar	datetime_query	مرحبا كم الساعة الان
+out_of_scope	ar	general_quirky	جاوب
+out_of_scope	ar	social_post	نشر مقال في موقع الرومانسية
+out_of_scope	ar	qa_factoid	شاطئ
+out_of_scope	ar	music_likeness	تذكر كيف أنا قيمت هاذي الأغنية
+out_of_scope	ar	play_music	best mike eden songs
+out_of_scope	ar	calendar_set	افتحي التقويم وسوي تذكير عشان مناسبة
+out_of_scope	ar	transport_ticket	خمسة العصر قطار الدمام
+out_of_scope	ar	weather_query	هل تثلج في مكة
+out_of_scope	ar	lists_createoradd	سوي قائمة بأشغال اليوم
+out_of_scope	ar	social_query	تويتر
+out_of_scope	ar	general_quirky	سلام أنا مروقة
+out_of_scope	ar	email_query	هل وصل أية ايميلات مني آخر خمس ساعات
+out_of_scope	ar	iot_hue_lightdim	قلل السطوع
+out_of_scope	ar	alarm_set	حط المنبه بعد ساعتين من الحين
+out_of_scope	ar	email_sendemail	أرسل email لماما و قول لها بروح الحفلة
+out_of_scope	ar	general_quirky	شنو نسبة الحسم الخاص بي أنا اللي تلقيته من المول اليوم
+out_of_scope	ar	social_post	غرد لمطعم بيت الشواية وقول أنه طابورهم دايم طويل
+out_of_scope	ar	calendar_set	سجل موعد بس ليوم الإثنين
+out_of_scope	ar	iot_hue_lightoff	lights out
+out_of_scope	ar	alarm_set	تكفى اضبط المنبه حقي
+out_of_scope	ar	general_quirky	دور على وقت فاضي
+out_of_scope	ar	calendar_set	ذكرني كل جمعة اروح مباراة الكورة لولدي
+out_of_scope	ar	alarm_set	أبغى أصحى الساعة سبعة الصباح
+out_of_scope	ar	play_music	شغل قايمة أغاني مهرجانات
+out_of_scope	ar	alarm_set	منبه لستة الصبح لوسمحت
+out_of_scope	ar	general_quirky	ترفيه العائلة
+out_of_scope	ar	iot_cleaning	روبوت بلوتوث الاجهزة المتصلة
+out_of_scope	ar	social_query	شيك على آخر post في instagram
+out_of_scope	ar	email_sendemail	سوي email جديد
+out_of_scope	ar	news_query	أخبرني عندما يكون هناك أخبار جديدة عن دونالد ترامب
+out_of_scope	ar	weather_query	كيف هو الطقس في الرياض
+out_of_scope	ar	calendar_set	حدد حفلة الجيران الأسبوع القادم
+out_of_scope	ar	cooking_recipe	وش أحتاج لهمبرجر زين
+out_of_scope	ar	email_sendemail	ودي اتحقق من التواريخ المتاحة لسعاد رح ترسل لها أيميلات وتسأل عنها
+out_of_scope	ar	calendar_query	متى مفروض أقابل سلمى على الغدا هذا الأسبوع
+out_of_scope	ar	iot_coffee	قهوتي أبيها سودا
+out_of_scope	ar	social_post	اكتب هذه الشكوى إلى خدمات كارفور على تويتر
+out_of_scope	ar	calendar_query	حقي الموعد
+out_of_scope	ar	iot_hue_lightup	خل سطوع الضوء عند سبعين بالمية
+out_of_scope	ar	news_query	من فضلك انطيني آخر أخبار العالم
+out_of_scope	ar	datetime_query	ما هو اليوم من الشهر
+out_of_scope	ar	transport_taxi	اطلب سيارة أجره الحين
+out_of_scope	ar	qa_factoid	كم عدد مفاتيح البيانو
+out_of_scope	ar	recommendation_locations	ايش المقاهي اللي حولي
+out_of_scope	ar	weather_query	كيف سيكون الطقس هذا الأسبوع
+out_of_scope	ar	cooking_recipe	كيف اطبخ القريدس
+out_of_scope	ar	datetime_query	الوقت الحالي من فضلك
+out_of_scope	ar	play_audiobook	كمل حد الطار
+out_of_scope	ar	email_querycontact	ممكن تعطيني تفاصيل عن محمد
+out_of_scope	ar	qa_currency	ما هو سعر صرف العملة في السعودية
+out_of_scope	ar	takeaway_order	صيني سفري قريب هنا
+out_of_scope	ar	email_sendemail	أرسل email لسمر انه ابي أقابلها الساعة اثنين الظهر بكره في المكتب
+out_of_scope	ar	qa_factoid	اطول نهر في العالم
+out_of_scope	ar	datetime_convert	أحتاج منك تحويل تسعة قبل الظهر توقيت بغداد إلى توقيت الرياض
+out_of_scope	ar	email_query	ابي أعرف اذا عندي أي ايميلات
+out_of_scope	ar	iot_hue_lightoff	طفي اللمبات في الصالة
+out_of_scope	ar	play_music	تكفى شغل ألبوم michael jackson
+out_of_scope	ar	calendar_query	أبي أعرف اذا عندي أي تنبيهات
+out_of_scope	ar	cooking_recipe	كم درجة الحرارة أخبز cookies
+out_of_scope	ar	calendar_set	أحتاج إلى تذكير اجتماع حقي الساعة خمسة العصر
+out_of_scope	ar	email_querycontact	هل عندي رقم العمل حق مها
+out_of_scope	ar	calendar_set	سجل ملاحظه لدفع فاتورة الكهربا وذكرني يوم السبت تسعة الصبح
+out_of_scope	ar	play_game	لو سمحت افتح لعبة منبولي ابي العب معك
+out_of_scope	ar	datetime_query	قول لي كم الساعة الحين بتوقيت مكة
+out_of_scope	ar	calendar_query	اسماعيل حفلة عيد ميلاد ب العاشرة صباحا
+out_of_scope	ar	general_quirky	أريدك تقوم بتحليل النمط حقي لشراء تذكرة يانصيب أي رقم راح يفوزب الجائزة الأولى
+out_of_scope	ar	calendar_query	تكفى قولي متى زواج الأستاذ محمد
+out_of_scope	ar	cooking_recipe	ما هو أفضل مذاق قطع لحم عجل
+out_of_scope	ar	play_game	spider
+out_of_scope	ar	news_query	شوف لي أخبار عن مجلس الخليج
+out_of_scope	ar	calendar_query	هي سنة ألفين وثمنطعش سنة كبيسة
+out_of_scope	ar	email_querycontact	شنو رقم الهاتف حق أمين
+out_of_scope	ar	music_query	كيف هذي الاغنية
+out_of_scope	ar	play_radio	i heart radio
+out_of_scope	ar	cooking_recipe	حدد نوع الوجبة فطور غدا عشاء
+out_of_scope	ar	audio_volume_up	غير مستوى الصوت لتسعطعش من فضلك
+out_of_scope	ar	music_likeness	ذي الاغنيه حلوه
+out_of_scope	ar	lists_remove	امسح هذا الغرض من القائمة حقي
+out_of_scope	ar	play_music	أبغى أسمع أغاني رقص مشهورة
+out_of_scope	ar	lists_remove	احذف الطاولة من الأثاث
+out_of_scope	ar	play_music	شغل تدخلين القلب لراشد الماجد
+out_of_scope	ar	music_settings	موسيقى كرر
+out_of_scope	ar	cooking_recipe	كم أكواب من السكر في كيكة البرتقال
+out_of_scope	ar	general_quirky	أبغى أعرف أكثر عن هذا الشخص
+out_of_scope	ar	calendar_remove	ألغي موعد اجتماع ي مع تيم
+out_of_scope	ar	iot_hue_lightchange	اللمبه خضرا
+out_of_scope	ar	play_music	دور على اغنية وشغلها
+out_of_scope	ar	play_music	من فضلك شغل disturbed ل games
+out_of_scope	ar	iot_coffee	سوري لي coffee خرافي
+out_of_scope	ar	qa_factoid	ماهو تاريخ ميلاد شون كونري
+out_of_scope	ar	iot_hue_lightoff	تكفى طف كل اللمبات الخارجيه
+out_of_scope	ar	email_sendemail	أرسل email لمها عن تفاصيل حفلة الشغل بكره
+out_of_scope	ar	play_audiobook	شغل آخر كتاب صوتي شغلته
+out_of_scope	ar	iot_hue_lightchange	عدل الإضاءة لمن أوصل البيت
+out_of_scope	ar	qa_factoid	كم طول عابد فهد
+out_of_scope	ar	email_query	طلع لي كل رسائل ماجدة الي عنوانها عطلة
+out_of_scope	ar	calendar_query	في أي وقت موعد طبيب العيون في الثالث والعشرين
+out_of_scope	ar	transport_ticket	وريني قطار تذاكر
+out_of_scope	ar	general_joke	سمعت أي نكات جيدة هن جديد
+out_of_scope	ar	takeaway_query	سفري
+out_of_scope	ar	calendar_remove	امسح كل شي في التقويم
+out_of_scope	ar	alarm_remove	olly احذف المنبه اللي يصحيني
+out_of_scope	ar	transport_taxi	ليفت
+out_of_scope	ar	weather_query	ما هي توقعات الطقس اليوم
+out_of_scope	ar	iot_hue_lightchange	غير الإضاءة في الحمام وخلها أصفر
+out_of_scope	ar	datetime_query	كم تاريخ اليوم
+out_of_scope	ar	play_radio	alex jones radio
+out_of_scope	ar	recommendation_events	alexa دوري لي على فعاليات قريبة مني
+out_of_scope	ar	weather_query	هل سيكون الجو حار
+out_of_scope	ar	calendar_query	عطني قائمة لكل تذكيراتي
+out_of_scope	ar	takeaway_order	صحن من فيش اوت
+out_of_scope	ar	play_music	استمتاع
+out_of_scope	ar	recommendation_locations	ايش المطاعم المفتوحة القريبة مني
+out_of_scope	ar	calendar_query	في أي وقت موعد الدكتورة يوم الجمعة
+out_of_scope	ar	weather_query	رهي ما هو الطقس اليوم
+out_of_scope	ar	social_query	هل تلقيت أي إشارات على تويتر
+out_of_scope	ar	email_sendemail	لازم ترد على كل الإيميلات اللي توصل بين عشرة الليل و سبعة الصبح كل يوم
+out_of_scope	ar	play_radio	prambors radio
+out_of_scope	ar	weather_query	هل سيكون هناك أي زخات مطر الصبح غدًأ
+out_of_scope	ar	alarm_set	صحيني الساعة ثمنية الصباح لو سمحت
+out_of_scope	ar	email_query	عندي أي رسالة جديدة في صندوق الوارد
+out_of_scope	ar	iot_coffee	حضري قهوة
+out_of_scope	ar	social_post	اكسايت سيئة حط هالكلام بحسابهم في twitter
+out_of_scope	ar	cooking_recipe	اعرض كيف احضر فطور قليل السعرات
+out_of_scope	ar	social_post	اخبري الشركة أن خدمتهم سيئة
+out_of_scope	ar	music_likeness	التقييم حقي
+out_of_scope	ar	recommendation_events	ايش قاعد يصير في خميس مشيط اليوم
+out_of_scope	ar	qa_stock	هل يمكنك أن تعطيني الفائدة بدقة لمؤشر داو للعقود المستقبلية
+out_of_scope	ar	iot_coffee	سويلي شوية قهوة
+out_of_scope	ar	play_music	music justin bieber
+out_of_scope	ar	play_audiobook	كمل تشغيل من مكان ما توقفت في الكتاب الصوتي
+out_of_scope	ar	transport_ticket	قطار
+out_of_scope	ar	takeaway_order	مطعم الشرق رقم سبعة
+out_of_scope	ar	play_radio	my usher radio station
+out_of_scope	ar	calendar_set	أضف إلى التقويم كل عام في الثاني من مارس عيد ميلاد ريم
+out_of_scope	ar	news_query	اولي اعرضي مقالات الصفحة الأولى من فضلك
+out_of_scope	ar	music_likeness	عليك التحقق من ذكرى هو الأفضل
+out_of_scope	ar	weather_query	هل أحتاج احذية ثلج
+out_of_scope	ar	weather_query	هل سأحتاج إلى معطف هذا الصباح
+out_of_scope	ar	music_query	في أي أغنية راب ما فيها كمات عن جنس فلوس و مخدرات
+out_of_scope	ar	qa_factoid	أين كارمن سان ديقو في العالم
+out_of_scope	ar	email_querycontact	شنو رقم هاتف المنزل ل محمد
+out_of_scope	ar	alarm_set	اببك تضبط المنبه على ستة
+out_of_scope	ar	email_query	وش فيه جديد في صندوق الوارد حق ايميلي
+out_of_scope	ar	calendar_query	وش بيصير نهاية هذا الأسبوع
+out_of_scope	ar	iot_hue_lighton	شغل اللمبه
+out_of_scope	ar	play_radio	محطة راديو الرياض
+out_of_scope	ar	social_query	شوف آخر بوست لي على الفيسبوك
+out_of_scope	ar	play_podcasts	تقدر تعيد حلقة في المدونة الصوتية
+out_of_scope	ar	qa_factoid	من أين تأتي الأبقار
+out_of_scope	ar	email_query	تكفى شوف اذا عندي email جديد في صندوق الوارد
+out_of_scope	ar	calendar_set	سجل موعد اجتماعنا المتعودين عليه لرحلات العمل
+out_of_scope	ar	email_query	كل الايميلات جديدة
+out_of_scope	ar	play_game	شغل لي التنس
+out_of_scope	ar	calendar_query	اول خمسة عشر يوما هذا الشهر
+out_of_scope	ar	qa_stock	أعطني سعر السهم الافتتاحي لأجهزة كمبيوتر كارفور
+out_of_scope	ar	general_quirky	زوجتي اليوم الجمعه
+out_of_scope	ar	lists_createoradd	ابدأ قائمة جديدة لو سمحت
+out_of_scope	ar	play_radio	اليكسا شغل يا كل عمري على ساوند كلاود
+out_of_scope	ar	email_query	تكفى قول لي اذا وصلني أي email قريب
+out_of_scope	ar	calendar_remove	للأسبوع العشرين احذف كل أحداث الدروس الخصوصية
+out_of_scope	ar	lists_remove	احذف تأمين السيارة من قائمة الفواتير
+out_of_scope	ar	transport_query	اريد تذكرة قطار الى سكاكا
+out_of_scope	ar	lists_query	olly سوي قائمة تذكيرات بالأشياء الباقية في القائمة
+out_of_scope	ar	weather_query	ما هي التوقعات هذا الاسبوع
+out_of_scope	ar	weather_query	كيف سيكون الطقس بعد أسبوع من الآن
+out_of_scope	ar	alarm_set	حط المنبه على اثنعش
+out_of_scope	ar	social_post	فيسبوك اكتب المدير الذي تمت ترقيته حديثًا إلى hillstead
+out_of_scope	ar	recommendation_events	خليني أعرف الفعاليات التراثية في نهاية الأسبوع ذا في حي الفلاح
+out_of_scope	ar	play_podcasts	ممكن تكمل للبودكاست الي بعده
+out_of_scope	ar	weather_query	ما هو تقرير الطقس عن مكة اليوم
+out_of_scope	ar	social_post	لا تستعمل هذا المنتج أبدًا
+out_of_scope	ar	play_podcasts	واسمحوا لي أن أعرف وقت قطار إلى واشنطن
+out_of_scope	ar	datetime_query	أعطني التوقيت المحلي الرياض
+out_of_scope	ar	recommendation_movies	علمني عن أشهر فيلم كوميدي رومانسي ينعرض الحين في صالات الطايف
+out_of_scope	ar	play_audiobook	أريد أسمع كتاب أغاني الخاص بي
+out_of_scope	ar	datetime_query	تاريخ اليوم لو سمحت
+out_of_scope	ar	iot_wemo_off	طفي الفيش
+out_of_scope	ar	calendar_set	ذكرني يوم الخميس أتصل عالبنك
+out_of_scope	ar	lists_remove	احذف المقال الرابع
+out_of_scope	ar	calendar_set	سجل فعالية متكررة في التقويم
+out_of_scope	ar	weather_query	توقعات الطقس هذا الاسبوع
+out_of_scope	ar	lists_createoradd	ضيف للبقالة حقتي
+out_of_scope	ar	transport_query	أقرب مكسيكي مطعم
+out_of_scope	ar	transport_query	المكتب
+out_of_scope	ar	email_query	وصلتني أي ايميلات عن الشغل من محمد ولا لا
+out_of_scope	ar	news_query	اريد سماع الاخبار على التلفاز
+out_of_scope	ar	email_query	إيه أبي أتأكد
+out_of_scope	ar	iot_coffee	olly سويلي قهوة لو سمحت
+out_of_scope	ar	iot_cleaning	شغل مكنسة التنظيف حقي طال عمرك
+out_of_scope	ar	calendar_set	ذكرني اذا نسيت روتيني للمشي في المسا
+out_of_scope	ar	transport_ticket	قطار جدة للمدينة
+out_of_scope	ar	datetime_query	كم الساعة في حائل
+out_of_scope	ar	datetime_query	هو الثمنطعش من أيام الاثنين أو الأحد
+out_of_scope	ar	transport_query	قطار غدا الرياض
+out_of_scope	ar	play_radio	اف ام ثمانميه وتسعين
+out_of_scope	ar	email_sendemail	تكفى أرسل email لعنوان الإيميل الجديد
+out_of_scope	ar	news_query	ما هي عناوين الوطن
+out_of_scope	ar	takeaway_order	تنين همبرغر
+out_of_scope	ar	alarm_set	اضبط نغمة المنبه
+out_of_scope	ar	social_post	أريد شوف مستخدم تويتر من سامسونغ
+out_of_scope	ar	takeaway_order	اطلب أكل شعبي من مطعم بن سفران هريسة وعصيدة
+out_of_scope	ar	iot_hue_lightoff	ممكن تقفل أنوار غرفة النوم حقي
+out_of_scope	ar	news_query	أي معلومات جديدة عن عابد فهد
+out_of_scope	ar	transport_ticket	مكة الجمعة الليل
+out_of_scope	ar	calendar_query	ما هو حدث التالي لدي
+out_of_scope	ar	alarm_set	برجاء ضبط المنبه حقي على الثامنة صباحا
+out_of_scope	ar	alarm_set	شغل المنبه حقي
+out_of_scope	ar	datetime_query	يرجى تقديم الوقت الحالي في السعودية
+out_of_scope	ar	calendar_query	مرحباً هل يمكنك قراءة المعلومات الخاصة بهذا التاريخ
+out_of_scope	ar	social_post	افتح تويتر و انشر تغريدة جديدة أنغامي لديه خدمة عملاء مروعة
+out_of_scope	ar	general_quirky	أكلت الفطور الساعة ثمانية الصبح
+out_of_scope	ar	music_likeness	هذي الاغنية لمفضلاتي
+out_of_scope	ar	calendar_query	هل أنا لدي حفلة غدا على تقويم حقي
+out_of_scope	ar	social_post	غرد شكوى لهذه الشركة
+out_of_scope	ar	calendar_set	سوي مزامنة للتقويم حقي مع مازن
+out_of_scope	ar	play_podcasts	next episode
+out_of_scope	ar	play_music	شغلي الأخوة على النظام العشوائي
+out_of_scope	ar	general_quirky	اهلا كيفك
+out_of_scope	ar	transport_query	أربعة العصر المشوار وجهتنا
+out_of_scope	ar	recommendation_events	ايش ممكن أسوي في جدة
+out_of_scope	ar	qa_stock	ما هو المعدل السائد لمخزون كارفور
+out_of_scope	ar	general_quirky	مضي يومي بخير اليوم والحمدلله
+out_of_scope	ar	social_post	غرد شكوى حول سوء نظام الصرف الصحي
+out_of_scope	ar	transport_taxi	الاتصال سيارة
+out_of_scope	ar	music_query	عرض صورة مطرب
+out_of_scope	ar	calendar_query	أبي أعرف اذا عندي أي شي مسجل اليوم بين ثلاثة و أربعة بعد الظهر
+out_of_scope	ar	calendar_query	ثلاثة يناير
+out_of_scope	ar	iot_hue_lightdim	خفف اللمبات شوي
+out_of_scope	ar	audio_volume_down	من فضلك تكلم بنعومة
+out_of_scope	ar	iot_hue_lightchange	سلام olly غير لون اضاءة البيت
+out_of_scope	ar	cooking_recipe	ما هو بديل بيض نباتي مناسب طيب
+out_of_scope	ar	play_music	شغل rap
+out_of_scope	ar	email_sendemail	رد على كل الإيميلات اللي وصلتني من عشرة المسا لتسعة الصبح
+out_of_scope	ar	calendar_set	حط تنبيه للإجتماع مع المدير
+out_of_scope	ar	email_query	هل عندي ايميلات جديدة من فيصل
+out_of_scope	ar	calendar_set	غير حدث عيد ميلاد الأمهات ليتكرر كل عام في نفس اليوم
+out_of_scope	ar	play_radio	ابدأ راديو تنوع تسعمائة وثلاثة وأربعون
+out_of_scope	ar	datetime_query	ما هو الوقت في الرياض
+out_of_scope	ar	general_quirky	رسم
+out_of_scope	ar	iot_hue_lightup	غير غير مبة البيت
+out_of_scope	ar	general_quirky	ودي اعرف معلومات عن الدول و ثقافة سكانها ومحبتهم
+out_of_scope	ar	play_music	بلطجية سيئي السمعة بلطجية العظام
+out_of_scope	ar	email_sendemail	رد على كل الإيميلات اللي توصلني كل يوم بين عشرة الليل و سبعة الصبح
+out_of_scope	ar	calendar_remove	من فضلك احذف كل المناسبات من التقويم
+out_of_scope	ar	lists_remove	احذف قائمة التسوق حقي
+out_of_scope	ar	qa_factoid	ما هو آخر فيلم كان بطله براد بيت
+out_of_scope	ar	transport_traffic	خلني أعرف وضع الزحمة حاليا في شارع التحلية
+out_of_scope	ar	qa_currency	أسعار الصرف
+out_of_scope	ar	iot_wemo_off	ألغي القابس الذكي
+out_of_scope	ar	general_quirky	صباح الخير للسعودية
+out_of_scope	ar	qa_factoid	كم عمر عابد فهد
+out_of_scope	ar	email_addcontact	ضيف الإيميل لجهات الإتصال
+out_of_scope	ar	play_music	لو سمحت شغل اغنيتي المفضلة
+out_of_scope	ar	calendar_query	هل فيه اجتماع الفريق مجدول هذا الشهر
+out_of_scope	ar	general_quirky	ارسم
+out_of_scope	ar	play_radio	شغل الراديو
+out_of_scope	ar	calendar_set	بعد بكرة كل الاجتماعات
+out_of_scope	ar	qa_factoid	أين تقع سيناء
+out_of_scope	ar	news_query	الجزيرة أخبار العالم
+out_of_scope	ar	calendar_remove	امسح الغدا مع فارس
+out_of_scope	ar	calendar_set	قول لي متى اجتماعي الجاي
+out_of_scope	ar	news_query	إذا كانت هناك أخبار عن السياسات فما تلك
+out_of_scope	ar	lists_query	ايش موجود في مجموعة القوائم حقك
+out_of_scope	ar	datetime_query	ثمنية نوفمبر بيكون يوم اثنين ولا يوم ثاني
+out_of_scope	ar	iot_hue_lightup	قم بتشغيل الثريا عبر الممر
+out_of_scope	ar	social_post	تسجيل شكوى حول الذكية ضد خدمات سوني
+out_of_scope	ar	news_query	عندك مقالة عن الدبب القطبية
+out_of_scope	ar	calendar_set	سوي قائمة لإجتماع موظفي الإدارة في العشرين من أكتوبر
+out_of_scope	ar	transport_traffic	عشرين
+out_of_scope	ar	general_quirky	اليوم كان يوم وايد متعب
+out_of_scope	ar	calendar_set	ضف عمر وفهد لقائمة المهرجانات
+out_of_scope	ar	email_query	شوف اذا فيه أي email جديد
+out_of_scope	ar	general_quirky	alexa متى بتوصل البشرية إلى التفرد
+out_of_scope	ar	email_sendemail	ممكن ترسل email للوالدة عن توقعات الجو الأسبوعية
+out_of_scope	ar	calendar_query	ايش في تقويمي لليوم
+out_of_scope	ar	datetime_convert	قل لي الوقت في توقيت السعودية
+out_of_scope	ar	play_music	موسيقى كلاسيكية
+out_of_scope	ar	iot_cleaning	نظف الغبار ثم على المنظف
+out_of_scope	ar	music_likeness	روتانا هي اللي انا افضل أغانيها
+out_of_scope	ar	calendar_query	وش الإجتماعات اللي عندي هذا الأسبوع
+out_of_scope	ar	social_post	غرد وقول وش ممكن نسوي فيها
+out_of_scope	ar	email_query	ابي أعرف اذا فيه ايميلات ما قريتها في صندوق الوارد حقي
+out_of_scope	ar	lists_createoradd	سوي قائمة جديدة للأفكار الحلوة
+out_of_scope	ar	play_game	العبي عشاني لعبة لودو
+out_of_scope	ar	calendar_remove	الغي الحدث المستقبلي من مكان اشتغلت فيه
+out_of_scope	ar	play_music	شغل التسجيلات حقتي
+out_of_scope	ar	music_likeness	الله يعافيك احفظ تقييمي خمس نجوم على هاذي الأغنية
+out_of_scope	ar	recommendation_movies	olly ايش الأفلام اللي تنعرض في cinemas السلام
+out_of_scope	ar	datetime_query	أي يوم من أيام الأسبوع هو الأربعطش من نوفمبر
+out_of_scope	ar	social_post	غرد خدمات عملاء كارفور أنا غير راض
+out_of_scope	ar	email_query	عندي أي إيميلات اولى
+out_of_scope	ar	play_music	شغل كل الأغاني المفضلة حقتي
+out_of_scope	ar	iot_hue_lightoff	طفي اللمبة
+out_of_scope	ar	music_likeness	هذي الأغنية تجنن
+out_of_scope	ar	play_music	ابدأ تشغيل موسيقى مفضلة
+out_of_scope	ar	qa_currency	كم قيمة الريال السعودي مقابل الدرهم الاماراتي
+out_of_scope	ar	calendar_remove	احذف الموعد من قائمتي
+out_of_scope	ar	calendar_query	وش عندنا هذا الأسبوع
+out_of_scope	ar	weather_query	هل بشيل هم ان العواصف الرملية تدفن سيارتي يوم الثلوث بالطرق الفرعية
+out_of_scope	ar	transport_ticket	قطار
+out_of_scope	ar	calendar_query	وريني تنبيهات اليوم
+out_of_scope	ar	qa_factoid	كم عمر براد بيت
+out_of_scope	ar	weather_query	هل ستكون جميل هذا الاسبوع
+out_of_scope	ar	cooking_recipe	إن إنشاء مشروع لتجهيز الأغذية في منزلنا له مزايا وعيوب
+out_of_scope	ar	qa_factoid	كم عمر أديل
+out_of_scope	ar	calendar_query	ورني كل تذكيرات الإجتماع
+out_of_scope	ar	general_quirky	إذا كان الشيء معروض للبيع فما هو السهر
+out_of_scope	ar	alarm_set	عاير منبه ليا بكرة الساعة سبعة المسا
+out_of_scope	ar	weather_query	هل أحتاج إلى معطف
+out_of_scope	ar	calendar_query	اجتماعات أول أسبوع من march
+out_of_scope	ar	email_querycontact	وش المنصب الوظيفي حق متعب السفياني
+out_of_scope	ar	recommendation_events	ايش اسم الفعالية المفتوحة في منطقتي
+out_of_scope	ar	weather_query	هل الجو بارد بالخارج
+out_of_scope	ar	datetime_query	تقرير الوقت في الرياض
+out_of_scope	ar	alarm_query	رجاء قولي لي ما هي منبهاتي
+out_of_scope	ar	news_query	ويش يحصل في أخبار العالم
+out_of_scope	ar	iot_wemo_on	turn on this socket all it
+out_of_scope	ar	lists_query	اذكر قائمة
+out_of_scope	ar	music_settings	كرر أغنية
+out_of_scope	ar	news_query	وش يحصل في العالم اليوم
+out_of_scope	ar	email_query	فيه أي ايميل جديد من عبد الله
+out_of_scope	ar	music_likeness	this song good
+out_of_scope	ar	email_querycontact	كم رقم تلفون سلطان
+out_of_scope	ar	calendar_query	اجتماع
+out_of_scope	ar	cooking_recipe	ما هو المطلوب لعمل بيتزا
+out_of_scope	ar	general_quirky	ابدأ محادثة معي حول السياسة
+out_of_scope	ar	news_query	من سيفوز في الانتخابات المقبلة في فرنسا
+out_of_scope	ar	weather_query	سوف تمطر يوم السبت
+out_of_scope	ar	email_sendemail	تكفى رد
+out_of_scope	ar	calendar_remove	ممكن تحذف هذا من التقويم حقي
+out_of_scope	ar	qa_factoid	كم المسافة بين محايل عسير و ميسان
+out_of_scope	ar	email_query	فرغ محتوى الايميل
+out_of_scope	ar	qa_factoid	ما هو عيد ميلاد أحلام الشامسي
+out_of_scope	ar	lists_query	اقرالي قائمة المهام حقي
+out_of_scope	ar	social_query	مين الزملا اللي كانو في الأماكن الشعبية البارحة
+out_of_scope	ar	transport_taxi	تاكسي من مكاني
+out_of_scope	ar	transport_taxi	أوبر الساعة العاشرة مساء الليلة
+out_of_scope	ar	general_quirky	كان اليوم مشغول وايد
+out_of_scope	ar	weather_query	هل كانت رياح البارحة
+out_of_scope	ar	iot_hue_lightoff	طف لمبة الحمام
+out_of_scope	ar	iot_hue_lightup	اجعل الغرفة أكثر إنارة من فضلك
+out_of_scope	ar	iot_wemo_on	خلي فيش wemo شغال
+out_of_scope	ar	general_quirky	أحب الروبوت حقي أن يظهر لي صور و رسومات
+out_of_scope	ar	play_music	تقدري تلاقي شوية موسيقى رومانسي
+out_of_scope	ar	cooking_recipe	قل لي وصفة رز أصفر
+out_of_scope	ar	iot_wemo_on	turn on kitchen table light
+out_of_scope	ar	news_query	ما الذي يحدث مع اقتراح ميزانية ترامب المقترحة
+out_of_scope	ar	alarm_set	ممكن تحط منبه عشاني
+out_of_scope	ar	alarm_query	ايش المنبهات اللي عندي
+out_of_scope	ar	iot_hue_lightchange	غير الأضواء للأخضر
+out_of_scope	ar	general_greet	صباح ما الأمر
+out_of_scope	ar	social_post	ابحث عن خلية شكاوى العملاء واستخدم الخيارات
+out_of_scope	ar	qa_factoid	ما هو ارتفاع ذروة الحراب
+out_of_scope	ar	email_query	افحص إيميلات جديدة البارحة
+out_of_scope	ar	audio_volume_down	وطي صوت الوسائط
+out_of_scope	ar	news_query	ما هو أحدث شيء على متن القطار
+out_of_scope	ar	cooking_recipe	ماذا أحتاج لعمل خبز تنور
+out_of_scope	ar	iot_hue_lightchange	سيناريوهاتك في كمبيوترك انقلها مره ثانية عن طريق ال hotmail
+out_of_scope	ar	transport_query	قطار جدة المدينة
+out_of_scope	ar	social_post	غرد في كارفور دجاجتي كانت تسممًا غذائيًا خامًا
+out_of_scope	ar	email_querycontact	وش المعلومات اللي عندك في ملف معلوماتي عن محمد
+out_of_scope	ar	transport_traffic	أي إغلاق للطرقات
+out_of_scope	ar	email_query	هل فيه أي ايميلات من المدرسة عن المؤتمر حقي
+out_of_scope	ar	email_query	كم رسالة أرسل لي مصلح الثقفي السنة اللي راحت
+out_of_scope	ar	play_game	دعنا نشغل canasta
+out_of_scope	ar	social_post	اشرح مستخدمي تويتر مكبرات الصوت مدى فظاعة خدمة العملاء في المتجر المحلي
+out_of_scope	ar	audio_volume_up	ارفع صوت السماعات
+out_of_scope	ar	transport_query	سدير الرياض
+out_of_scope	ar	calendar_set	على الأسبوع الجاي كرر هالمناسبة كل يوم عشرة الصبح
+out_of_scope	ar	news_query	إيش كانت الأخبار يوم أربعة مارس ألفين وسبعطعش
+out_of_scope	ar	calendar_set	بالله عيد جدولة الاجتماع الى ستة المسا بكره وعلم الاعضاء
+out_of_scope	ar	email_sendemail	ابعث ايميل إلى الوالدة حقتي
+out_of_scope	ar	datetime_convert	اذا كان الوقت نص الليل في ينبع كم الوقت في الدوحة
+out_of_scope	ar	recommendation_locations	أفضل مكان ينأكل فيه في وسط الرياض
+out_of_scope	ar	qa_maths	ما هو زائد y.
+out_of_scope	ar	iot_hue_lightdim	قصر الانوار
+out_of_scope	ar	play_radio	acoustic music
+out_of_scope	ar	lists_query	باقي أي شي في القائمة حقي اليوم
+out_of_scope	ar	play_podcasts	انا جاهز عشان أسمع الحلقة التالية من البودكاست
+out_of_scope	ar	play_music	الآلي سمعت في تطبيق gaana هذا الاسبوع
+out_of_scope	ar	email_sendemail	أرسل email لأختي
+out_of_scope	ar	lists_createoradd	ابدأ قائمة جديدة
+out_of_scope	ar	iot_cleaning	نظف معطر السجاد بالمكنسة الكهربائية
+out_of_scope	ar	weather_query	كيف سيكون الطقس اليوم بعد الظهر
+out_of_scope	ar	music_likeness	احفظ هذي القناة في pandora لو سمحت
+out_of_scope	ar	general_quirky	السياسة الحالية
+out_of_scope	ar	weather_query	هل تعتقد أن بإمكاني ارتداء صندل أم يجب أن أرتدي أحذية رياضية الليلة في الساعة سبعة مساءًا
+out_of_scope	ar	email_sendemail	لو سمحت أرسل email لفيصل عن سيارته
+out_of_scope	ar	news_query	ما هي آخر الاخبار
+out_of_scope	ar	alarm_remove	عيد ضبط المنبه
+out_of_scope	ar	calendar_set	أضف حدث إلى التقويم وكرر
+out_of_scope	ar	general_quirky	olly كان اليوم أفضل يوم في حياتي
+out_of_scope	ar	news_query	هل يزور رئيس مجلس الوزراء السعودي سلمان آل سعود أي بلد الحين
+out_of_scope	ar	general_quirky	سلام احتاج القهوة حقتي تكون جاهزة سبعة الصبح اليوم
+out_of_scope	ar	email_query	ابي أعرف اذا أي واحد من ايميلاتي الجديدة من فرح
+out_of_scope	ar	qa_factoid	اين يقع برج خليفة
+out_of_scope	ar	email_query	دور على ايميلات من مديري عبدالله
+out_of_scope	ar	lists_query	عندي قهوة في قائمة البقالة
+out_of_scope	ar	transport_ticket	قطار رقم خمسة
+out_of_scope	ar	general_quirky	يوم جديد
+out_of_scope	ar	calendar_set	ظيف كل مناسبات قاعة الاحتفالات الي في شهر مارس في مذكرتي
+out_of_scope	ar	email_sendemail	ابعث لي ايميل
+out_of_scope	ar	general_quirky	أي شيء أريد أن أعرفه
+out_of_scope	ar	play_music	ابا اسمع ماجد المهندس في حفل مباشر
+out_of_scope	ar	transport_ticket	قطار تذكرة
+out_of_scope	ar	iot_wemo_on	شغل الفيش الذكي
+out_of_scope	ar	datetime_convert	تغيير مستوى القاهرة إلى الرياض
+out_of_scope	ar	iot_hue_lightdim	اضبط إلى أسفل الأنوار في غرفة المعيشة
+out_of_scope	ar	calendar_remove	مرحبا غوغل من فضلك ألغي كل برامج يوم الجمعة
+out_of_scope	ar	play_music	شغل تدخلين القلب بعد
+out_of_scope	ar	play_radio	مرحبا مرحبا
+out_of_scope	ar	calendar_set	سجل ساعتين فاضية يوم السبت
+out_of_scope	ar	social_query	أخبرني أفضل لاعب كرة سلة هذا الأسبوع
+out_of_scope	ar	play_music	my devotional songs
+out_of_scope	ar	play_radio	change radio station
+out_of_scope	ar	email_sendemail	أرسل لعبد العزيز email
+out_of_scope	ar	email_query	إيش آخر email حقي
+out_of_scope	ar	general_quirky	حدد لي التضخم ووصف لي تأثيره على الاقتصاد
+out_of_scope	ar	recommendation_locations	علمني من وين اقدر اخذلي عصير قريب مني باخر الليل
+out_of_scope	ar	recommendation_locations	دلني على المطعم
+out_of_scope	ar	general_quirky	شنو هاذ
+out_of_scope	ar	play_music	أغنية اخر مساء في السادسة مساء
+out_of_scope	ar	general_quirky	قول لي ماذا بعد
+out_of_scope	ar	qa_factoid	ما الأصوات التي غناها كاظم الساهر
+out_of_scope	ar	calendar_set	احتاج كل جمعة تضيف لي الصلاة الساعة اثنعش الظهر
+out_of_scope	ar	datetime_query	ما هو الوقت في الدمام
+out_of_scope	ar	play_music	قل لي أغنية مفرحة من خلال مكبرات الصوت
+out_of_scope	ar	email_sendemail	سلام تكفى رد على آخر email من عمر
+out_of_scope	ar	qa_factoid	هل المحيط الأكبر في الشرق الأوسط
+out_of_scope	ar	iot_hue_lightoff	طفي انوار الصاله
+out_of_scope	ar	qa_stock	عطيني أبرز أخبار عن panasonic
+out_of_scope	ar	music_settings	الخلط
+out_of_scope	ar	music_dislikeness	هاذي الأغنية ايضاً
+out_of_scope	ar	takeaway_order	بيتزا دومينوز سبعة المغرب
+out_of_scope	ar	takeaway_query	شف لي توصيل طلبي الحالي
+out_of_scope	ar	news_query	أحدث الأخبار المحلية
+out_of_scope	ar	news_query	لقد سمعت عن الأخبار العاجلة حول مقدم جديد يرجى التحقق من الأخبار وتحديثها
+out_of_scope	ar	email_sendemail	أرسل email لهند وقول لها ليلة أمس كانت مجنونة
+out_of_scope	ar	calendar_query	ابي أعرف اذا فيه طباخ يسوي تشيلي نهاية الأسبوع هاذا
+out_of_scope	ar	weather_query	ما هي توقعات الطقس اليوم
+out_of_scope	ar	audio_volume_down	تقدر من فضلك تخفض الصوت حقك
+out_of_scope	ar	weather_query	ما هي فرص البَرَد هذا الأسبوع
+out_of_scope	ar	iot_hue_lightup	ارفع الأنوار في البلكونة اللي قدام
+out_of_scope	ar	music_query	music
+out_of_scope	ar	email_query	شوف صندوق الوارد
+out_of_scope	ar	email_sendemail	أرسل محمد بريدًا إلكترونيًا للتقرير المالي ألفان وسبعة عشر
+out_of_scope	ar	music_dislikeness	this song
+out_of_scope	ar	iot_cleaning	خذها في متناول اليد
+out_of_scope	ar	datetime_query	الوقت في محايل عسير الآن
+out_of_scope	ar	datetime_query	الوقت في الرياض من فضلك
+out_of_scope	ar	qa_factoid	أي نهر في ألمانيا هو الأكبر
+out_of_scope	ar	calendar_set	ذكرني حق اجتماع يوم الثلاثاء
+out_of_scope	ar	music_likeness	احفظ هاذي الأغنية للمفضلة حقي
+out_of_scope	ar	email_query	شوف اذا فيه رسالة جديدة في صندوق الوارد
+out_of_scope	ar	email_sendemail	ابعثلي رسالة حق زوجتي قلها اني احبها
+out_of_scope	ar	weather_query	هل من إشارات أنها سوف تمطر
+out_of_scope	ar	play_radio	gary mcnamara radio
+out_of_scope	ar	news_query	ما هي آخر الأخبار
+out_of_scope	ar	alarm_remove	ازيلي أي منبهات إن وجدت
+out_of_scope	ar	news_query	انطيني اخبار موسيقية
+out_of_scope	ar	news_query	أخبار جديدة من جدة
+out_of_scope	ar	iot_hue_lightoff	طف اللمبة في المطبخ
+out_of_scope	ar	email_sendemail	أرسل بريد إلى محمد عن الفلوس
+out_of_scope	ar	news_query	إيش أخبار الاعصار في الخليج
+out_of_scope	ar	email_sendemail	ارسل ردك الى محمد
+out_of_scope	ar	email_query	تكفى شوف اذا وصلني email من أبرار
+out_of_scope	ar	email_sendemail	لو سمحت ارسل إيميل الى الأستاذ خالد إني بقابله في واحد فبراير ألفين وسبعطعش في الساعة خمسة العصر في هذا المكتب
+out_of_scope	ar	recommendation_movies	ايش الأفلام اللي تنعرض قريب
+out_of_scope	ar	takeaway_order	شوربة الدجاج الشرقي مطعم
+out_of_scope	ar	iot_hue_lightdim	olly ظلمي اللمبات
+out_of_scope	ar	music_query	وش اسم ذي الاغنية
+out_of_scope	ar	email_sendemail	أرسل email لفاتن وذكرها لا تنسى البرتقال في الصبح
+out_of_scope	ar	iot_hue_lighton	شغل كل اللمبات
+out_of_scope	ar	calendar_remove	شف المواعيد بالتقويم واحذف المناسبة الجايه
+out_of_scope	ar	calendar_query	وش عندي اليوم بين ثلاثة وأربعة العصر
+out_of_scope	ar	calendar_query	سماهر عيد ميلاد الأول من مارس
+out_of_scope	ar	general_quirky	إدارة التطبيق
+out_of_scope	ar	iot_hue_lightoff	طف النور في الصالة
+out_of_scope	ar	play_game	العاب
+out_of_scope	ar	calendar_query	خصص الشريط لعرض المدة الزمنية المفضلة
+out_of_scope	ar	play_music	شغل موسيقى حزينة
+out_of_scope	ar	calendar_query	منبهات
+out_of_scope	ar	calendar_query	أوللي خبرني وش يصير بكرة
+out_of_scope	ar	social_query	هل يمكن لأي شخص أن يخبرني ما الذي تناقشونه يا رفاق
+out_of_scope	ar	transport_query	حفر الباطن تبوك
+out_of_scope	ar	recommendation_events	ايش الفعاليات اللي في منطقتي
+out_of_scope	ar	calendar_set	أضف اجتماع مع حسان الثانية مساء غدا
+out_of_scope	ar	social_post	في كارفور أحتاج إلى بعض المساعدة بخصوص بعض الأحذية التي اشتريتها الأسبوع الماضي
+out_of_scope	ar	alarm_query	على أي وقت ضبطت المنبه حق بكرة
+out_of_scope	ar	cooking_recipe	جذاب
+out_of_scope	ar	news_query	أريد أن أعرف آخر الأخبار المحلية في المدينة
+out_of_scope	ar	lists_createoradd	ظيف مقاضي البيت من قائمة المهام
+out_of_scope	ar	transport_traffic	قريب مني
+out_of_scope	ar	iot_hue_lightdim	إنه وقت إخفات الأضواء في المطبخ
+out_of_scope	ar	calendar_set	اجتماع ثامر الثلاثاء تسعة الصبح
+out_of_scope	ar	recommendation_events	قائمة الرياضة الجامعية لبكرة في مكة
+out_of_scope	ar	news_query	شوف لي مقالات جديدة حق الملك السعودي لكن مش من العربية
+out_of_scope	ar	qa_factoid	ما هو أقرب ميناء
+out_of_scope	ar	qa_currency	اش هو سعر الصرف الحالي بين الريال السعودي و الدرهم الإماراتي
+out_of_scope	ar	takeaway_query	مطعم يوصل
+out_of_scope	ar	weather_query	طقس حائل
+out_of_scope	ar	qa_factoid	هل مكة في الشرق الأوسط
+out_of_scope	ar	calendar_set	محمد يريد لقاء أيام الأحد الحادية عشرة هل تستطيع تذكيري مساء السبت من كل أسبوع
+out_of_scope	ar	play_music	شغل من اللسته حقتي النشيد الوطني
+out_of_scope	ar	general_quirky	تحقق من أن جهاز الكمبيوتر المحمول يعمل
+out_of_scope	ar	transport_taxi	taxi بيتي
+out_of_scope	ar	play_music	الجاز ممكن تكون خيار لي
+out_of_scope	ar	calendar_query	خبرني عن جدول أعمالي حق الشهر القادم
+out_of_scope	ar	music_query	هذي اغنية
+out_of_scope	ar	music_query	ما الذي يعرض في مسرح الرياض من عروض موسيقية
+out_of_scope	ar	general_quirky	شنو اعمل هاد الأسبوع
+out_of_scope	ar	transport_ticket	حفر الباطن الربوع
+out_of_scope	ar	weather_query	أبغى أعرف الطقس الحالي في مكة السعودية
+out_of_scope	ar	transport_traffic	الشغل
+out_of_scope	ar	iot_wemo_off	wemo plug socket
+out_of_scope	ar	transport_traffic	أبغى أعرف اذا فيه زحمة على طريقي للشغل
+out_of_scope	ar	qa_currency	سعر صرف لتحويل عشرة من الريال السعودي إلى الدرهم الإماراتي
+out_of_scope	ar	calendar_query	حقي مذكرة
+out_of_scope	ar	transport_query	قطار محطة الحرمين من محطة الدمام
+out_of_scope	ar	general_quirky	قل لي إجابتك
+out_of_scope	ar	qa_factoid	هل سلاف فواخرجي لديها فضيحة
+out_of_scope	ar	datetime_query	ما هو اليوم في العشرين من هذا الشهر
+out_of_scope	ar	calendar_remove	احذف مناسبات التقويم
+out_of_scope	ar	datetime_convert	في أي منطقة زمنية نحن في الرجاء التغيير إلى الحالي
+out_of_scope	ar	takeaway_order	سمك مطعم الشرقي
+out_of_scope	ar	transport_traffic	قيود زيارة الملك
+out_of_scope	ar	alarm_query	وش المنبهات اللي ضبطتها في الجوال
+out_of_scope	ar	audio_volume_down	وطي الصوت
+out_of_scope	ar	email_query	صديقي أرسل لي إيميلات تأكد
+out_of_scope	ar	music_settings	كرر ذي الأغنية ثلاثة مرات
+out_of_scope	ar	recommendation_locations	دور على أماكن ينأكل فيها قريب من بيتي
+out_of_scope	ar	qa_factoid	أخبرني عن تاريخ أمازون
+out_of_scope	ar	email_addcontact	ظيف email جديد في جهات اتصالي
+out_of_scope	ar	calendar_query	وين بيكون الإجتماع
+out_of_scope	ar	calendar_set	سجل موعد الدكتورة يوم الجمعة الساعة اثنين الظهر
+out_of_scope	ar	weather_query	ما هو ارتفاع اليوم
+out_of_scope	ar	play_audiobook	التقط توقفنا في معركة أهواك
+out_of_scope	ar	play_music	أريدك أن تشغل أغنية حقي مفضلة وليد الشامي
+out_of_scope	ar	takeaway_query	صيني
+out_of_scope	ar	lists_remove	احذف العيش من قائمة التسوق
+out_of_scope	ar	email_query	قول لي عن ايميلاتي الجديدة
+out_of_scope	ar	iot_hue_lightoff	أضواء التحكم أطفئ أضواء غرفة
+out_of_scope	ar	calendar_set	احتاج تدريب لكرة السلة السبت الساعة ثنتين الظهر
+out_of_scope	ar	news_query	السويحلي يتعرض إلى إطلاق نار أثناء خروجه من جلسة المجلس الأعلى للدولة
+out_of_scope	ar	calendar_set	ذكرني بإجتماعي مع المدير كل يوم احدعشر الظهر
+out_of_scope	ar	general_quirky	olly اليوم كان طويل وصعب
+out_of_scope	ar	lists_query	كم عدد منتجات الأكل في القائمة
+out_of_scope	ar	recommendation_movies	ايش الفلم اللي تنصحني أروح أشوفه
+out_of_scope	ar	transport_query	قول لي سعر تذكرة القطار من تبوك لينبع
+out_of_scope	ar	weather_query	هل الجو مرة حار لارتداء كنزة صوف اليوم
+out_of_scope	ar	play_radio	nine hundred and forty one
+out_of_scope	ar	email_sendemail	أبغى أرسل email لندى
+out_of_scope	ar	takeaway_order	اثنين بيتزا مطعم الشرقي
+out_of_scope	ar	audio_volume_up	تكلم بصوت اعلى لو سمحت
+out_of_scope	ar	qa_factoid	كم تكلفة ليلة واحدة مع باريس
+out_of_scope	ar	social_post	ضع صورة على فيسبوك
+out_of_scope	ar	email_sendemail	أبغى أرسل email جديد على هذا العنوان بعدين ضيفه لجهات الإتصال
+out_of_scope	ar	weather_query	النشرة الجوية
+out_of_scope	ar	calendar_set	بالله جدولي موعد اجتماع مع بشاير بواحد april عشرة الصبح
+out_of_scope	ar	qa_stock	كام السعر الحالي لسهم زين
+out_of_scope	ar	calendar_query	متى بيبدأ الإجتماع
+out_of_scope	ar	transport_query	الطريق لو سمحا
+out_of_scope	ar	weather_query	هل سوف تمطر هذا الاسبوع
+out_of_scope	ar	lists_createoradd	اضيفي ممسحة إلى قأئمة محل العدة
+out_of_scope	ar	email_sendemail	الله يسعدك رد على هذا الإيميل
+out_of_scope	ar	general_quirky	اشرح لي كيف تعمل الساعة بالتفصيل الممل
+out_of_scope	ar	weather_query	هل يجب أن أرتدي صندل
+out_of_scope	ar	play_podcasts	شغل مدونة اليوم من الموقع
+out_of_scope	ar	lists_createoradd	ابدأ قائمة
+out_of_scope	ar	general_quirky	اليوم بحثت في كل مكان عن هاتفي ولم أتمكن من العثور عليه أولي
+out_of_scope	ar	qa_maths	كام يساوي أربعة زائد أربعة
+out_of_scope	ar	datetime_query	الوقت الحالي في القدس
+out_of_scope	ar	datetime_query	ما هو الوقت في السعودية الآن
+out_of_scope	ar	alarm_set	حط منبه على خمسة الصبح كل أيام الأسبوع
+out_of_scope	ar	play_podcasts	أريد أسمع هذا الصباح كاظم
+out_of_scope	ar	email_querycontact	افتح جهة الإتصال حق فيصل في فهرس التلفون
+out_of_scope	ar	news_query	أعطني آخر الأخبار عن آيفون
+out_of_scope	ar	transport_query	قطار الرياض
+out_of_scope	ar	alarm_query	سوي قائمة بكل المنبهات الجاية حقي
+out_of_scope	ar	general_quirky	مرحبًا يا أولي أواجه يومًا سيئًا اليوم ما الذي يمكنني مشاهدته لإسعادي
+out_of_scope	ar	calendar_set	كل اسبوع
+out_of_scope	ar	social_query	معلومات الفيسبوك
+out_of_scope	ar	datetime_query	كم الساعة
+out_of_scope	ar	general_quirky	تأخرت اليوم عن اجتماع فصارت مشكلة
+out_of_scope	ar	calendar_query	انا متوفر يوم الأحد
+out_of_scope	ar	calendar_query	ايش هي تنبيهاتي
+out_of_scope	ar	transport_query	قطار ينبع تبوك
+out_of_scope	ar	calendar_set	بكرة ثنتين الظهر
+out_of_scope	ar	datetime_query	في أي يوم من الاسبوع يكون عيد الاستقلال
+out_of_scope	ar	weather_query	طقس جدة بارد
+out_of_scope	ar	calendar_query	كم المسافة التي مشيتها هذا الصباح
+out_of_scope	ar	play_music	ممكن تشغلي أغنية لكاظم الساهر
+out_of_scope	ar	general_quirky	العشاء
+out_of_scope	ar	audio_volume_other	غير الصوت
+out_of_scope	ar	iot_hue_lightoff	أطفئ الأضواء في غرف المعيشة إيقاف
+out_of_scope	ar	email_sendemail	عندي حساب email جديد تقدر ترسل لي email
+out_of_scope	ar	audio_volume_up	ارفع الصوت
+out_of_scope	ar	news_query	ماذا عن أخر الاخبار
+out_of_scope	ar	play_radio	شغل برنامج الصحة على الجوال حقي
+out_of_scope	ar	iot_coffee	احتاج شوية قهوة
+out_of_scope	ar	play_music	خلينا نسمع شويه من أغاني عباس إبراهيم
+out_of_scope	ar	calendar_query	عشى عيد الميلاد مذكرة الجمعة
+out_of_scope	ar	lists_query	افتح برنامج القائمة وشوف المقاضي لو سمحت
+out_of_scope	ar	calendar_set	اجتماع بكره ريم سته
+out_of_scope	ar	alarm_remove	امسح منبه ستة الصبح
+out_of_scope	ar	takeaway_order	اكدي الطلب وارسلي لي التأكيد
+out_of_scope	ar	email_sendemail	ابدأ email لمحمد
+out_of_scope	ar	takeaway_order	ماك
+out_of_scope	ar	calendar_query	وريني تذكيرات بكرة
+out_of_scope	ar	news_query	من فضلك قل لي ما هي نتيجة الانتخابات التي حدثت اليوم
+out_of_scope	ar	play_radio	station to one hundred and seven point four
+out_of_scope	ar	takeaway_order	اطلب سفري sandwich وشوربة من البيك
+out_of_scope	ar	play_audiobook	ممكن تشغل الملف
+out_of_scope	ar	lists_query	قل لي قوائمي
+out_of_scope	ar	recommendation_locations	أبي أقرب المطاعم الموجودة
+out_of_scope	ar	recommendation_locations	وين أقرب مطعم هنا
+out_of_scope	ar	email_query	شوف الإيميل
+out_of_scope	ar	calendar_query	مواعيد حق طبيب الطبيب
+out_of_scope	ar	play_podcasts	شغل البودكاست الثاني
+out_of_scope	ar	play_music	من فضلك شغل فنان الأول في أهواك
+out_of_scope	ar	social_query	إيش المنشورات الجديدة على صفحتي
+out_of_scope	ar	cooking_recipe	كيف تطبخ الرز
+out_of_scope	ar	play_music	my favorite playlist
+out_of_scope	ar	alarm_set	صحيني خمسة ونص
+out_of_scope	ar	lists_query	ايش القوائم اللي رتبتها
+out_of_scope	ar	qa_stock	هي الأسهم التي استثمرتها في تزايد
+out_of_scope	ar	qa_factoid	قارن المزيد من الدول
+out_of_scope	ar	email_query	وش هي تنبيهات في email الي عندي
+out_of_scope	ar	lists_remove	امسح قائمة التسوق حقي
+out_of_scope	ar	weather_query	هل سأحتاج إلى واقي من الشمس بعد الظهر هذي
+out_of_scope	ar	email_querycontact	شنو الرقم حق فيصل النبهان
+out_of_scope	ar	email_sendemail	رد على email محمد وخله ينتبه من النوارس في الكورنيش
+out_of_scope	ar	general_quirky	أشرحلي الثقافة الصينية طال عمرك
+out_of_scope	ar	weather_query	هل يجب أن آخذ معطف إلى الرياض هذا المساء
+out_of_scope	ar	email_query	وش الإيميلات الجديدة
+out_of_scope	ar	weather_query	هل من المتوقع تنزل أمطار في اليومين الجاية
+out_of_scope	ar	email_query	إيميلات ما قريتها
+out_of_scope	ar	general_joke	خلني اسمع نكتة
+out_of_scope	ar	lists_remove	احذف أكل الكلب من قائمة البقالة حقي
+out_of_scope	ar	lists_createoradd	ضع ملحوظة على هذا في القائمة
+out_of_scope	ar	calendar_remove	هذا حدث حقي
+out_of_scope	ar	general_quirky	ولد أبني اليوم
+out_of_scope	ar	email_sendemail	لو سمحت رد على بريد أخوياي بخصوص استفسارهم
+out_of_scope	ar	play_game	latest games
+out_of_scope	ar	iot_hue_lightoff	أطفئ الضوء من فضلك
+out_of_scope	ar	play_audiobook	شغل كتاب الحديقة السرية
+out_of_scope	ar	email_query	ممكن تقرالي آخر الإيميلات حقي
+out_of_scope	ar	general_quirky	مرحبًا انا أحمد اريد أعرف طبق اليوم
+out_of_scope	ar	lists_createoradd	جهز القائمة
+out_of_scope	ar	play_podcasts	تجاوز
+out_of_scope	ar	weather_query	إنه غير ممكن
+out_of_scope	ar	social_post	انشئي منشور
+out_of_scope	ar	cooking_recipe	كيف أسوي كبسة حمرا
+out_of_scope	ar	email_query	نبهني اذا وصلني رد من المدير
+out_of_scope	ar	email_querycontact	وين ساكن أحمد الثبيتي وكم رقم تلفونه
+out_of_scope	ar	news_query	وش عناوين الأخبار من دار الحياة
+out_of_scope	ar	email_query	وريني الإيميلات اللي من صديقاتي
+out_of_scope	ar	music_query	جواد العلي
+out_of_scope	ar	iot_hue_lightchange	خلي اللمبات ازرق
+out_of_scope	ar	recommendation_movies	الفيل الأزرق
+out_of_scope	ar	general_quirky	هل تستمتعين بيومك للحين
+out_of_scope	ar	cooking_query	أبغا وصفة كبسة دجاج في قدر الضغط حقي
+out_of_scope	ar	news_query	ما هي العناوين الرئيسية في الجزيرة
+out_of_scope	ar	iot_hue_lightoff	طف لي الانوار
+out_of_scope	ar	music_settings	اخلط الموسيقى
+out_of_scope	ar	transport_traffic	تأخير
+out_of_scope	ar	calendar_set	لو سمحت حط حفلة عيد الميلاد حقي في التقويم
+out_of_scope	ar	play_music	شغل الموسيقى الكلاسيكية بس
+out_of_scope	ar	play_podcasts	المدونة الصوتية المفضلة
+out_of_scope	ar	qa_factoid	كيف أعمل
+out_of_scope	ar	recommendation_locations	وين أحسن مكان أشتري منه تجهيزات الحفلة في الديرة
+out_of_scope	ar	transport_taxi	taxi وسط المدينة
+out_of_scope	ar	alarm_set	حطلي منبه على ثمانية الصبح
+out_of_scope	ar	calendar_query	هل عندي أي شي مجدول لوحدة الظهر الإثنين الجاي
+out_of_scope	ar	transport_ticket	تذكرة اليوم irctc
+out_of_scope	ar	calendar_set	أرسل لي تنبيه لإجتماع يوم الربوع الساعة تسعة الصبح
+out_of_scope	ar	cooking_recipe	كم من الوقت يمكنني تبريد فطيرة icebox
+out_of_scope	ar	play_podcasts	أبغى أشوف الحلقة اللي قبل
+out_of_scope	ar	news_query	تقرير الجزيرة عن الهجرة
+out_of_scope	ar	iot_coffee	تكفى سويلي شوية قهوة
+out_of_scope	ar	play_audiobook	شغل الكتاب
+out_of_scope	ar	recommendation_locations	أي شركات القطارات قريبة مني
+out_of_scope	ar	takeaway_query	olly دوري لي على اكل
+out_of_scope	ar	social_post	دع ويندي تعرف أنا أكرههم
+out_of_scope	ar	calendar_set	احتفل في ثلاثطعش أكتوبر هذي السنة على إنه عيد ميلادي
+out_of_scope	ar	email_sendemail	أرسل email لبابا وقول له بروح حفلة عيد الميلاد
+out_of_scope	ar	play_music	شغل أغاني داليا مبارك
+out_of_scope	ar	general_quirky	سلام olly شفت كلب اليوم
+out_of_scope	ar	calendar_remove	النشاط احذفه
+out_of_scope	ar	play_radio	morning show
+out_of_scope	ar	play_audiobook	من فضلك افتح تطبيق audible و كمل تشغيل
+out_of_scope	ar	iot_wemo_on	شغل فيش wemo
+out_of_scope	ar	weather_query	هل هي تثلج في جدة
+out_of_scope	ar	weather_query	هل يجب علي أنا أن أحمل مظلة اليوم
+out_of_scope	ar	play_game	شغل ببجي
+out_of_scope	ar	play_game	خلنا نلعب غميضه
+out_of_scope	ar	email_query	هل بعثتلي فاطمة أي ايميل
+out_of_scope	ar	email_addcontact	ضف لي ايميل في جهات الاتصال حقي من محمود
+out_of_scope	ar	calendar_query	وش الإجتماع اللي عندي تسعة الصبح
+out_of_scope	ar	qa_factoid	من هو رئيس وزراء الهند
+out_of_scope	ar	qa_stock	أخر أسعار التداول
+out_of_scope	ar	iot_cleaning	carpets
+out_of_scope	ar	calendar_set	حفلة chucky cheese
+out_of_scope	ar	play_audiobook	الكتاب لو سمحت
+out_of_scope	ar	general_quirky	هل يمكن أن تشرح لي المشاكل عندما تصبح سورية أقوى من لبنان
+out_of_scope	ar	weather_query	هل يجب أن أرتدي كم قصير
+out_of_scope	ar	play_audiobook	من فضلك كمل تشغيل ذاكرة الجسد حق أحلام مستغانمي
+out_of_scope	ar	play_podcasts	ممكن تلقى بودكاست عباس إبراهيم الي نزل الفين وعشره
+out_of_scope	ar	news_query	أريد معرفة آخر الاخبار
+out_of_scope	ar	iot_hue_lightoff	قفل اللمبات في غرفة نومي
+out_of_scope	ar	news_query	ابحث عن أشياء جديدة حق هذا الموضوع
+out_of_scope	ar	weather_query	هل ستكون درجة الحرارة في الغد ساخنة بنعم أم لا
+out_of_scope	ar	email_sendemail	رد على هذاك الإيميل
+out_of_scope	ar	alarm_set	اضبط المنبه
+out_of_scope	ar	recommendation_locations	ايش أقرب مكان للعشا
+out_of_scope	ar	email_querycontact	ابي أعرف اذا عيد ميلاد خالد قريب
+out_of_scope	ar	qa_factoid	هل أحلام الشامسي متزوجة
+out_of_scope	ar	weather_query	كيف سيكون الطقس اليوم في المساء
+out_of_scope	ar	iot_coffee	اصنع لي فنجان قهوة
+out_of_scope	ar	calendar_query	اجتماعات
+out_of_scope	ar	email_query	سلام زادت الإيميلات في صندوق الوارد حقي ولا لا
+out_of_scope	ar	email_query	شوف اذا فيه ايميلات جديدة
+out_of_scope	ar	cooking_recipe	توفر صحيفة الحقائق هذه اعتبارات حول كيفية إنشاء أعمال معالجة الأغذية الخاصة بك
+out_of_scope	ar	recommendation_movies	اقترح فيلم فيه عابد فهد
+out_of_scope	ar	calendar_remove	امسح الإجتماع بكره
+out_of_scope	ar	recommendation_locations	olly وين أقرب حديقة حيوان للمكان اللي أنا فيه
+out_of_scope	ar	datetime_query	كم الساعة الحين بتوقيت مكة المكرمة
+out_of_scope	ar	recommendation_locations	هل فيه محل بيتزا تقييمه عالي بين شارع صاري و التحلية
+out_of_scope	ar	calendar_query	تذكيرات اليوم
+out_of_scope	ar	play_music	شغل أغنية
+out_of_scope	ar	general_quirky	كيف اقدر اخلي يومك احسن
+out_of_scope	ar	play_radio	افتح الراديو
+out_of_scope	ar	general_quirky	اليوم كان مره يوم صعب
+out_of_scope	ar	lists_createoradd	ابدأ قائمة جديدة
+out_of_scope	ar	email_addcontact	احفظ جهات الإتصال حقتي
+out_of_scope	ar	weather_query	ستكون درجة الحرارة اليوم
+out_of_scope	ar	recommendation_locations	أيش أحسن مكان اكل فيه قريب من هنا
+out_of_scope	ar	music_query	مين مؤالف الموسيقى الحالية
+out_of_scope	ar	calendar_set	مناسبة عيد الفطر
+out_of_scope	ar	calendar_remove	روح إلى شهر الحدث واحذفه
+out_of_scope	ar	weather_query	تقرير الطقس لهذا الاسبوع
+out_of_scope	ar	email_sendemail	ودي ترسل email إلى مرح تسألها إذا نبغى نتقابل بعد الدوام في مطعم برجركنج
+out_of_scope	ar	calendar_set	حط منبه الليلة عشان أستلم الطلبية من مسفر العتيبي
+out_of_scope	ar	calendar_set	ذكرني فحص العين العيادة السادس والعشرين
+out_of_scope	ar	recommendation_events	أبغى أعرف اذا فيه حفلات نهاية هذا الأسبوع في جدة
+out_of_scope	ar	recommendation_movies	أولي هل توجد أفلام جيدة تعرض الأن
+out_of_scope	ar	lists_createoradd	ابدأ قائمة جديدة بكرة
+out_of_scope	ar	email_sendemail	أرسل email إلى مها قول لها شخبارك تقدرين ترسلين لي تحديثات على آخر مشروع إسمه tomasz
+out_of_scope	ar	email_sendemail	أرسل بريد الإلكتروني إلى محمد
+out_of_scope	ar	email_query	أرسل لي فهد أي ايميلات ولا لا
+out_of_scope	ar	calendar_query	اقرا لي تقويمي لهذا الشهر
+out_of_scope	ar	general_joke	قول لي نكته تضكني وايد
+out_of_scope	ar	calendar_query	ايش بيقول نواف اليوم اذا قابلني عن الزواج
+out_of_scope	ar	play_radio	شغل راديو روتانا
+out_of_scope	ar	play_music	شغلي أغاني مصرية
+out_of_scope	ar	audio_volume_other	مستوى الصوت
+out_of_scope	ar	qa_factoid	ما هي الدولة التي لديها أكبر عدد من السكان
+out_of_scope	ar	calendar_set	ذكرني أروح أشتري من البقالة اليوم
+out_of_scope	ar	alarm_set	صحيني أول ما تشرق الشمس
+out_of_scope	ar	general_quirky	ودي أقوم بتحديث جميع الأخبار العاجلة في جميع أنحاء العالم
+out_of_scope	ar	calendar_query	أبغى أعرف اذا عندي أوقات فاضية في جدولي بكرة
+out_of_scope	ar	email_querycontact	ممكن تعطيني آخر رقم جوال لعبدالله القحطاني
+out_of_scope	ar	qa_currency	كم من المال في مصر سأحتاجه لأحصل على ألف درهم الإماراتي
+out_of_scope	ar	play_music	لوسمحت شغلي أغنية يانجمة ليه طالعة لواحدك لعبدالحليم نويرة
+out_of_scope	ar	email_sendemail	أرسل email لمحمد عن الشغل بكره
+out_of_scope	ar	qa_factoid	الذي عين نائبا للسنتيمتر لأوتار براديش
+out_of_scope	ar	iot_hue_lightup	أليكسا أنيري الأضواء
+out_of_scope	ar	email_querycontact	تحقق من رقم المحمول حق أختي
+out_of_scope	ar	calendar_set	اروح المتحف مع الوالدة والوالد الأحد
+out_of_scope	ar	social_post	غرد لموبايلي ان الخادم حقهم زفت جدا
+out_of_scope	ar	datetime_query	كم الساعة في الرياض
+out_of_scope	ar	takeaway_order	مطعم البيتزا قريب
+out_of_scope	ar	play_music	rock تقليدية
+out_of_scope	ar	lists_remove	احذف قائمة المهام حقي
+out_of_scope	ar	calendar_remove	امسح التفويم حقي
+out_of_scope	ar	datetime_query	كم الوقت في الرياض
+out_of_scope	ar	datetime_convert	الساعة ثمانية قبل الظهر بتوقيت مكة ما هو توقيت الرياض
+out_of_scope	ar	cooking_recipe	دور على وصفة عشا رومانسي لشخصين
+out_of_scope	ar	general_quirky	شنو أفضل جزء في أن تكون أنت
+out_of_scope	ar	iot_hue_lightchange	ألبك تخلي اضاءة الحمام صفرا
+out_of_scope	ar	general_quirky	فاتورة المويه مرتفعة
+out_of_scope	ar	social_post	افتح تويتر اكتب شكواي وأرسلها إلى كارفور
+out_of_scope	ar	news_query	ما كانت أخبار اليوم من المركز الأخباري
+out_of_scope	ar	email_query	قول لي أسماء اللي أرسلولي email اليوم
+out_of_scope	ar	qa_factoid	كم عمر jennifer anniston
+out_of_scope	ar	calendar_query	هذا الشهر
+out_of_scope	ar	transport_query	قطار جدة المدينة الليلة
+out_of_scope	ar	iot_hue_lightup	فيك تزيدالسطوع في الغرفة
+out_of_scope	ar	qa_factoid	من هي أحلام الشامسي
+out_of_scope	ar	weather_query	ما هو الطقس في الاسبوع المدرسي
+out_of_scope	ar	lists_remove	امسح قائمة التسوق
+out_of_scope	ar	email_query	مين أرسل لي email اليوم وايش كان عنوانه
+out_of_scope	ar	iot_hue_lightoff	طفي كل اللمبات اللي في البيت لو سمحت
+out_of_scope	ar	qa_factoid	أين ولد عادل إمام
+out_of_scope	ar	takeaway_order	إخراج أطعمة خالد
+out_of_scope	ar	general_quirky	ايش تاريخ الهواتف الذكية
+out_of_scope	ar	play_game	game
+out_of_scope	ar	weather_query	هل يجب أن أحضر معي مياه إضافية اليوم
+out_of_scope	ar	alarm_set	خلني أعرف لمن تصير الساعة عشرة
+out_of_scope	ar	transport_traffic	أربعمئة وخمسة
+out_of_scope	ar	qa_factoid	أين يعيش مارادونا الآن
+out_of_scope	ar	alarm_query	خلني أشوف المنبهات حقي
+out_of_scope	ar	recommendation_events	فعاليات قريبة مني
+out_of_scope	ar	recommendation_events	أي الفرق التي تقدم عروض في مكان قريب
+out_of_scope	ar	iot_hue_lightoff	لو سمحت طفي اللمبات في غرفة النوم
+out_of_scope	ar	transport_ticket	احجز قطار ليا
+out_of_scope	ar	transport_query	الليلة الرياض
+out_of_scope	ar	alarm_query	على أي وقت ضبطت المنبه حقي بكره الصبح
+out_of_scope	ar	qa_currency	ما هو سعر التحويل الحالي من الدولار إلى اليورو
+out_of_scope	ar	social_query	افحص إشعار تويتر الخاص بي
+out_of_scope	ar	iot_coffee	أحتاج قهوة
+out_of_scope	ar	alarm_set	نبهني ثمنية الصبح
+out_of_scope	ar	calendar_query	تكفى قول لي على أي يوم ضبطت منبه المناسبة
+out_of_scope	ar	recommendation_locations	محل تمور
+out_of_scope	ar	qa_factoid	هل أسعد الزهراني متزوج
+out_of_scope	ar	transport_ticket	قطار الرياض بكره
+out_of_scope	ar	email_query	قولي آخر رسالة إيميل
+out_of_scope	ar	calendar_query	غدا
+out_of_scope	ar	play_podcasts	ممكن اشوف بودكاست وتر
+out_of_scope	ar	play_radio	الي شغل محطة one hundred and two point seven
+out_of_scope	ar	lists_query	أولي ايش فيه على قائمة المهام حقي اليوم
+out_of_scope	ar	play_game	pong against me
+out_of_scope	ar	email_query	حدثي الايميل حقي
+out_of_scope	ar	takeaway_order	السلام عليكم google دق على اقرب مطعم كويتي لطلب سفري
+out_of_scope	ar	play_music	شغل أغنية ملل حبك
+out_of_scope	ar	email_query	اختبار الإنجليزي من email مها
+out_of_scope	ar	calendar_query	أي شيء بيصير اليوم
+out_of_scope	ar	email_querycontact	اختار جهة الإتصال
+out_of_scope	ar	email_querycontact	مين هو أكثر شخص يتصل علي في سجل مكالماتي
+out_of_scope	ar	music_likeness	حقي موسيقى
+out_of_scope	ar	play_music	playlist
+out_of_scope	ar	social_post	أريد أن غرد بشكوى إلى هدف
+out_of_scope	ar	alarm_set	حط المنبه على الساعة خمسة الفجر
+out_of_scope	ar	calendar_remove	هل يمكنك حذف جميع مواعيد حقي من التقويم
+out_of_scope	ar	iot_coffee	filter ten minutes coffee maker with a
+out_of_scope	ar	transport_ticket	قطار اثنين الظهر
+out_of_scope	ar	recommendation_events	هل فيه فعاليات مميزة في ديرتي
+out_of_scope	ar	recommendation_movies	olly ايش ينعرض في السينما
+out_of_scope	ar	iot_hue_lightoff	طفي كل اللمبات في البيت حقي من فضلك
+out_of_scope	ar	takeaway_query	السلام هل عندك خدمة توصيل طلبيات للبيت
+out_of_scope	ar	play_game	bejeweled
+out_of_scope	ar	email_sendemail	رد على الكل انه أنا جاي في الطريق
+out_of_scope	ar	audio_volume_down	تكلم بهدوء الله يسعدك
+out_of_scope	ar	calendar_set	ذكرني كل ثلوث اروح للمغسلة
+out_of_scope	ar	datetime_query	ما هو اليوم الذي يحتوي على أطول وقت في هاذي السنة وضح النهار
+out_of_scope	ar	email_querycontact	متى كانت آخر مرة اتصلت فيها محمد أحمد
+out_of_scope	ar	calendar_query	جميع اجتماعات بين عشرة و ثلطعش مايو
+out_of_scope	ar	calendar_set	ضيف موعد غدا مع ريم اثنين يناير اثنعشر ونص الظهر
+out_of_scope	ar	general_quirky	كيف ستتعامل مع المشكلة التالية اغسل أسنانك
+out_of_scope	ar	qa_factoid	كم عمر كاظم الساهر
+out_of_scope	ar	music_settings	غير الأغنية
+out_of_scope	ar	calendar_set	ضع عيد ميلاد حق أخي في التقويم حقي في أربعة يوليو
+out_of_scope	ar	lists_remove	انسى هاذي القائمة
+out_of_scope	ar	calendar_remove	امسح التقويم حقي بالكامل

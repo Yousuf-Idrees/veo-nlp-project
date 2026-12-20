@@ -1,0 +1,499 @@
+label	text
+capture	read this
+capture	read this for me
+capture	what does this say
+capture	what is this
+capture	what's written here
+capture	tell me what this says
+capture	can you read this sign
+capture	look at this
+capture	scan this
+capture	take a picture
+capture	check this label
+capture	what does the sign say
+capture	read the menu in front of me
+capture	what am i looking at
+capture	new picture
+capture	read this page
+capture	what is on this paper
+capture	capture
+capture	read what's in front of me
+capture	can you see this
+capture	اقرأ هذا
+capture	اقرأ ده
+capture	ما المكتوب هنا
+capture	إيه ده
+capture	ايه المكتوب ده
+capture	اقرأ اللافتة دي
+capture	صور ده
+capture	شوف ده
+capture	اقرأ لي هذه الورقة
+capture	ماذا تقول هذه اللافتة
+capture	اقرأ المنيو اللي قدامي
+capture	صورة جديدة
+capture	e2ra da
+capture	eh da
+capture	eh elly maktoob hena
+capture	shoof da
+capture	sawwar da
+capture	e2raly el wara2a di
+capture	2ara el yafta di
+read	read it again
+read	read the whole thing
+read	read all of it
+read	read it from the start
+read	read the full text
+read	read everything
+read	read it slowly
+read	read me all the lines
+read	read the rest
+read	can you read it all out
+read	read the text again please
+read	go through all of it
+read	read the entire page
+read	اقرأها كلها
+read	اقرأ النص كله
+read	اقرأها مرة تانية
+read	اقرأ كل السطور
+read	اقرأ الباقي
+read	اقرأ من الأول
+read	اقرأ الكلام كله
+read	اقرأ النص بالكامل
+read	e2raha kollaha
+read	e2ra el kalam kollo
+read	e2raha tany men el awel
+read	e2ra kol el sotoor
+read	e2ra el ba2y
+explain	explain it
+explain	what does it mean
+explain	explain this to me
+explain	what does that mean
+explain	can you explain it simply
+explain	i don't understand it
+explain	explain the text
+explain	what is it about
+explain	help me understand this
+explain	break it down for me
+explain	explain it in simple words
+explain	what are they trying to say
+explain	اشرحها
+explain	اشرح لي
+explain	يعني إيه
+explain	معناها إيه
+explain	مش فاهم
+explain	اشرح النص ببساطة
+explain	ما معنى هذا
+explain	وضح لي الكلام
+explain	فهمني
+explain	eshra7ha
+explain	ya3ni eh
+explain	ma3naha eh
+explain	mesh fahem
+explain	fahhemny
+explain	eshra7ly el kalam
+summarize	summarize it
+summarize	give me a summary
+summarize	summary please
+summarize	what's the gist
+summarize	in short what does it say
+summarize	give me the main point
+summarize	keep it short
+summarize	sum it up
+summarize	tldr
+summarize	the short version please
+summarize	what are the key points
+summarize	briefly
+summarize	لخصها
+summarize	لخص النص
+summarize	الخلاصة
+summarize	باختصار
+summarize	ملخص من فضلك
+summarize	إيه الفكرة الأساسية
+summarize	النقاط المهمة
+summarize	lakhasha
+summarize	el kholasa
+summarize	be ekhtesar
+summarize	edeeny molakhas
+summarize	el fekra el asasya eh
+translate	translate it
+translate	translate this
+translate	translate to arabic
+translate	translate to english
+translate	what is it in arabic
+translate	what is it in english
+translate	say it in arabic
+translate	in english please
+translate	translation please
+translate	can you translate the text
+translate	what does it say in english
+translate	ترجمها
+translate	ترجم النص
+translate	ترجم للعربي
+translate	ترجم للإنجليزي
+translate	بالعربي لو سمحت
+translate	بالإنجليزي
+translate	ماذا يعني بالعربية
+translate	ترجمة
+translate	targemha
+translate	targem el kalam
+translate	bel 3araby
+translate	bel engleezy
+translate	targemhaly lel english
+question	how much is the milk
+question	what is the price of bread
+question	when does it expire
+question	what is the expiry date
+question	what time does the train leave
+question	how many tablets can i take
+question	is there sugar in it
+question	what is the total
+question	who is the author
+question	what is the phone number
+question	which platform
+question	what is the second item
+question	how much did i pay
+question	is it open on friday
+question	what is the dose for children
+question	what does paragraph two mean
+question	what is the name of the street
+question	what is the volume
+question	does it contain nuts
+question	where is the exit
+question	how much is the fool
+question	what does line three say
+question	السعر كام
+question	بكم الحليب
+question	كم سعر الفول
+question	متى ينتهي
+question	ما تاريخ الانتهاء
+question	كم حبة آخذ
+question	هل فيه سكر
+question	ما المجموع
+question	من الكاتب
+question	ما رقم الهاتف
+question	القطار يتحرك امتى
+question	السطر التالت بيقول إيه
+question	هل المحل مفتوح يوم الجمعة
+question	الجرعة للأطفال كام
+question	el se3r kam
+question	el laban b kam
+question	el fool b kam
+question	yekhlas emta
+question	tarekh el entha2 emta
+question	a5od kam 7abaya
+question	feeh sokkar
+question	el egmaly kam
+question	ra2am el telephone eh
+question	el satr el talet bey2ool eh
+repeat	repeat
+repeat	repeat that
+repeat	say that again
+repeat	say it again
+repeat	again please
+repeat	what did you say
+repeat	one more time
+repeat	i didn't hear you
+repeat	come again
+repeat	pardon
+repeat	can you repeat the answer
+repeat	sorry what
+repeat	أعد
+repeat	كرر
+repeat	كررها
+repeat	قول تاني
+repeat	عيد تاني
+repeat	مرة كمان
+repeat	ما سمعتش
+repeat	قلت إيه
+repeat	3eed
+repeat	2ol tany
+repeat	kaman mara
+repeat	ma sme3tsh
+repeat	2olt eh
+stop	stop
+stop	stop talking
+stop	enough
+stop	be quiet
+stop	shut up
+stop	that's enough
+stop	cancel
+stop	ok stop
+stop	pause
+stop	quiet please
+stop	never mind
+stop	stop reading
+stop	توقف
+stop	كفاية
+stop	اسكت
+stop	بس
+stop	خلاص
+stop	وقف
+stop	إلغاء
+stop	كفاية كده
+stop	bas
+stop	kefaya
+stop	khalas
+stop	osket
+stop	wa2af
+stop	kefaya keda
+question	what's the cheapest thing on the receipt
+question	which one costs the least
+question	what's the most expensive one
+question	which item cost the most
+question	how many things did i buy
+question	how many products are there
+question	what's the total amount
+question	how much did i pay in total
+question	what's the subtotal
+question	how much is the tax
+question	ايه ارخص حاجة في الفاتورة
+question	انهي صنف اغلى
+question	كام حاجة اشتريت
+question	عدد الاصناف كام
+question	دفعت كام
+question	الضريبة كام
+question	eh arkhas haga
+question	eh aghla haga
+question	kam sanf
+question	dafa3t kam
+capture	اقرالي ده
+capture	اقرالي دي
+capture	اقرالي اللي قدامي
+capture	اقرا اللي قدامي
+capture	اقرالي المكتوب
+capture	اقرا المكتوب هنا
+capture	مكتوب ايه
+capture	مكتوب ايه هنا
+capture	ايه المكتوب هنا
+capture	ايه اللي مكتوب
+capture	قولي مكتوب ايه
+capture	قوللي ايه المكتوب
+capture	بص على ده
+capture	بصلي على الورقة دي
+capture	شوفلي ده
+capture	شوفلي المكتوب ده
+capture	شوف مكتوب ايه
+capture	صور الورقة
+capture	صورلي ده
+capture	صورلي الورقة دي
+capture	صور اليافطة
+capture	خد صورة تانية
+capture	خد صوره جديده
+capture	التقط صورة
+capture	اقرا اليافطة
+capture	اقرالي اليافطة دي
+capture	اقرا اللافتة
+capture	اقرا العلبة
+capture	اقرالي المنيو
+capture	اقرا الفاتورة دي
+capture	اقرا الموبايل
+capture	اقرا اللي على الشاشة
+capture	ده ايه
+capture	دي ايه
+capture	ايه ده مكتوب ايه
+capture	اليافطة دي بتقول ايه
+capture	الورقة دي فيها ايه
+capture	عايزك تقرا ده
+capture	ممكن تقرالي ده
+capture	تعرف تقرا ده
+capture	اقرا لي
+capture	اقرا
+read	اقراها كلها تاني
+read	اقرا الصورة كلها
+read	اقرالي النص كله
+read	اقراهالي كاملة
+read	اقرا النص من الاول للاخر
+read	كمل قراية
+read	كمل الباقي
+read	اقرالي باقي الكلام
+read	اقرا كل الكلام
+read	اقرالي كل حاجة مكتوبة
+read	عايز اسمع النص كامل
+read	اقرا السطور كلها
+explain	اشرحلي ده
+explain	اشرحلي الكلام
+explain	اشرحلي المكتوب
+explain	اشرحهولي
+explain	اشرح
+explain	اشرح ده
+explain	فهمني ده
+explain	فهمهالي
+explain	مش فاهم ده
+explain	مش فاهم المكتوب
+explain	مفهمتش
+explain	انا مفهمتش حاجة
+explain	يعني ايه ده
+explain	يعني ايه الكلام ده
+explain	ده معناه ايه
+explain	معناه ايه
+explain	ايه معنى الكلام ده
+explain	قصدها ايه
+explain	يقصد ايه
+explain	المقصود ايه
+explain	وضحلي
+explain	وضحلي المكتوب
+explain	وضح اكتر
+explain	ممكن توضح
+explain	ممكن تشرحلي
+explain	بسطلي الكلام
+explain	بسطها
+explain	قولها بطريقة ابسط
+explain	قولهالي بشكل اسهل
+explain	عايز افهم ده
+summarize	لخصلي
+summarize	لخصلي ده
+summarize	لخصلي النص
+summarize	لخصلي المكتوب
+summarize	لخصهالي
+summarize	لخص الكلام
+summarize	لخص ده
+summarize	قولي باختصار
+summarize	باختصار كده
+summarize	اختصر
+summarize	اختصرها
+summarize	اختصرلي
+summarize	قولي الخلاصة
+summarize	هات الخلاصة
+summarize	من الاخر
+summarize	قولي من الاخر
+summarize	الزبدة
+summarize	الزبدة ايه
+summarize	هات المفيد
+summarize	المهم ايه
+summarize	ايه اهم حاجة
+summarize	قولي اهم حاجة
+summarize	اهم النقط
+summarize	عايز ملخص
+summarize	اعملي ملخص
+summarize	اديني الخلاصة
+translate	ترجملي
+translate	ترجملي الكلام
+translate	ترجملي المكتوب
+translate	ترجملي النص
+translate	ترجمهالي
+translate	ترجمهولي
+translate	ترجم ده
+translate	ترجمها عربي
+translate	ترجمها للعربي
+translate	ترجمها انجليزي
+translate	ترجمها للانجليزي
+translate	ترجمها انجلش
+translate	ممكن تترجمها
+translate	ممكن ترجمة
+translate	عايز ترجمة
+translate	بالعربي
+translate	قولها بالعربي
+translate	قولهالي بالعربي
+translate	قولها بالانجليزي
+translate	حولها انجليزي
+translate	حولها للعربي
+translate	ده ايه بالعربي
+translate	معناها ايه بالانجليزي
+translate	اقلبها عربي
+question	بكام
+question	بكام دي
+question	هو بكام
+question	ده بكام
+question	دي بكام
+question	سعره كام
+question	سعرها كام
+question	سعر ده كام
+question	تمنه كام
+question	تمنها كام
+question	بكام الكيلو
+question	اغلى حاجة ايه
+question	المجموع كام
+question	الاجمالي كام
+question	اجمالي الفاتورة كام
+question	هدفع كام
+question	بيفتح امتى
+question	بيفتحوا امتى
+question	بيقفل امتى
+question	مواعيد المحل ايه
+question	الميعاد امتى
+question	تاريخه ايه
+question	صلاحيته امتى
+question	بينتهي امتى
+question	لحد امتى صالح
+question	اخد كام مرة في اليوم
+question	اخد الدوا ازاي
+question	الجرعة كام
+question	قبل الاكل ولا بعده
+question	رقمهم كام
+question	التليفون كام
+question	العنوان ايه
+question	اسمه ايه
+question	مكتوب اسم ايه
+question	اسم الشركة ايه
+question	مين اللي كاتب
+question	فيه سكر ولا لا
+question	فيه تخفيض
+question	الخصم كام
+question	فيه كام صنف
+question	ينفع للاطفال
+question	فين المكان ده
+repeat	قولها كمان مرة
+repeat	قول كمان مرة
+repeat	مسمعتش
+repeat	مسمعتكش
+repeat	ماسمعتش كويس
+repeat	عيد
+repeat	عيد الكلام
+repeat	عيد تاني كده
+repeat	عيد اخر حاجة
+repeat	كرر الكلام
+repeat	كرر تاني
+repeat	كنت بتقول ايه معلش
+repeat	ايه بتقول ايه
+repeat	تاني
+repeat	تاني معلش
+repeat	اعد ما قلت
+repeat	سمعني تاني
+stop	اسكت خالص
+stop	اسكت دلوقتي
+stop	بس خلاص
+stop	خلاص بس
+stop	خلاص مش عايز
+stop	كفاية شكرا
+stop	بطل
+stop	بطل تتكلم
+stop	متتكلمش
+stop	ماتكملش
+stop	وقف الكلام
+stop	وقف الصوت
+stop	اقفل الصوت
+stop	سكوت
+stop	الغي
+capture	read the menu
+capture	read the sign
+capture	read the receipt
+capture	read the label
+capture	read the paper
+capture	read the board
+capture	read the card
+capture	read this menu
+capture	read that sign
+capture	what does it say
+capture	what do you see
+capture	what can you see
+capture	tell me what you see
+capture	what is on the menu
+capture	what's on this menu
+capture	what's written on the board
+capture	read what you see
+capture	look and read
+capture	check what's written
+capture	what does the paper say
+capture	what's on the sign
+capture	اقرا المنيو
+capture	اقرالي اللافتة
+capture	اقرا الورقة
+capture	اقرا الكارت
+capture	المنيو فيه ايه
+capture	اليافطة مكتوب عليها ايه
+capture	انت شايف ايه
+capture	شايف ايه قدامك
+capture	قولي شايف ايه
+capture	المكتوب على الورقة ايه
+capture	e2ra el menu
+capture	shayef eh

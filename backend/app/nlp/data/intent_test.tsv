@@ -1,0 +1,60 @@
+label	text
+capture	what does that board say
+capture	read the label on this bottle
+capture	whats this paper
+capture	read what i'm holding
+capture	tell me what's on this box
+capture	snap this
+capture	اقرأ الورقة دي
+capture	ماذا مكتوب على هذه العلبة
+capture	شوف اللافتة دي
+capture	e2ra el label da
+capture	shoof el wara2a di
+read	read it one more time from the top
+read	read the complete text
+read	read all the lines please
+read	اقرأ كل اللي مكتوب
+read	اقرأها من الأول للآخر
+read	e2raha kollaha tany
+explain	i'm confused what does it mean
+explain	explain that please
+explain	what's the meaning
+explain	اشرح المعنى
+explain	مش فاهم حاجة
+explain	eshra7 el ma3na
+summarize	give me a quick summary
+summarize	short version
+summarize	what's it about in one line
+summarize	لخص لي الكلام
+summarize	باختصار شديد
+summarize	lakhasly
+translate	can i get it in arabic
+translate	translate the menu
+translate	in english
+translate	ترجم الكلام ده
+translate	عايزها بالإنجليزي
+translate	targem da
+question	how much are the eggs
+question	what's the date on it
+question	when should i take it
+question	how many calories
+question	what is the address
+question	is it gluten free
+question	the third line what is it
+question	كم سعر الطعمية
+question	امتى الصلاحية تخلص
+question	العنوان فين
+question	el ta3meya b kam
+question	el 3enwan feen
+repeat	say again
+repeat	what was that
+repeat	could you repeat
+repeat	قولها تاني
+repeat	مسمعتش كويس
+repeat	2olha tany
+stop	stop it
+stop	that's enough thanks
+stop	hush
+stop	اسكت شوية
+stop	خلاص كده
+stop	khalas keda

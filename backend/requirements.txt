@@ -1,0 +1,37 @@
+fastapi==0.162.5
+uvicorn[standard]==0.54.0
+pydantic==2.14.3
+pydantic-settings==2.16.2
+numpy==2.3.5
+# PaddleX pins opencv-contrib-python; don't also install opencv-python(-headless):
+# both ship the cv2 module and overwrite each other.
+opencv-contrib-python==4.10.0.84
+
+# OCR (CPU). Models download on first use to ~/.paddlex (~225 MB for en + ar).
+paddlepaddle==3.3.1
+paddleocr==3.7.0
+
+# AI (Google Gemini). Only gemini_provider.py imports it.
+google-genai==3.2.0
+anthropic==2.20.0
+edge-tts==7.4.2
+
+# TTS (offline). Voices download separately to ~/.cache/veo/piper (see README).
+piper-tts==1.8.0
+soxr==1.1.0
+
+# VEO's own NLP (docs/testing.md "NLP"): small trained classifiers + pretrained NLI.
+# Pretrained models download to ~/.cache/huggingface on first use:
+#   NLI ~550 MB (MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7, hallucination check)
+#   QA ~2.1 GB (deepset/xlm-roberta-large-squad2, offline answers when the LLM is unavailable)
+scikit-learn==1.9.1
+sklearn-crfsuite==0.5.0  # receipt CRF (trained from scratch on CORD-v2 + VEO receipts)
+torch==2.15.0
+transformers==5.22.2
+sentencepiece==0.2.3
+
+# tests
+pytest==9.2.0
+httpx==0.28.1
+# scripts/bt_receiver.py: picture link from the glasses over Bluetooth serial.
+pyserial==3.5

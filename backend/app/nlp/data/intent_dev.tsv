@@ -1,0 +1,41 @@
+label	text
+capture	what's on this sign
+capture	read the poster
+capture	tell me what this note says
+capture	اقرأ اللوحة دي
+capture	e2ra el yafta
+read	read the whole label again
+read	start over and read everything
+read	اقرأ كل الكلام تاني
+read	e2ra kol haga tany
+explain	what does this warning mean
+explain	explain the instructions
+explain	وضح المعنى
+explain	ya3ni eh el kalam da
+summarize	sum this up for me
+summarize	main idea please
+summarize	الفكرة باختصار
+translate	translate that to english
+translate	what's that in arabic
+translate	ترجمه للعربي
+translate	targemly da
+question	what's the price of the coffee
+question	when does the pharmacy close
+question	how many pills per day
+question	is there milk in it
+question	what's the expiry
+question	which gate is it
+question	what's the phone number
+question	الشاي بكام
+question	تاريخ الصلاحية ايه
+question	كام حباية في اليوم
+question	el ahwa b kam
+question	el bawaba kam
+repeat	repeat please
+repeat	once more
+repeat	عيدها
+repeat	2olha tany law sama7t
+stop	stop now
+stop	ok that's enough
+stop	بس كفاية
+stop	bas khalas

@@ -1,0 +1,55 @@
+label	text
+capture	اقرالي اللي مكتوب قدامي
+capture	ممكن تقرا ده
+capture	هو مكتوب ايه هنا
+capture	بص كده وقولي مكتوب ايه
+capture	خد صورة
+capture	صورلي اليافطة دي
+capture	شوفلي الورقة دي فيها ايه
+capture	اقرا الشاشة
+capture	ايه اللي قدامي ده
+read	اقراهالي كلها تاني من الصورة
+read	اقرا كل اللي مكتوب فيها
+read	كمل قراية الباقي
+explain	اشرحلي
+explain	اشرحهالي
+explain	فهمني الكلام ده
+explain	انا مش فاهم حاجة
+explain	قصده ايه
+explain	الكلام ده معناه ايه
+explain	ممكن توضحلي اكتر
+explain	بسطهالي
+summarize	لخصلي الكلام
+summarize	لخصهولي
+summarize	قولي المهم بس
+summarize	هات من الاخر
+summarize	عايز الزبدة
+summarize	اديني ملخص سريع
+translate	ترجملي ده
+translate	ترجمهالي عربي
+translate	ترجمها بالانجليزي
+translate	قولهالي بالانجليزي
+translate	حولها عربي
+translate	عايزها بالعربي
+translate	ممكن تترجم
+question	بكام ده
+question	هو سعره كام
+question	الحساب كله كام
+question	بيفتح الساعة كام
+question	صلاحيته لحد امتى
+question	اخد كام حباية في اليوم
+question	رقم التليفون كام
+question	مكتوب فيه اسم مين
+repeat	قولها تاني
+repeat	مسمعتش قول تاني
+repeat	عيد اللي قلته
+repeat	ايه قلت ايه
+stop	بس كده خلاص
+stop	اسكت بقى
+stop	بطل كلام
+stop	كفاية كلام
+out_of_scope	شغل اغنية لعمرو دياب
+out_of_scope	الجو عامل ايه النهارده
+out_of_scope	صحيني الساعة سبعة
+out_of_scope	اتصل بماما
+out_of_scope	افتح النور

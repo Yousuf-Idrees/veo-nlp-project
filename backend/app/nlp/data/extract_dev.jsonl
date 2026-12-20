@@ -1,0 +1,14 @@
+{"text": "CITY MARKET\nBread 15.00\nMilk 1L 32.50\nEggs x12 85.00\nTOTAL 132.50 EGP\nThank you!", "entities": [["PRICE", "15.00"], ["QUANTITY", "1L"], ["PRICE", "32.50"], ["QUANTITY", "x12"], ["PRICE", "85.00"], ["TOTAL", "132.50 EGP"]]}
+{"text": "ORANGE JUICE\n100% Natural - No Sugar Added\nVolume: 1 L\nExpiry: 20/01/2027", "entities": [["PERCENT", "100%"], ["QUANTITY", "1 L"], ["EXPIRY", "20/01/2027"]]}
+{"text": "Chapter 3: The River\nThe morning was quiet when Sara reached\nthe old bridge. She counted 12 boats on\nthe water and wrote the date in her notebook:\n14 March 2024. Nobody else was there.", "entities": [["DATE", "14 March 2024"]]}
+{"text": "Platform 4\nTrain to Alexandria\nDeparts 10:45", "entities": [["TIME", "10:45"]]}
+{"text": "EMERGENCY EXIT\nKeep this door clear\nat all times", "entities": []}
+{"text": "عصير مانجو\nطبيعي ١٠٠٪\nالحجم: ٢٥٠ مل", "entities": [["PERCENT", "١٠٠٪"], ["QUANTITY", "٢٥٠ مل"]]}
+{"text": "قائمة الطعام\nفول ١٥ جنيه\nطعمية ١٠ جنيه\nكشري ٤٥ جنيه", "entities": [["PRICE", "١٥ جنيه"], ["PRICE", "١٠ جنيه"], ["PRICE", "٤٥ جنيه"]]}
+{"text": "مخرج الطوارئ\nممنوع الوقوف أمام الباب", "entities": []}
+{"text": "Paracetamol 500 mg\nAdults: 1-2 tablets every 4-6 hours\nMax 8 tablets in 24 hours\nEXP 03/2026", "entities": [["QUANTITY", "500 mg"], ["QUANTITY", "1-2 tablets"], ["QUANTITY", "8 tablets"], ["EXPIRY", "03/2026"]]}
+{"text": "SALE 20% OFF\nCall 0122 345 6789", "entities": [["PERCENT", "20%"], ["PHONE", "0122 345 6789"]]}
+{"text": "تاريخ الإنتاج: 01/05/2025\nتاريخ الانتهاء: 01/05/2026\nالوزن 500 جم", "entities": [["DATE", "01/05/2025"], ["EXPIRY", "01/05/2026"], ["QUANTITY", "500 جم"]]}
+{"text": "Coffee $3.50\nTea $2.00\nOpen 8:00 am - 10:00 pm", "entities": [["PRICE", "$3.50"], ["PRICE", "$2.00"], ["TIME", "8:00 am"], ["TIME", "10:00 pm"]]}
+{"text": "الإجمالي ٢٥٠ جنيه\nشكرا لزيارتكم", "entities": [["TOTAL", "٢٥٠ جنيه"]]}
+{"text": "Best before 2026-08-15\nNet wt 250 g", "entities": [["EXPIRY", "2026-08-15"], ["QUANTITY", "250 g"]]}

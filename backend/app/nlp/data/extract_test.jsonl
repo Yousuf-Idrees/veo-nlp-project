@@ -1,0 +1,20 @@
+{"text": "FRESH BAKERY\nCroissant 12.00\nLatte 45.50\nWater 0.5L 8.00\nTOTAL 65.50 EGP", "entities": [["PRICE", "12.00"], ["PRICE", "45.50"], ["QUANTITY", "0.5L"], ["PRICE", "8.00"], ["TOTAL", "65.50 EGP"]]}
+{"text": "Whole Milk\nFat 3%\n1 Liter\nUse by: 05/12/2026", "entities": [["PERCENT", "3%"], ["QUANTITY", "1 Liter"], ["EXPIRY", "05/12/2026"]]}
+{"text": "Ibuprofen 200 mg\nTake 1 tablet every 8 hours\nDo not exceed 6 tablets in 24 hours\nExp. 11/2027", "entities": [["QUANTITY", "200 mg"], ["QUANTITY", "1 tablet"], ["QUANTITY", "6 tablets"], ["EXPIRY", "11/2027"]]}
+{"text": "Meeting on 3 June 2026 at 14:30\nRoom 5", "entities": [["DATE", "3 June 2026"], ["TIME", "14:30"]]}
+{"text": "Customer service: 19019\nMobile 0100 123 4567", "entities": [["PHONE", "0100 123 4567"]]}
+{"text": "Winter sale 50% off\nEverything under $20", "entities": [["PERCENT", "50%"], ["PRICE", "$20"]]}
+{"text": "Library closes at 9:30 pm\nNo food or drinks", "entities": [["TIME", "9:30 pm"]]}
+{"text": "Flight MS 985\nBoarding 07:15\nGate 12", "entities": [["TIME", "07:15"]]}
+{"text": "Olive oil 750 ml\nProduced: 10/02/2026\nExpires: 10/02/2028", "entities": [["QUANTITY", "750 ml"], ["DATE", "10/02/2026"], ["EXPIRY", "10/02/2028"]]}
+{"text": "Total due 1,250.00 EGP", "entities": [["TOTAL", "1,250.00 EGP"]]}
+{"text": "Keep refrigerated\nShake well before use", "entities": []}
+{"text": "شاي ٢٠ جنيه\nقهوة ٣٥ جنيه\nعصير برتقال ٤٠ جنيه", "entities": [["PRICE", "٢٠ جنيه"], ["PRICE", "٣٥ جنيه"], ["PRICE", "٤٠ جنيه"]]}
+{"text": "المجموع ٩٥ جنيه", "entities": [["TOTAL", "٩٥ جنيه"]]}
+{"text": "خصم ٣٠٪ على جميع المنتجات", "entities": [["PERCENT", "٣٠٪"]]}
+{"text": "صالح حتى ٢٠/٠٣/٢٠٢٧\nالكمية ١ لتر", "entities": [["EXPIRY", "٢٠/٠٣/٢٠٢٧"], ["QUANTITY", "١ لتر"]]}
+{"text": "يفتح المحل الساعة ٩:٠٠ ويغلق ٢٢:٠٠", "entities": [["TIME", "٩:٠٠"], ["TIME", "٢٢:٠٠"]]}
+{"text": "للاستفسار اتصل على 01012345678", "entities": [["PHONE", "01012345678"]]}
+{"text": "باراسيتامول ٥٠٠ ملغ\nقرص واحد كل ٦ ساعات", "entities": [["QUANTITY", "٥٠٠ ملغ"]]}
+{"text": "الفصل الثاني\nكان ذلك في ١٥ مايو ٢٠٢٣", "entities": [["DATE", "١٥ مايو ٢٠٢٣"]]}
+{"text": "ممنوع التدخين", "entities": []}
