@@ -47,8 +47,11 @@ def same_numbers(src: str, out: str) -> bool:
 class Translator:
     name = "VEO M5 (MarianMT fine-tuned on Egyptian Arabic)"
 
-    def __init__(self, model_dir: Path):
-        self.dir = Path(model_dir).expanduser()
+    def __init__(self, source):
+        # `source` is either a local model directory or a Hugging Face repo id.
+        p = Path(str(source)).expanduser()
+        self.local = p.exists()
+        self.source = p if self.local else str(source)
         self._lock = threading.Lock()
         self._m = None
 
@@ -56,8 +59,8 @@ class Translator:
         if self._m is None:
             from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
 
-            self._m = (AutoTokenizer.from_pretrained(self.dir, local_files_only=True),
-                       AutoModelForSeq2SeqLM.from_pretrained(self.dir, local_files_only=True).eval())
+            self._m = (AutoTokenizer.from_pretrained(self.source, local_files_only=self.local),
+                       AutoModelForSeq2SeqLM.from_pretrained(self.source, local_files_only=self.local).eval())
         return self._m
 
     def raw(self, lines: list[str]) -> list[str]:

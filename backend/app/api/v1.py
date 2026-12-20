@@ -100,12 +100,13 @@ def get_faith_check():
 @lru_cache
 def get_translator():
     """VEO's own EN->Egyptian model, or None when MT_MODEL_DIR isn't set."""
-    path = get_settings().mt_model_dir
-    if not path:
+    s = get_settings()
+    source = s.mt_model_dir or s.mt_model_id
+    if not source:
         return None
     from app.services.mt_service import Translator
 
-    return Translator(path)
+    return Translator(source)
 
 
 @router.get("/health", response_model=HealthResponse)

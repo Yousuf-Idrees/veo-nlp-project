@@ -42,6 +42,7 @@ class Settings(BaseSettings):
 
     # VEO's own translator (Milestone 2 model folder). Empty = off (the AI provider translates).
     mt_model_dir: str = ""
+    mt_model_id: str = "Yousuf-Idrees-135/veo-marian-en-arz"
 
     # Last-capture conversation context (memory only).
     context_ttl_s: int = 600

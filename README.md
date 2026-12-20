@@ -1,6 +1,20 @@
-# VEO
+# VEO 👓 — AI glasses that read & translate the world aloud
 
-A wearable AI visual assistant. An ESP32 + OV7670 camera on glasses sends a frame over Wi-Fi to a laptop backend (OCR → AI → TTS). The audio goes back to the ESP32, which streams it to the user's earbuds over Bluetooth. Project rules are in `CLAUDE.md` and the original spec is `docs/spec.md`.
+**An offline-first wearable visual assistant for blind and low-vision users.** Point the glasses at any text — a sign, a document, a label — and VEO reads it aloud in your earbuds and translates English into **Egyptian Arabic** on the fly.
+
+`FastAPI` · `PyTorch` · `Transformers` · `PaddleOCR` · `React` · `ESP32`
+
+- 📹 **Demo video:** [`VEO_Motion_Graphics_v2.mp4`](VEO_Motion_Graphics_v2.mp4)
+- 🧠 **Our fine-tuned translator (Hugging Face):** [`Yousuf-Idrees-135/veo-marian-en-arz`](https://huggingface.co/Yousuf-Idrees-135/veo-marian-en-arz) — MarianMT fine-tuned on an Egyptian-Arabic parallel corpus; it downloads automatically on first run.
+- 📄 **Full write-up:** [`VEO_PROJECT_EXPLAINED.pdf`](VEO_PROJECT_EXPLAINED.pdf) · NLP details in [`docs/nlp.md`](docs/nlp.md)
+
+**How it works:** glasses (ESP32 + OV7670 camera) → Wi-Fi/Bluetooth → laptop backend (OCR → NLP/AI → text-to-speech) → audio back to the earbuds.
+
+**The NLP core (what makes this more than a wrapper):** a from-scratch fine-tuned EN→Egyptian-Arabic translator with safety guards (it refuses to speak medicine doses or clock times, and drops any line where a number changed), plus language ID (incl. Arabizi), intent detection, key-info extraction, a hallucination/faithfulness check, and offline QA — all measured on held-out sets (MASSIVE, CORD-v2, ARCD). See [`docs/nlp.md`](docs/nlp.md).
+
+**Team:** Yousuf Idrees, Hany Yasser, Marawan Khaled.
+
+---
 
 ## Status
 | Phase | State |
@@ -33,7 +47,7 @@ pytest -m live -s               # real Gemini calls (uses API quota)
 python -m scripts.eval_nlp all  # NLP scores on held-out test sets
 python -m scripts.eval_ocr      # OCR accuracy per condition
 ```
-The first offline-QA fallback downloads a ~2.1 GB QA model, and the first NLP hallucination check downloads a ~550 MB NLI model to `~/.cache/huggingface`. The first OCR run downloads about 225 MB of PaddleOCR models to `~/.paddlex` (needs internet once).
+The first offline-QA fallback downloads a ~2.1 GB QA model, and the first NLP hallucination check downloads a ~550 MB NLI model to `~/.cache/huggingface`. The first OCR run downloads about 225 MB of PaddleOCR models to `~/.paddlex` (needs internet once). VEO's own fine-tuned EN→Egyptian-Arabic translator (~300 MB) downloads from Hugging Face on first translate (`MT_MODEL_ID`, default `Yousuf-Idrees-135/veo-marian-en-arz`); set `MT_MODEL_DIR` to a local folder to use an offline copy instead.
 uvicorn listens on 127.0.0.1 only by default. Once the ESP32 needs to reach the laptop, use `--host 0.0.0.0` on a trusted LAN only, and never expose it publicly.
 
 ## Companion web app (Node 20.19+)
@@ -89,6 +103,8 @@ pio device monitor         # serial log, 115200 baud
 | `MAX_FRAME_WIDTH` | 640 | frame upload |
 | `MAX_FRAME_HEIGHT` | 480 | frame upload |
 | `MAX_FRAME_BYTES` | 614400 | frame upload |
+| `MT_MODEL_ID` | `Yousuf-Idrees-135/veo-marian-en-arz` | VEO's fine-tuned EN→Egyptian translator (from Hugging Face) |
+| `MT_MODEL_DIR` | none | local model folder; overrides `MT_MODEL_ID` when set |
 
 ## Backend layout
 - `app/main.py`: app + error handlers
